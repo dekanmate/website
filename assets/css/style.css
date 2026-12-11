@@ -800,6 +800,14 @@ body.wide .option.correct.missed {
 }
 .option.correct.missed::before { border-color: color-mix(in srgb, var(--ok) 55%, var(--line)); }
 
+/* "dm." mark in the header logo, follows the site theme */
+.logo { display: inline-flex; align-items: center; }
+.logo-mark { width: 1.6rem; height: 1.6rem; flex: none; margin-right: 0.5rem; transition: transform 0.2s var(--ease); }
+.logo-mark rect { fill: var(--panel); stroke: var(--line); stroke-width: 1.5; }
+.logo-mark .ink { fill: none; stroke: var(--fg); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.logo-mark .dot { fill: var(--accent); }
+.logo:hover .logo-mark { transform: rotate(-6deg) scale(1.06); }
+
 /* Position number in front of the option marker (matches the 1–9 keys) */
 .option-num {
   order: -1;
