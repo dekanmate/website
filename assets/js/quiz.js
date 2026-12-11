@@ -810,13 +810,66 @@ el.liveShuffle.addEventListener("change", () => {
   items.forEach((item, pos) => (byOrig[item.orig] = pos));
   showQuiz();
   save();
+  el.liveShuffle.blur(); // give the keyboard back to the quiz
 });
 el.reviewOpen.addEventListener("click", () => goTo(byOrig[reviewOrig]));
 
+/* ---------- keyboard ---------- */
+// 1-9: pick answer (toggle on multiple choice) · Space: check · Enter: next
+// Backspace / ←: previous · →: next · Ctrl+Enter: finish · Esc: step back
+
+function pickByKey(n) {
+  const item = items[index];
+  if (!item || item.answered) return;
+  const button = el.options.children[n];
+  if (button) button.click();
+}
+
 document.addEventListener("keydown", (e) => {
-  if (view !== "quiz" || e.target.closest("input, select, textarea")) return;
-  if (e.key === "ArrowLeft" && index > 0) goTo(index - 1);
-  if (e.key === "ArrowRight" && index + 1 < items.length) goTo(index + 1);
+  if (e.target.closest('textarea, select, input:not([type="checkbox"]):not([type="file"])')) return;
+  if (e.altKey || e.metaKey) return;
+  if (el.confirm.open) return; // the dialog handles its own keys (Esc closes it)
+
+  if (e.key === "Escape") {
+    if (view === "result") {
+      e.preventDefault();
+      finished = false;
+      save();
+      showQuiz();
+    } else if (view === "quiz" || view === "resume") {
+      e.preventDefault();
+      showStart();
+    }
+    return;
+  }
+
+  if (view !== "quiz") return;
+  const item = items[index];
+
+  if (e.key === "Enter" && e.ctrlKey) {
+    e.preventDefault();
+    showResult();
+    return;
+  }
+  if (e.ctrlKey) return;
+
+  if (/^[1-9]$/.test(e.key)) {
+    e.preventDefault();
+    pickByKey(Number(e.key) - 1);
+  } else if (e.key === " " || e.code === "Space") {
+    e.preventDefault(); // no page scroll / no click on the focused button
+    if (item.multi && !item.answered && item.selected.length) submit();
+  } else if (e.key === "Enter") {
+    e.preventDefault();
+    if (index + 1 < items.length) goTo(index + 1);
+    else showResult();
+  } else if (e.key === "Backspace" || e.key === "ArrowLeft") {
+    e.preventDefault();
+    if (index > 0) goTo(index - 1);
+  } else if (e.key === "ArrowRight") {
+    e.preventDefault();
+    if (index + 1 < items.length) goTo(index + 1);
+  }
 });
 
 // Re-draw the visible texts when the language is switched.

@@ -761,6 +761,15 @@ main > h1, main > p, .tiles > li { animation: rise 0.4s var(--ease) both; }
 .nav-toggle input:checked + .toggle-track::after { transform: translateX(0.85rem); }
 .nav-links { display: flex; justify-content: space-between; gap: 0.5rem; }
 
+/* Keyboard hint under the quiz card (hidden on touch screens) */
+.kbd-hint {
+  padding: 0.5rem 1.25rem 0.75rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  opacity: 0.8;
+}
+@media (hover: none), (max-width: 40rem) { .kbd-hint { display: none; } }
+
 /* Restart confirmation dialog */
 .confirm {
   margin: auto;

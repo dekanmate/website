@@ -9,6 +9,7 @@
 
   const strings = {
     en: {
+      "quiz.keys": "Keys: 1–9 answer · Space check · Enter or → next · Backspace or ← previous · Ctrl+Enter finish · Esc back",
       "quiz.confirm.title": "Start over?",
       "quiz.confirm.text": "Your current answers and progress in this quiz will be lost.",
       "quiz.confirm.no": "Cancel",
@@ -95,6 +96,7 @@
       "quiz.openInQuiz": "Open in quiz",
     },
     hu: {
+      "quiz.keys": "Billentyűk: 1–9 válasz · Szóköz ellenőrzés · Enter vagy → következő · Backspace vagy ← előző · Ctrl+Enter befejezés · Esc vissza",
       "quiz.confirm.title": "Biztosan újrakezded?",
       "quiz.confirm.text": "Ebben a kvízben az eddigi válaszaid és az állásod elvész.",
       "quiz.confirm.no": "Mégse",
