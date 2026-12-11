@@ -205,7 +205,7 @@
       "question": "Az alábbiak közül melyek NEM elemei az állapottér modellnek?",
       "options": [
         "műveletek",
-        "Állapotgráf",
+        "állapotgráf",
         "kezdő állapot vagy annak leírása",
         "heurisztika"
       ],
@@ -264,14 +264,14 @@
       "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz?",
       "rows": [
-        "Dekompozíciós operátor",
-        "Állapot",
-        "Művelet",
+        "dekompozíciós operátor",
+        "állapot",
+        "művelet",
         "dekompozíciós folyamat"
       ],
       "options": [
         "hiperél",
-        "Csúcs",
+        "csúcs",
         "irányított él",
         "hiperút"
       ],
@@ -450,13 +450,13 @@
       "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz a visszalépéses keresés esetén?",
       "rows": [
-        "Globális munkaterület",
+        "globális munkaterület",
         "keresési szabály",
         "másodlagos vezérlési stratégia",
-        "Második változat"
+        "második változat"
       ],
       "options": [
-        "Irányított út",
+        "irányított út",
         "visszalépés",
         "sorrendi szabály",
         "mélységi korlát figyelés"
@@ -489,7 +489,7 @@
     },
     {
       "category": "4. Visszalépéses keresés",
-      "type": "multiple",
+      "type": "single",
       "question": "Mi a visszalépéses keresés általános vezérlési stratégiája",
       "options": [
         "A továbblépést meghatározó sorrendi és a vágó szabályok",
