@@ -48,6 +48,8 @@ const el = {
   category: $("category"),
   question: $("question"),
   hint: $("hint"),
+  kbdHint: $("kbd-hint"),
+  backLink: $("back-link"),
   options: $("options"),
   feedback: $("feedback"),
   check: $("check"),
@@ -77,6 +79,7 @@ const el = {
   confirmText: $("confirm-text"),
   resumeTitle: $("resume-title"),
   resumeImport: $("resume-import"),
+  resumeBack: $("resume-back"),
   importBox: $("import-box"),
   importInput: $("import-input"),
   importError: $("import-error"),
@@ -224,6 +227,10 @@ function show(next) {
   el.resume.hidden = view !== "resume";
   el.quiz.hidden = view !== "quiz";
   el.result.hidden = view !== "result";
+  // Inside a quiz the top link goes back to the quiz selection, on the selection to the tools page.
+  const key = view === "start" ? "quiz.toTools" : "quiz.toSelection";
+  el.backLink.dataset.i18n = key;
+  el.backLink.textContent = t(key);
 }
 
 function updateTitle() {
@@ -628,10 +635,6 @@ function textReview(item) {
   box.className = `text-answer text-review ${item.answered ? (item.right ? "correct" : "wrong") : ""}`;
   if (item.answered) {
     box.textContent = item.typed || "—";
-    const tag = document.createElement("span");
-    tag.className = "tag-you";
-    tag.textContent = t("quiz.yourAnswer");
-    box.append(tag);
   } else {
     box.classList.add("text-unanswered");
     box.textContent = t("quiz.status.skipped");
@@ -1259,6 +1262,12 @@ el.prev.addEventListener("click", goPrev);
 el.next.addEventListener("click", goNext);
 el.finish.addEventListener("click", showResult);
 el.change.addEventListener("click", showStart);
+el.resumeBack.addEventListener("click", showStart);
+el.backLink.addEventListener("click", (e) => {
+  if (view === "start") return; // normal link to the tools page
+  e.preventDefault();
+  showStart();
+});
 function backToQuiz() {
   finished = false;
   save();
@@ -1352,6 +1361,9 @@ document.addEventListener("keydown", (e) => {
     } else if (view === "quiz" || view === "resume") {
       e.preventDefault();
       showStart();
+    } else if (view === "start") {
+      e.preventDefault();
+      location.href = "../../pages/tools.html";
     }
     return;
   }
@@ -1390,8 +1402,19 @@ document.addEventListener("keydown", (e) => {
   }
 });
 
+// Key hint on one line, each key in its own span so they can alternate colours.
+function renderKeys() {
+  el.kbdHint.replaceChildren(...t("quiz.keys").split("\n").map((text) => {
+    const span = document.createElement("span");
+    span.textContent = text;
+    return span;
+  }));
+}
+renderKeys();
+
 // Re-draw the visible texts when the language is switched.
 document.addEventListener("langchange", () => {
+  renderKeys();
   updateTitle();
   if (view === "quiz") render();
   if (view === "result") {

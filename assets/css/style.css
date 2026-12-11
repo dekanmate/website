@@ -82,6 +82,8 @@ main {
   margin: 0 auto;
   padding: 4rem 2rem;
 }
+.back-link { display: inline-block; font-size: 0.85rem; color: var(--muted); text-decoration: none; margin-bottom: 0.5rem; }
+.back-link:hover { color: var(--fg); }
 h1 { font-size: clamp(2rem, 6vw, 3rem); font-weight: 600; letter-spacing: -0.02em; line-height: 1.2; }
 main > p { margin-top: 1rem; color: var(--muted); max-width: 36rem; }
 
@@ -671,11 +673,15 @@ main > h1, main > p, .tiles > li { animation: rise 0.4s var(--ease) both; }
 
 /* Keyboard hint under the quiz card (hidden on touch screens) */
 .kbd-hint {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.1rem 0.9rem;
   padding: 0.5rem 1.25rem 0.75rem;
   color: var(--muted);
   font-size: 0.72rem;
   opacity: 0.8;
 }
+.kbd-hint span:nth-child(even) { color: var(--fg); }
 @media (hover: none), (max-width: 40rem) { .kbd-hint { display: none; } }
 
 /* Restart confirmation dialog */

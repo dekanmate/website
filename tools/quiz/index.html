@@ -23,6 +23,7 @@
     </nav>
   </header>
   <main>
+    <a id="back-link" class="back-link" href="../../pages/tools.html" data-i18n="quiz.toTools">← Back to tools</a>
     <h1 id="quiz-title">Exam practice quiz</h1>
 
     <section id="start" class="start" hidden>
@@ -100,6 +101,7 @@
         <p class="import-hint" data-i18n="quiz.import.hint">On the other device press Export, then scan the QR code with your phone camera, or send yourself the link.</p>
         <p id="import-error" class="start-error" aria-live="polite"></p>
       </form>
+      <button id="resume-back" class="link-button" type="button" data-i18n="quiz.resume.back">← Back to quiz selection</button>
     </section>
 
     <div id="quiz" class="quiz-layout" hidden>
@@ -123,7 +125,7 @@
             <button id="next" class="button" type="button">Next</button>
           </div>
         </div>
-        <p class="kbd-hint" data-i18n="quiz.keys">Keys: 1–9 answer · Enter check, then next · → next · Backspace or ← previous · S star · Ctrl+Enter finish · Esc back</p>
+        <p id="kbd-hint" class="kbd-hint"></p>
       </section>
 
       <aside class="navigator panel" aria-label="Questions">
