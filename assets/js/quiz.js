@@ -108,14 +108,28 @@ function typeOf(q) {
   return answersOf(q).length > 1 ? "multiple" : "single";
 }
 
+// Limits for question sets, so a huge or hostile file cannot freeze the page.
+const MAX_FILE_BYTES = 2 * 1024 * 1024; // 2 MB
+const MAX_QUESTIONS = 2000;
+const MAX_OPTIONS = 20;
+const MAX_TEXT = 4000; // characters per question, option, category or explanation
+
+const isText = (v) => typeof v === "string" && v.length > 0 && v.length <= MAX_TEXT;
+const isOptionalText = (v) => v === undefined || v === null || (typeof v === "string" && v.length <= MAX_TEXT);
+
 function isValid(q) {
   return (
     q !== null &&
     typeof q === "object" &&
-    typeof q.question === "string" &&
+    !Array.isArray(q) &&
+    isText(q.question) &&
+    isOptionalText(q.category) &&
+    isOptionalText(q.explanation) &&
     Array.isArray(q.options) &&
     q.options.length >= 2 &&
-    q.options.every((o) => typeof o === "string") &&
+    q.options.length <= MAX_OPTIONS &&
+    q.options.every(isText) &&
+    new Set(answersOf(q)).size === answersOf(q).length &&
     answersOf(q).length > 0 &&
     answersOf(q).every((i) => Number.isInteger(i) && i >= 0 && i < q.options.length) &&
     (typeOf(q) === "multiple" || answersOf(q).length === 1)
@@ -148,7 +162,10 @@ async function loadPresetList() {
   let presets = [];
   try {
     const res = await fetch(new URL("index.json", presetsBase));
-    if (res.ok) presets = (await res.json()).presets || [];
+    if (res.ok) {
+      const list = (await res.json())?.presets;
+      presets = Array.isArray(list) ? list.filter((p) => p && typeof p === "object") : [];
+    }
   } catch {
     presets = [];
   }
@@ -160,12 +177,13 @@ async function loadPresetList() {
     const icon = document.createElement("span");
     icon.className = "preset-icon";
     icon.setAttribute("aria-hidden", "true");
-    icon.textContent = initials(p.title || p.id);
+    const label = typeof p.title === "string" && p.title ? p.title.slice(0, 200) : p.id;
+    icon.textContent = initials(label);
     const body = document.createElement("span");
     body.className = "preset-body";
     const name = document.createElement("span");
     name.className = "preset-name";
-    name.textContent = p.title || p.id;
+    name.textContent = label;
     const meta = document.createElement("span");
     meta.className = "preset-meta";
     body.append(name, meta);
@@ -185,7 +203,7 @@ async function loadPresetList() {
     fetch(presetUrl(p.id))
       .then((r) => r.json())
       .then((d) => {
-        const valid = (d.questions || []).filter(isValid);
+        const valid = (Array.isArray(d?.questions) ? d.questions.slice(0, MAX_QUESTIONS) : []).filter(isValid);
         const topics = new Set(valid.map((q) => q.category).filter(Boolean)).size;
         meta.textContent = [
           t("quiz.start.count", { count: valid.length }),
@@ -193,7 +211,7 @@ async function loadPresetList() {
         ]
           .filter(Boolean)
           .join(" · ");
-        const title = typeof d.title === "string" ? d.title : "";
+        const title = typeof d.title === "string" ? d.title.slice(0, 200) : "";
         const saved = readSave(keyFor(title, valid), valid.length);
         if (saved) {
           const { answered, right } = savedStats(saved, valid);
@@ -257,6 +275,10 @@ function loadFile(file) {
   if (!file) return;
   setUrlSet(null);
   el.startError.textContent = "";
+  if (file.size > MAX_FILE_BYTES) {
+    el.startError.textContent = t("quiz.start.badFile", { error: t("quiz.start.tooBig", { max: "2 MB" }) });
+    return;
+  }
   file
     .text()
     .then((text) => useData(parseLoose(text)))
@@ -287,12 +309,12 @@ dropZone.addEventListener("drop", (e) => {
 });
 
 function useData(data) {
-  const list = Array.isArray(data?.questions) ? data.questions : [];
+  const list = Array.isArray(data?.questions) ? data.questions.slice(0, MAX_QUESTIONS) : [];
   const valid = list.map((q, i) => ({ q, n: i + 1 })).filter(({ q }) => isValid(q));
   if (!valid.length) throw new Error(t("quiz.start.noValid"));
   questions = valid.map((v) => v.q);
   numbers = valid.map((v) => v.n);
-  setTitle = typeof data.title === "string" ? data.title : "";
+  setTitle = typeof data.title === "string" ? data.title.slice(0, 200) : "";
   saveKey = keyFor(setTitle, questions);
   const saved = loadSave();
   if (saved) askResume(saved);
@@ -584,13 +606,25 @@ function loadSave() {
 function readSave(key, count) {
   try {
     const data = JSON.parse(localStorage.getItem(key) || "null");
-    if (!data || data.v !== 1 || !Array.isArray(data.items)) return null;
+    if (!data || typeof data !== "object" || data.v !== 1 || !Array.isArray(data.items)) return null;
     if (data.items.length !== count) return null;
+    if (!data.items.every((it) => validSavedItem(it, count))) return null;
     if (!data.items.some((it) => it.a || (it.sel || []).length) && !data.index) return null;
     return data;
   } catch {
     return null;
   }
+}
+
+const isIndex = (v, max) => Number.isInteger(v) && v >= 0 && v < max;
+
+// Checks one saved item: a question number, a permutation of its options and the picks.
+function validSavedItem(it, count) {
+  if (!it || typeof it !== "object" || !isIndex(it.o, count)) return false;
+  if (!Array.isArray(it.opts) || it.opts.length > MAX_OPTIONS) return false;
+  if (!it.opts.every((i) => isIndex(i, it.opts.length)) || new Set(it.opts).size !== it.opts.length) return false;
+  if (it.sel !== undefined && !(Array.isArray(it.sel) && it.sel.every((k) => isIndex(k, it.opts.length)))) return false;
+  return true;
 }
 
 function clearSave() {
