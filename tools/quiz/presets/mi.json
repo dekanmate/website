@@ -1921,7 +1921,7 @@
         "Véges körmentes gráfokban mindig talál megoldást, ha van."
       ],
       "answer": [0, 1, 3],
-      "explanation": "Bizonytalan: a PDF-ben ennél a kérdésnél tippként szerepel a megjelölt válasz."
+      "explanation": "A második változat mélységi korláttal dolgozik, ezért csak a korlátnál nem hosszabb megoldást talál meg garantáltan, így az 1., 2. és 4. állítás nem igaz. A 3. igaz: véges körmentes gráfban mindig terminál."
     }
   ]
 }
