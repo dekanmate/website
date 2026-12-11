@@ -955,12 +955,12 @@ input.text-answer:disabled { opacity: 1; -webkit-text-fill-color: var(--fg); }
 .section-title { margin-top: 2.5rem; font-size: 1.1rem; font-weight: 600; }
 main > p + p { margin-top: 0.6rem; }
 
-/* Question range on the launch screen */
+/* Question range (launch screen and navigator) */
 .range-box { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.25rem; margin-top: 0.9rem; }
 .range-selects { display: flex; align-items: center; gap: 0.5rem; font-size: 0.85rem; color: var(--muted); transition: opacity 0.15s; }
 .range-selects.off { opacity: 0.45; }
 .range-field { display: inline-flex; align-items: center; gap: 0.4rem; }
-.range-field select {
+.range-selects select {
   min-width: 4.5rem;
   padding: 0.35rem 0.5rem;
   border: 1px solid var(--line);
@@ -970,5 +970,9 @@ main > p + p { margin-top: 0.6rem; }
   font: inherit;
   cursor: pointer;
 }
-.range-field select:disabled { cursor: default; }
-.range-field select:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.range-selects select:disabled { cursor: default; }
+.range-selects select:focus-visible { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+.nav-range { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; margin-top: 0.4rem; }
+.nav-range .nav-toggle { margin-top: 0; }
+.nav-range .range-selects { gap: 0.35rem; font-size: 0.78rem; }
+.nav-range .range-selects select { min-width: 3.6rem; padding: 0.2rem 0.35rem; }

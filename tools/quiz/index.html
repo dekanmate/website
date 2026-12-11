@@ -71,6 +71,11 @@
       <p id="resume-info" class="hint"></p>
       <div class="range-box">
         <label class="toggle">
+          <input id="resume-shuffle" type="checkbox" checked>
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span class="toggle-text" data-i18n="quiz.start.shuffle">Shuffle question order</span>
+        </label>
+        <label class="toggle">
           <input id="range-on" type="checkbox">
           <span class="toggle-track" aria-hidden="true"></span>
           <span class="toggle-text" data-i18n="quiz.range.toggle">Only a range of questions</span>
@@ -148,6 +153,18 @@
           <span class="toggle-track" aria-hidden="true"></span>
           <span class="toggle-text" data-i18n="quiz.start.shuffle">Shuffle question order</span>
         </label>
+        <div class="nav-range">
+          <label class="toggle nav-toggle">
+            <input id="live-range-on" type="checkbox">
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-text" data-i18n="quiz.range.toggle">Only a range of questions</span>
+          </label>
+          <div id="live-range-selects" class="range-selects">
+            <select id="live-range-from" data-i18n-aria-label="quiz.range.from" aria-label="From"></select>
+            <span class="range-dash" aria-hidden="true">–</span>
+            <select id="live-range-to" data-i18n-aria-label="quiz.range.to" aria-label="to"></select>
+          </div>
+        </div>
         <input id="nav-search" class="nav-search" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="quiz.search" placeholder="Search questions" data-i18n-aria-label="quiz.search" aria-label="Search questions">
         <div id="nav-filter" class="nav-filter" role="group" data-i18n-aria-label="quiz.filter.label" aria-label="Show">
           <button type="button" data-filter="all" aria-pressed="true"><span class="nf-icon" aria-hidden="true">≡</span><span class="nf-count"></span></button>

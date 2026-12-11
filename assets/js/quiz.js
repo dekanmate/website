@@ -107,6 +107,11 @@ const el = {
   rangeSelects: $("range-selects"),
   rangeFrom: $("range-from"),
   rangeTo: $("range-to"),
+  resumeShuffle: $("resume-shuffle"),
+  liveRangeOn: $("live-range-on"),
+  liveRangeSelects: $("live-range-selects"),
+  liveRangeFrom: $("live-range-from"),
+  liveRangeTo: $("live-range-to"),
 };
 
 let setTitle = "";
@@ -122,6 +127,7 @@ let saveKey = ""; // localStorage key of the progress
 let contentKey = ""; // hash of the question set; transfer links carry it to find the same set
 let finished = false;
 let shuffled = true; // current question-order mode of the running quiz
+let rangeNow = null; // [first, last] original index the running quiz is limited to, or null
 let presetId = ""; // id of the loaded ready-made set, "" for an own file
 let pendingImport = null; // decoded transfer link waiting for its question set
 let navFilter = "all"; // which squares the navigator shows: all | correct | wrong | skipped | starred
@@ -230,8 +236,10 @@ function isValid(q) {
 
 // Items in the current round ("wrong answers again" leaves the others out).
 const activeItems = () => items.filter((it) => !it.out);
-// A "wrong answers again" round leaves out answered questions too; a question range only leaves out untouched ones.
-const inRound = () => items.some((it) => it.out && it.answered);
+// Is the item inside the range (null = no range)?
+const inRange = (it, range) => !range || (it.orig >= range[0] && it.orig <= range[1]);
+// A "wrong answers again" round also leaves out questions inside the range.
+const inRound = () => items.some((it) => it.out && inRange(it, rangeNow));
 
 // Next (dir 1) or previous (dir -1) position that is in the round, or -1.
 function stepFrom(pos, dir) {
@@ -461,8 +469,7 @@ function startQuiz() {
   clearSave();
   finished = false;
   const order = questions.map((q, orig) => ({ q, orig }));
-  shuffled = el.shuffleBox.checked;
-  el.liveShuffle.checked = shuffled;
+  setShuffleBoxes(el.shuffleBox.checked);
   const ordered = shuffled ? shuffle(order) : order;
   items = ordered.map(({ q, orig }) => {
     const answers = answersOf(q);
@@ -484,9 +491,9 @@ function startQuiz() {
       out: false,
     };
   });
-  // Questions outside the chosen range sit out the whole attempt.
-  const range = currentRange();
-  if (range) for (const it of items) it.out = it.orig < range[0] || it.orig > range[1];
+  // Questions outside the chosen range sit out until the range changes.
+  rangeNow = currentRange();
+  for (const it of items) it.out = !inRange(it, rangeNow);
   index = Math.max(0, stepFrom(-1, 1));
   beginItems();
   showQuiz();
@@ -494,13 +501,22 @@ function startQuiz() {
 
 /* ---------- question range (from–to, original numbering) ---------- */
 // Kept per question set, apart from the progress, so it survives "Start over".
+// The launch screen and the navigator show the same setting.
 
 const rangeKey = () => saveKey.replace("quiz-progress:", "quiz-range:");
+const rangeControls = [
+  { on: el.rangeOn, from: el.rangeFrom, to: el.rangeTo, box: el.rangeSelects, live: false },
+  { on: el.liveRangeOn, from: el.liveRangeFrom, to: el.liveRangeTo, box: el.liveRangeSelects, live: true },
+];
+let rangePref = { on: false, from: 0, to: 0 };
+let rangeDirty = false; // changed on the launch screen since it opened
+
+const validRange = (r) => Array.isArray(r) && r.length === 2 && isIndex(r[0], questions.length) && isIndex(r[1], questions.length) && r[0] <= r[1];
 
 function loadRange() {
   try {
     const r = JSON.parse(localStorage.getItem(rangeKey()) || "null");
-    if (r && isIndex(r.from, questions.length) && isIndex(r.to, questions.length) && r.from <= r.to) return r;
+    if (r && validRange([r.from, r.to])) return { on: Boolean(r.on), from: r.from, to: r.to };
   } catch {
     // broken or blocked storage: full range
   }
@@ -509,56 +525,90 @@ function loadRange() {
 
 function saveRange() {
   try {
-    localStorage.setItem(rangeKey(), JSON.stringify({ on: el.rangeOn.checked, from: Number(el.rangeFrom.value), to: Number(el.rangeTo.value) }));
+    localStorage.setItem(rangeKey(), JSON.stringify(rangePref));
   } catch {
     // storage blocked: the range lasts for this visit only
   }
 }
 
 // [first, last] question index (original order) when the range is on, else null.
-function currentRange() {
-  if (!el.rangeOn.checked) return null;
-  const from = Number(el.rangeFrom.value);
-  const to = Number(el.rangeTo.value);
-  if (!isIndex(from, questions.length) || !isIndex(to, questions.length)) return null;
-  return [Math.min(from, to), Math.max(from, to)];
+const currentRange = () => (rangePref.on && validRange([rangePref.from, rangePref.to]) ? [rangePref.from, rangePref.to] : null);
+
+// Shows the setting on both sets of controls. "To" cannot go below "from" and "from" cannot go above "to".
+function paintRange() {
+  for (const c of rangeControls) {
+    c.on.checked = rangePref.on;
+    c.from.value = String(rangePref.from);
+    c.to.value = String(rangePref.to);
+    for (const o of c.to.options) o.disabled = Number(o.value) < rangePref.from;
+    for (const o of c.from.options) o.disabled = Number(o.value) > rangePref.to;
+    c.box.classList.toggle("off", !rangePref.on);
+    c.from.disabled = c.to.disabled = !rangePref.on;
+  }
 }
 
-// "To" cannot go below "from" and "from" cannot go above "to".
-function limitRange() {
-  const from = Number(el.rangeFrom.value);
-  const to = Number(el.rangeTo.value);
-  for (const o of el.rangeTo.options) o.disabled = Number(o.value) < from;
-  for (const o of el.rangeFrom.options) o.disabled = Number(o.value) > to;
-  el.rangeSelects.classList.toggle("off", !el.rangeOn.checked);
-  el.rangeFrom.disabled = el.rangeTo.disabled = !el.rangeOn.checked;
-}
-
-function fillRange() {
-  const r = loadRange();
+// Fills the dropdowns; `range` is the range of a save ([a, b] or null), else the stored setting is used.
+function fillRange(range) {
   const options = () => questions.map((_, orig) => new Option(String(numbers[orig]), String(orig)));
-  el.rangeFrom.replaceChildren(...options());
-  el.rangeTo.replaceChildren(...options());
-  el.rangeOn.checked = Boolean(r.on);
-  el.rangeFrom.value = String(r.from);
-  el.rangeTo.value = String(r.to);
-  limitRange();
+  for (const c of rangeControls) {
+    c.from.replaceChildren(...options());
+    c.to.replaceChildren(...options());
+  }
+  rangePref = loadRange();
+  if (range !== undefined) rangePref = validRange(range) ? { on: true, from: range[0], to: range[1] } : { ...rangePref, on: false };
+  rangeDirty = false;
+  paintRange();
 }
 
-el.rangeOn.addEventListener("change", () => {
-  limitRange();
+// Keeps the controls on the range a restored or imported save was made with.
+function syncRange(range) {
+  rangePref = validRange(range) ? { on: true, from: range[0], to: range[1] } : { ...rangePref, on: false };
+  paintRange();
   saveRange();
-});
-el.rangeFrom.addEventListener("change", () => {
-  if (Number(el.rangeTo.value) < Number(el.rangeFrom.value)) el.rangeTo.value = el.rangeFrom.value;
-  limitRange();
-  saveRange();
-});
-el.rangeTo.addEventListener("change", () => {
-  if (Number(el.rangeFrom.value) > Number(el.rangeTo.value)) el.rangeFrom.value = el.rangeTo.value;
-  limitRange();
-  saveRange();
-});
+}
+
+// Applies the setting to the running quiz: answers, stars and order stay, only what is in play changes.
+function applyRange() {
+  const next = currentRange();
+  // Questions left out by a "wrong answers again" round stay out if they were in the old range.
+  const roundOut = (it) => it.out && inRange(it, rangeNow);
+  let out = items.map((it) => !inRange(it, next) || roundOut(it));
+  if (out.every(Boolean)) out = items.map((it) => !inRange(it, next));
+  items.forEach((it, k) => (it.out = out[k]));
+  rangeNow = next;
+  if (items[index].out) {
+    const after = stepFrom(index, 1);
+    index = after >= 0 ? after : stepFrom(index, -1);
+  }
+  lastShown = null;
+}
+
+for (const c of rangeControls) {
+  const changed = (edit) => {
+    edit();
+    if (rangePref.to < rangePref.from) {
+      if (edit === pickTo) rangePref.from = rangePref.to;
+      else rangePref.to = rangePref.from;
+    }
+    paintRange();
+    saveRange();
+    if (!c.live) {
+      rangeDirty = true;
+      return;
+    }
+    if (!items.length) return;
+    applyRange();
+    showQuiz();
+    save();
+  };
+  const pickTo = () => (rangePref.to = Number(c.to.value));
+  c.on.addEventListener("change", () => {
+    changed(() => (rangePref.on = c.on.checked));
+    if (c.live) c.on.blur(); // give the keyboard back to the quiz
+  });
+  c.from.addEventListener("change", () => changed(() => (rangePref.from = Number(c.from.value))));
+  c.to.addEventListener("change", () => changed(pickTo));
+}
 
 function beginItems() {
   byOrig = [];
@@ -982,16 +1032,16 @@ el.wrongRound.addEventListener("click", startWrongRound);
 
 // Results page: a new round with only the questions answered wrong last time.
 function paintWrongRound() {
-  const wrong = items.filter((it) => statusOf(it) === "wrong").length;
+  const wrong = items.filter((it) => statusOf(it) === "wrong" && inRange(it, rangeNow)).length;
   el.wrongRound.hidden = wrong === 0;
   el.wrongRound.textContent = t("quiz.round.button", { count: wrong });
 }
 
 function startWrongRound() {
-  const wrong = items.filter((it) => statusOf(it) === "wrong");
+  const wrong = items.filter((it) => statusOf(it) === "wrong" && inRange(it, rangeNow));
   if (!wrong.length) return;
   for (const it of items) {
-    if (statusOf(it) !== "wrong") {
+    if (!wrong.includes(it)) {
       it.out = true;
       continue;
     }
@@ -1000,6 +1050,7 @@ function startWrongRound() {
     it.right = false;
     it.selected = [];
     it.typed = "";
+    if (it.match) it.picks = it.q.rows.map(() => -1);
     it.options = shuffle(it.options);
   }
   const round = shuffled ? shuffle(wrong) : [...wrong].sort((a, b) => a.orig - b.orig);
@@ -1015,7 +1066,7 @@ function startWrongRound() {
 // Results page: star every wrongly answered question in one go.
 function paintStarWrong() {
   const open = items.filter((it) => statusOf(it) === "wrong" && !it.starred).length;
-  const wrong = items.filter((it) => statusOf(it) === "wrong").length;
+  const wrong = items.filter((it) => statusOf(it) === "wrong" && inRange(it, rangeNow)).length;
   el.starWrong.disabled = open === 0;
   el.starWrong.textContent = wrong && !open ? t("quiz.starWrong.done") : t("quiz.starWrong.button", { count: open });
 }
@@ -1127,6 +1178,7 @@ function save() {
     index,
     finished,
     shuffled,
+    r: rangeNow,
     items: items.map((it) =>
       it.text
         ? { o: it.orig, opts: [], t: it.typed, a: it.answered, s: it.starred || undefined, x: it.out || undefined }
@@ -1285,8 +1337,10 @@ function restore(data) {
   index = Math.min(Math.max(0, Number(data.index) || 0), items.length - 1);
   if (items[index].out) index = stepFrom(-1, 1);
   finished = Boolean(data.finished);
-  shuffled = data.shuffled !== false;
-  el.liveShuffle.checked = shuffled;
+  setShuffleBoxes(data.shuffled !== false);
+  // Saves made before the range existed only leave questions out for a "wrong answers again" round.
+  rangeNow = validRange(data.r) ? [...data.r] : null;
+  syncRange(rangeNow);
   beginItems();
   return true;
 }
@@ -1299,7 +1353,8 @@ function savedStats(saved, list) {
 
 // Launch screen of a quiz: continue (only with a local save), start new or import.
 function askResume(saved) {
-  fillRange();
+  fillRange(saved && "r" in saved ? saved.r : undefined);
+  el.resumeShuffle.checked = saved ? saved.shuffled !== false : el.shuffleBox.checked;
   el.resumeContinue.hidden = !saved;
   el.resumeTitle.textContent = t(saved ? "quiz.resume.title" : "quiz.resume.titleNew");
   if (saved) {
@@ -1463,7 +1518,18 @@ function backToQuiz() {
 el.back.addEventListener("click", backToQuiz);
 el.resumeContinue.addEventListener("click", () => {
   const saved = loadSave();
+  const wantRange = rangeDirty ? { ...rangePref } : null;
+  const wantShuffle = el.resumeShuffle.checked;
   if (saved && restore(saved)) {
+    // Settings changed on the launch screen apply to the continued attempt too.
+    if (wantRange) {
+      rangePref = wantRange;
+      paintRange();
+      saveRange();
+      applyRange();
+    }
+    if (wantShuffle !== shuffled) setShuffle(wantShuffle);
+    if (wantRange || wantShuffle !== saved.shuffled) save();
     if (finished) showResult();
     else showQuiz();
   } else startQuiz();
@@ -1504,10 +1570,15 @@ el.confirm.addEventListener("click", (e) => {
 
 /* ---------- shuffle on/off while playing ---------- */
 
-el.liveShuffle.addEventListener("change", () => {
-  if (!items.length) return;
-  shuffled = el.liveShuffle.checked;
-  el.shuffleBox.checked = shuffled;
+// All shuffle switches (quiz list, launch screen, navigator) show the same mode.
+function setShuffleBoxes(on) {
+  shuffled = on;
+  el.shuffleBox.checked = el.resumeShuffle.checked = el.liveShuffle.checked = on;
+}
+
+// Switches the running quiz between shuffled and original order.
+function setShuffle(on) {
+  setShuffleBoxes(on);
   if (shuffled) {
     // Keep what was already shown; shuffle only the questions after the current one.
     items = [...items.slice(0, index + 1), ...shuffle(items.slice(index + 1))];
@@ -1518,10 +1589,16 @@ el.liveShuffle.addEventListener("change", () => {
     index = firstOpen >= 0 ? firstOpen : Math.max(0, items.findLastIndex((it) => !it.out));
   }
   beginItems();
+}
+
+el.liveShuffle.addEventListener("change", () => {
+  if (!items.length) return;
+  setShuffle(el.liveShuffle.checked);
   showQuiz();
   save();
   el.liveShuffle.blur(); // give the keyboard back to the quiz
 });
+el.resumeShuffle.addEventListener("change", () => (el.shuffleBox.checked = el.resumeShuffle.checked));
 el.reviewOpen.addEventListener("click", () => goTo(byOrig[reviewOrig]));
 
 /* ---------- keyboard ---------- */
@@ -1653,7 +1730,7 @@ document.addEventListener("langchange", () => {
 // one pick per row (row count(5), then pick+1 per row) instead of the pick mask.
 
 const B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
-const TRANSFER_VERSION = 4; // 2 added a star bit, 3 a "left out of this round" bit, 4 matching questions; older links still import
+const TRANSFER_VERSION = 5; // 2 added a star bit, 3 a "left out of this round" bit, 4 matching questions, 5 the question range; older links still import
 const bitsFor = (n) => Math.max(1, Math.ceil(Math.log2(Math.max(2, n))));
 
 // UTF-8 bytes of a text, cut to at most `max` bytes without splitting a character.
@@ -1680,6 +1757,11 @@ function encodeTransfer() {
   put(preset.length, 6);
   for (const ch of preset) put(B64.indexOf(ch), 6);
   const oBits = bitsFor(count);
+  put(rangeNow ? 1 : 0, 1);
+  if (rangeNow) {
+    put(rangeNow[0], oBits);
+    put(rangeNow[1], oBits);
+  }
   for (const it of items) {
     put(it.orig, oBits);
     put(it.answered ? 1 : 0, 1);
@@ -1742,7 +1824,7 @@ function decodeTransfer(code) {
   };
   try {
     const version = get(4);
-    if (version < 1 || version > 4) return null;
+    if (version < 1 || version > 5) return null;
     const fin = get(1) === 1;
     const shuf = get(1) === 1;
     const count = get(12);
@@ -1753,6 +1835,9 @@ function decodeTransfer(code) {
     for (let i = 0; i < len; i++) preset += B64[get(6)];
     if (!count || count > MAX_QUESTIONS || idx >= count || (preset && !isPresetId(preset))) return null;
     const oBits = bitsFor(count);
+    let range;
+    if (version >= 5) range = get(1) === 1 ? [get(oBits), get(oBits)] : null;
+    if (range && (range[0] > range[1] || range[1] >= count)) return null;
     const list = [];
     for (let k = 0; k < count; k++) {
       const o = get(oBits);
@@ -1800,7 +1885,7 @@ function decodeTransfer(code) {
     return {
       key,
       preset,
-      save: { v: 1, savedAt: Date.now(), index: idx, finished: fin, shuffled: shuf, items: list },
+      save: { v: 1, savedAt: Date.now(), index: idx, finished: fin, shuffled: shuf, ...(range !== undefined ? { r: range } : {}), items: list },
     };
   } catch {
     return null;
