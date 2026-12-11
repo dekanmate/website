@@ -1,5 +1,6 @@
 {
   "presets": [
-    { "id": "mi", "title": "Mesterséges intelligencia" }
+    { "id": "mi", "title": "Mesterséges intelligencia" },
+    { "id": "telekom", "title": "Telekom szójegyzék" }
   ]
 }

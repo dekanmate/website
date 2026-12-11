@@ -1,0 +1,2373 @@
+{
+  "title": "Telekom szójegyzék",
+  "questions": [
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "link",
+      "answer": [
+        "hálózati él"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "host",
+      "answer": [
+        "hálózati állomás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "routing",
+      "answer": [
+        "forgalomirányítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "switch",
+      "answer": [
+        "hálózati kapcsoló"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "wired",
+      "answer": [
+        "vezetékes"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "wireless",
+      "answer": [
+        "vezeték nélküli"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "channel",
+      "answer": [
+        "csatorna"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "coaxial cable",
+      "answer": [
+        "koax kábel"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "optical cable",
+      "answer": [
+        "optikai kábel"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "twisted pair copper",
+      "answer": [
+        "sodort réz érpár"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "full mesh topology",
+      "answer": [
+        "teljesen összekötött topológia"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "flow (data flow)",
+      "answer": [
+        "adatfolyam"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "resource",
+      "answer": [
+        "erőforrás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "reservation",
+      "answer": [
+        "előre foglalás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "on demand",
+      "answer": [
+        "igény szerinti"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "circuit switched network",
+      "answer": [
+        "áramkör kapcsolt hálózat"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "packet switched network",
+      "answer": [
+        "csomagkapcsolt hálózat"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "failure",
+      "answer": [
+        "meghibásodás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "Internet service provider (ISP)",
+      "answer": [
+        "Internet szolgáltató"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "network protocol",
+      "answer": [
+        "hálózati protokoll"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "application layer",
+      "answer": [
+        "alkalmazási réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "transport layer",
+      "answer": [
+        "szállítói réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "network layer",
+      "answer": [
+        "hálózati réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "data link layer",
+      "answer": [
+        "adatkapcsolati réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "physical layer",
+      "answer": [
+        "fizikai réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "session layer",
+      "answer": [
+        "munkamenet réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "representaion layer",
+      "answer": [
+        "megjelenítési réteg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "service",
+      "answer": [
+        "szolgáltatás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "interface",
+      "answer": [
+        "interfész"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "per-hop",
+      "answer": [
+        "ugrásonkénti"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "reliability",
+      "answer": [
+        "megbízhatóság"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "flow control",
+      "answer": [
+        "folyamvezérlés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "addressing",
+      "answer": [
+        "címzés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "address",
+      "answer": [
+        "cím"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "frame",
+      "answer": [
+        "keret"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "packet",
+      "answer": [
+        "csomag"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "segment",
+      "answer": [
+        "szegmens"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "message",
+      "answer": [
+        "üzenet"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "speed",
+      "answer": [
+        "sebesség"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "flexibility",
+      "answer": [
+        "rugalmasság"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "delay",
+      "answer": [
+        "késleltetés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "loss",
+      "answer": [
+        "vesztés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "throughput",
+      "answer": [
+        "átvitel"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "signal propagation",
+      "answer": [
+        "jelterjedés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "processing",
+      "answer": [
+        "feldolgozás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "queueing",
+      "answer": [
+        "sorban állás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "bandwidth",
+      "answer": [
+        "sávszélesség"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "speed of light",
+      "answer": [
+        "fénysebesség"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "rate",
+      "answer": [
+        "ráta"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "burst",
+      "answer": [
+        "löket"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "frequency",
+      "answer": [
+        "frekvencia"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "noise",
+      "answer": [
+        "zaj"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "symbol",
+      "answer": [
+        "szimbólum"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "wavelength",
+      "answer": [
+        "hullámhossz"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "microwave",
+      "answer": [
+        "mikrohullám"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "encoding",
+      "answer": [
+        "kódolás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "baseband",
+      "answer": [
+        "alapsáv"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "broadband",
+      "answer": [
+        "szélessáv"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "modulation",
+      "answer": [
+        "moduláció"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "amplitude",
+      "answer": [
+        "amplitúdó"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "phase",
+      "answer": [
+        "fázis"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "frequency division",
+      "answer": [
+        "frekvencia osztás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "medium",
+      "answer": [
+        "közeg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "byte stuffing",
+      "answer": [
+        "bájt beszúrás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "bit stuffing",
+      "answer": [
+        "bit beszúrás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "bit error",
+      "answer": [
+        "bit hiba"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "parity bit",
+      "answer": [
+        "paritás bit"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "forward error correction (FEC)",
+      "answer": [
+        "előre hibajavítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "checksum",
+      "answer": [
+        "ellenörző összeg"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "stop and wait protocol",
+      "answer": [
+        "megáll és vár protokoll"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "alternating bit protocol",
+      "answer": [
+        "alternáló bit protokoll"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "utilization",
+      "answer": [
+        "kihasználtság"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "sequence number",
+      "answer": [
+        "sorszám"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "selective repeat",
+      "answer": [
+        "szelektív ismétlés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "collision",
+      "answer": [
+        "ütközés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "bitmap protocol",
+      "answer": [
+        "bit-térkép protokoll"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "binary countdown",
+      "answer": [
+        "bináris visszaszámlálás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "adaptive tree protocol",
+      "answer": [
+        "adaptív fa protokoll"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "load",
+      "answer": [
+        "terhelés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "fairness",
+      "answer": [
+        "fairség"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "probability",
+      "answer": [
+        "valószínűség"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "distribution",
+      "answer": [
+        "eloszlás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "loop",
+      "answer": [
+        "hurok"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "spanning tree",
+      "answer": [
+        "feszítőfa"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "bridge",
+      "answer": [
+        "híd"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "root",
+      "answer": [
+        "gyökér"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "node",
+      "answer": [
+        "csomópont"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "path",
+      "answer": [
+        "útvonal"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "scalability",
+      "answer": [
+        "skálázódás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "performance",
+      "answer": [
+        "teljesítmény"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "efficiency",
+      "answer": [
+        "hatékonyság"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "forwarding table",
+      "answer": [
+        "továbbító tábla"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "packet forwarding",
+      "answer": [
+        "csomagtovábbítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "packet scheduling",
+      "answer": [
+        "csomag ütmezés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "sink tree",
+      "answer": [
+        "nyelőfa"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "shortest path",
+      "answer": [
+        "legrövidebb út"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "distance vector",
+      "answer": [
+        "távolság vektor"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "link state",
+      "answer": [
+        "kapcsolatállapot"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "iteration",
+      "answer": [
+        "iteráció"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "count to infinity",
+      "answer": [
+        "végetelenig számolás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "reverse path forwarding",
+      "answer": [
+        "visszairányú továbbítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "multicasting",
+      "answer": [
+        "többes-küldés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "header",
+      "answer": [
+        "fejléc"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "field",
+      "answer": [
+        "mező"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "source",
+      "answer": [
+        "forrás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "destination",
+      "answer": [
+        "cél (állomás)"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "offset",
+      "answer": [
+        "eltolás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "flat",
+      "answer": [
+        "sík"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "hierarchical",
+      "answer": [
+        "hierarchikus"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "aggregation",
+      "answer": [
+        "aggregálás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "network address translation (NAT)",
+      "answer": [
+        "hálózati címfordítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "broadcasting",
+      "answer": [
+        "adatszórás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "packet fragmentation",
+      "answer": [
+        "csomag darabolás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "neighbor",
+      "answer": [
+        "szomszéd"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "next hop",
+      "answer": [
+        "következő ugrás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "cost",
+      "answer": [
+        "költség"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "autonomous system",
+      "answer": [
+        "autonóm rendszer"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "path vector",
+      "answer": [
+        "útvonal vektor"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "policy",
+      "answer": [
+        "házirend"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "customer",
+      "answer": [
+        "ügyfél"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "source routing",
+      "answer": [
+        "forrás forgalomirányítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "acknowledgement",
+      "answer": [
+        "nyugta"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "advertised window",
+      "answer": [
+        "meghírdetett ablak"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "source spoofing",
+      "answer": [
+        "forrás hamisítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "maximum segment size",
+      "answer": [
+        "maximális szegmens méret"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "sliding window",
+      "answer": [
+        "csúszóablak"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "round-trip time",
+      "answer": [
+        "körülfordulási idő"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "virual private network (VPN)",
+      "answer": [
+        "virtuális magánhálózat"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "tunnel",
+      "answer": [
+        "alagút"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "congestion",
+      "answer": [
+        "torlódás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "buffer",
+      "answer": [
+        "puffer"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "cliff",
+      "answer": [
+        "szírt"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "knee",
+      "answer": [
+        "könyök"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "congestion control",
+      "answer": [
+        "torlódás vezérlés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "congestion avoidance",
+      "answer": [
+        "torlódás elkerülés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "slow start",
+      "answer": [
+        "lassú indulás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "fast retransmit",
+      "answer": [
+        "gyors újraküldés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "fast recovery",
+      "answer": [
+        "gyors helyreállítás"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "cubic function",
+      "answer": [
+        "köbös függvény"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "explicit congestion notification (ECN)",
+      "answer": [
+        "explicit torlódás jelzés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "data center",
+      "answer": [
+        "adatközpont"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "query",
+      "answer": [
+        "lekérdezés"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "domain name system (DNS)",
+      "answer": [
+        "domén név rendszer"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "zone file",
+      "answer": [
+        "zóna fájl"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "local",
+      "answer": [
+        "helyi"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "server",
+      "answer": [
+        "szerver"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "client",
+      "answer": [
+        "kliens"
+      ]
+    },
+    {
+      "category": "Angol → magyar",
+      "type": "text",
+      "question": "cache",
+      "answer": [
+        "gyorsítótár"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hálózati él",
+      "answer": [
+        "link"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hálózati állomás",
+      "answer": [
+        "host"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "forgalomirányítás",
+      "answer": [
+        "routing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hálózati kapcsoló",
+      "answer": [
+        "switch"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "vezetékes",
+      "answer": [
+        "wired"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "vezeték nélküli",
+      "answer": [
+        "wireless"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csatorna",
+      "answer": [
+        "channel"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "koax kábel",
+      "answer": [
+        "coaxial cable"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "optikai kábel",
+      "answer": [
+        "optical cable"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "sodort réz érpár",
+      "answer": [
+        "twisted pair copper"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "teljesen összekötött topológia",
+      "answer": [
+        "full mesh topology"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "adatfolyam",
+      "answer": [
+        "flow (data flow)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "erőforrás",
+      "answer": [
+        "resource"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "előre foglalás",
+      "answer": [
+        "reservation"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "igény szerinti",
+      "answer": [
+        "on demand"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "áramkör kapcsolt hálózat",
+      "answer": [
+        "circuit switched network"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csomagkapcsolt hálózat",
+      "answer": [
+        "packet switched network"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "meghibásodás",
+      "answer": [
+        "failure"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "Internet szolgáltató",
+      "answer": [
+        "Internet service provider (ISP)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hálózati protokoll",
+      "answer": [
+        "network protocol"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "alkalmazási réteg",
+      "answer": [
+        "application layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szállítói réteg",
+      "answer": [
+        "transport layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hálózati réteg",
+      "answer": [
+        "network layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "adatkapcsolati réteg",
+      "answer": [
+        "data link layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "fizikai réteg",
+      "answer": [
+        "physical layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "munkamenet réteg",
+      "answer": [
+        "session layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "megjelenítési réteg",
+      "answer": [
+        "representaion layer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szolgáltatás",
+      "answer": [
+        "service"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "interfész",
+      "answer": [
+        "interface"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "ugrásonkénti",
+      "answer": [
+        "per-hop"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "megbízhatóság",
+      "answer": [
+        "reliability"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "folyamvezérlés",
+      "answer": [
+        "flow control"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "címzés",
+      "answer": [
+        "addressing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "cím",
+      "answer": [
+        "address"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "keret",
+      "answer": [
+        "frame"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csomag",
+      "answer": [
+        "packet"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szegmens",
+      "answer": [
+        "segment"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "üzenet",
+      "answer": [
+        "message"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "sebesség",
+      "answer": [
+        "speed"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "rugalmasság",
+      "answer": [
+        "flexibility"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "késleltetés",
+      "answer": [
+        "delay"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "vesztés",
+      "answer": [
+        "loss"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "átvitel",
+      "answer": [
+        "throughput"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "jelterjedés",
+      "answer": [
+        "signal propagation"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "feldolgozás",
+      "answer": [
+        "processing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "sorban állás",
+      "answer": [
+        "queueing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "sávszélesség",
+      "answer": [
+        "bandwidth"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "fénysebesség",
+      "answer": [
+        "speed of light"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "ráta",
+      "answer": [
+        "rate"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "löket",
+      "answer": [
+        "burst"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "frekvencia",
+      "answer": [
+        "frequency"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "zaj",
+      "answer": [
+        "noise"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szimbólum",
+      "answer": [
+        "symbol"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hullámhossz",
+      "answer": [
+        "wavelength"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "mikrohullám",
+      "answer": [
+        "microwave"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "kódolás",
+      "answer": [
+        "encoding"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "alapsáv",
+      "answer": [
+        "baseband"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szélessáv",
+      "answer": [
+        "broadband"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "moduláció",
+      "answer": [
+        "modulation"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "amplitúdó",
+      "answer": [
+        "amplitude"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "fázis",
+      "answer": [
+        "phase"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "frekvencia osztás",
+      "answer": [
+        "frequency division"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "közeg",
+      "answer": [
+        "medium"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "bájt beszúrás",
+      "answer": [
+        "byte stuffing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "bit beszúrás",
+      "answer": [
+        "bit stuffing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "bit hiba",
+      "answer": [
+        "bit error"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "paritás bit",
+      "answer": [
+        "parity bit"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "előre hibajavítás",
+      "answer": [
+        "forward error correction (FEC)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "ellenörző összeg",
+      "answer": [
+        "checksum"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "megáll és vár protokoll",
+      "answer": [
+        "stop and wait protocol"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "alternáló bit protokoll",
+      "answer": [
+        "alternating bit protocol"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "kihasználtság",
+      "answer": [
+        "utilization"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "sorszám",
+      "answer": [
+        "sequence number"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szelektív ismétlés",
+      "answer": [
+        "selective repeat"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "ütközés",
+      "answer": [
+        "collision"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "bit-térkép protokoll",
+      "answer": [
+        "bitmap protocol"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "bináris visszaszámlálás",
+      "answer": [
+        "binary countdown"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "adaptív fa protokoll",
+      "answer": [
+        "adaptive tree protocol"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "terhelés",
+      "answer": [
+        "load"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "fairség",
+      "answer": [
+        "fairness"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "valószínűség",
+      "answer": [
+        "probability"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "eloszlás",
+      "answer": [
+        "distribution"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hurok",
+      "answer": [
+        "loop"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "feszítőfa",
+      "answer": [
+        "spanning tree"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "híd",
+      "answer": [
+        "bridge"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "gyökér",
+      "answer": [
+        "root"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csomópont",
+      "answer": [
+        "node"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "útvonal",
+      "answer": [
+        "path"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "skálázódás",
+      "answer": [
+        "scalability"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "teljesítmény",
+      "answer": [
+        "performance"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hatékonyság",
+      "answer": [
+        "efficiency"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "továbbító tábla",
+      "answer": [
+        "forwarding table"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csomagtovábbítás",
+      "answer": [
+        "packet forwarding"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csomag ütmezés",
+      "answer": [
+        "packet scheduling"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "nyelőfa",
+      "answer": [
+        "sink tree"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "legrövidebb út",
+      "answer": [
+        "shortest path"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "távolság vektor",
+      "answer": [
+        "distance vector"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "kapcsolatállapot",
+      "answer": [
+        "link state"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "iteráció",
+      "answer": [
+        "iteration"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "végetelenig számolás",
+      "answer": [
+        "count to infinity"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "visszairányú továbbítás",
+      "answer": [
+        "reverse path forwarding"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "többes-küldés",
+      "answer": [
+        "multicasting"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "fejléc",
+      "answer": [
+        "header"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "mező",
+      "answer": [
+        "field"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "forrás",
+      "answer": [
+        "source"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "cél (állomás)",
+      "answer": [
+        "destination"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "eltolás",
+      "answer": [
+        "offset"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "sík",
+      "answer": [
+        "flat"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hierarchikus",
+      "answer": [
+        "hierarchical"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "aggregálás",
+      "answer": [
+        "aggregation"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "hálózati címfordítás",
+      "answer": [
+        "network address translation (NAT)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "adatszórás",
+      "answer": [
+        "broadcasting"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csomag darabolás",
+      "answer": [
+        "packet fragmentation"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szomszéd",
+      "answer": [
+        "neighbor"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "következő ugrás",
+      "answer": [
+        "next hop"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "költség",
+      "answer": [
+        "cost"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "autonóm rendszer",
+      "answer": [
+        "autonomous system"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "útvonal vektor",
+      "answer": [
+        "path vector"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "házirend",
+      "answer": [
+        "policy"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "ügyfél",
+      "answer": [
+        "customer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "forrás forgalomirányítás",
+      "answer": [
+        "source routing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "nyugta",
+      "answer": [
+        "acknowledgement"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "meghírdetett ablak",
+      "answer": [
+        "advertised window"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "forrás hamisítás",
+      "answer": [
+        "source spoofing"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "maximális szegmens méret",
+      "answer": [
+        "maximum segment size"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "csúszóablak",
+      "answer": [
+        "sliding window"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "körülfordulási idő",
+      "answer": [
+        "round-trip time"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "virtuális magánhálózat",
+      "answer": [
+        "virual private network (VPN)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "alagút",
+      "answer": [
+        "tunnel"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "torlódás",
+      "answer": [
+        "congestion"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "puffer",
+      "answer": [
+        "buffer"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szírt",
+      "answer": [
+        "cliff"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "könyök",
+      "answer": [
+        "knee"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "torlódás vezérlés",
+      "answer": [
+        "congestion control"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "torlódás elkerülés",
+      "answer": [
+        "congestion avoidance"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "lassú indulás",
+      "answer": [
+        "slow start"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "gyors újraküldés",
+      "answer": [
+        "fast retransmit"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "gyors helyreállítás",
+      "answer": [
+        "fast recovery"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "köbös függvény",
+      "answer": [
+        "cubic function"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "explicit torlódás jelzés",
+      "answer": [
+        "explicit congestion notification (ECN)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "adatközpont",
+      "answer": [
+        "data center"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "lekérdezés",
+      "answer": [
+        "query"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "domén név rendszer",
+      "answer": [
+        "domain name system (DNS)"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "zóna fájl",
+      "answer": [
+        "zone file"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "helyi",
+      "answer": [
+        "local"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "szerver",
+      "answer": [
+        "server"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "kliens",
+      "answer": [
+        "client"
+      ]
+    },
+    {
+      "category": "Magyar → angol",
+      "type": "text",
+      "question": "gyorsítótár",
+      "answer": [
+        "cache"
+      ]
+    }
+  ]
+}
