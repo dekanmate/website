@@ -1009,3 +1009,7 @@ input.text-answer:disabled { opacity: 1; -webkit-text-fill-color: var(--fg); }
 .star-button.on { color: #e3a008; }
 .star-button.pop { animation: pop 0.3s var(--ease); }
 .text-unanswered { color: var(--muted); font-style: italic; }
+
+/* Home page: section title */
+.section-title { margin-top: 2.5rem; font-size: 1.1rem; font-weight: 600; }
+main > p + p { margin-top: 0.6rem; }
