@@ -42,10 +42,10 @@
       "type": "multiple",
       "question": "Hogyan definiáljuk az optimális költség fogalmát?",
       "options": [
-        "Egy csúcsból csúcsok halmazába vezető utak költségeinek infínuma.",
+        "Egy csúcsból csúcsok halmazába vezető utak költségeinek infimuma.",
         "Egy csúcsból egy másik csúcsba vezető utak költségeinek minimuma.",
         "Egy csúcsból csúcsok halmazába vezető utak költségeinek minimuma.",
-        "Egy csúcsból egy másik csúcsba vezető utak költségeinek infínuma."
+        "Egy csúcsból egy másik csúcsba vezető utak költségeinek infimuma."
       ],
       "answer": [1, 2]
     },
@@ -95,7 +95,7 @@
         "Csúcsaiba véges sok irányított él fut be.",
         "Végtelen sok csúcsa lehet."
       ],
-      "answer": [1, 3]
+      "answer": [0, 1, 3]
     },
     {
       "category": "1. MI fogalma",
@@ -203,7 +203,7 @@
         "kezdő állapot vagy annak leírása",
         "heurisztika"
       ],
-      "answer": [1, 3]
+      "answer": [0, 1, 3]
     },
     {
       "category": "2. Modellezés",
@@ -263,7 +263,7 @@
         "Művelet: irányított él",
         "dekompozíciós művelet: hiperút"
       ],
-      "answer": [0, 1, 2, 3]
+      "answer": [0, 1, 2]
     },
     {
       "category": "2. Modellezés",
@@ -294,7 +294,7 @@
       "type": "single",
       "question": "Az alábbi módszerek közül melyiknél változhat futás közben a globális munkaterület mérete?",
       "options": [
-        "Szimultán hűtésnél",
+        "Szimulált hűtésnél",
         "Tabu keresésnél",
         "Hegymászó módszernél",
         "Véletlen újra indított hegymászó módszernél"
@@ -306,12 +306,12 @@
       "type": "multiple",
       "question": "Melyik állítás NEM igaz a lokális keresésekre az alábbiak közül?",
       "options": [
-        "Az aktuális csúcs környezetéből választja az út aktuális csúcsot",
+        "Az aktuális csúcs környezetéből választja az új aktuális csúcsot",
         "Memóriája az aktuális csúcs környezetének tárolására korlátozódik",
-        "Ezek mohó stratégájú algoritmusok",
+        "Ezek mohó stratégiájú algoritmusok",
         "Csak egy lokálisan legjobb megoldást képes megtalálni"
       ],
-      "answer": [2, 3]
+      "answer": [3]
     },
     {
       "category": "3. Lokális keresések",
@@ -328,7 +328,7 @@
     {
       "category": "3. Lokális keresések",
       "type": "single",
-      "question": "Hány helyen használ a szimultán hűtés algoritmusa véletlenített módszert?",
+      "question": "Hány helyen használ a szimulált hűtés algoritmusa véletlenített módszert?",
       "options": [
         "Kettő. A következő csúcs kiválasztásához, illetve annak elfogadásához",
         "Egy. A következő aktuális csúcs kiválasztásához",
@@ -378,7 +378,7 @@
       "type": "multiple",
       "question": "Melyek az alábbiak közül a hegymászó módszer hátrányai?",
       "options": [
-        "Kicsit a memória igénye",
+        "Kicsi a memória igénye",
         "Nem garantál optimális megoldást",
         "Körök mentén végtelen működésbe kezdhet",
         "Zsákutcába érve a keresés megáll"
@@ -393,7 +393,7 @@
         "Nagyobb információ tartalom mellett egy lépés futási ideje nő",
         "Minél nagyobb az információ tartalom, annál jobb lesz a hatékonysága",
         "Minél kisebb az információ tartalma, annál gyorsabban tud új lépést választani",
-        "Nagyobb információ tartalom mellet a lépések száma csökkenhet"
+        "Nagyobb információ tartalom mellett a lépések száma csökkenhet"
       ],
       "answer": [0, 2, 3]
     },
@@ -404,7 +404,7 @@
       "options": [
         "Lokális nyaláb keresés (local beam search)",
         "Véletlen újraindított keresés (random restart search)",
-        "Szimultán hűtés algoritmusa",
+        "Szimulált hűtés algoritmusa",
         "Tabu keresés"
       ],
       "answer": [0, 1, 2]
@@ -452,7 +452,7 @@
       "options": [
         "A startcsúcsból kiinduló egyik utat és annak csúcsaiból kivezető még nem vizsgált éleket.",
         "Az eddig bejárt részgráfot és külön annak a startcsúcsból kiinduló egyik útját annak csúcsaiból kivezető még nem vizsgált élekkel együtt",
-        "Ez eddig bejárt startcsúcsból kiinduló utakat azok csúcsaiból kivezető még nem vizsgált élekkel együtt",
+        "Az eddig bejárt startcsúcsból kiinduló utakat azok csúcsaiból kivezető még nem vizsgált élekkel együtt",
         "A reprezentációs gráfot és külön annak a startcsúcsból kiinduló egyik útját"
       ],
       "answer": [0]
@@ -463,9 +463,9 @@
       "question": "Melyek a visszalépéses keresés keresési szabályai?",
       "options": [
         "A nyilvántartott út kiterjesztése, illetve a visszalépés",
-        "A nyilvántartott út végcsúcsácsól kivezető egyik él hozzávétele az úthoz, illetve az út utolsó élének elvétele",
+        "A nyilvántartott út végcsúcsából kivezető egyik él hozzávétele az úthoz, illetve az út utolsó élének elvétele",
         "A nyilvántartott úthoz egy újabb kivezető él hozzávétele, illetve az utolsó él elvétele",
-        "A nyilvántartott út utolsó csúcsának kiterjesztése, illetve az utolsó él elvétel"
+        "A nyilvántartott út utolsó csúcsának kiterjesztése, illetve az utolsó él elvétele"
       ],
       "answer": [1]
     },
@@ -523,7 +523,7 @@
       "question": "Mely állítások NEM igazak a visszalépéses keresés második változatára?",
       "options": [
         "Képes megtalálni a legrövidebb megoldást, ha van",
-        "Ha van megoldást a mélységi korláton belül akkor talál megoldást",
+        "Ha van megoldás a mélységi korláton belül akkor talál megoldást",
         "A körfigyelés önmagában is elég ahhoz, hogy garantáltan termináljon",
         "A mélységi korlát figyelés önmagában is elég ahhoz, hogy garantáltan termináljon"
       ],
@@ -534,7 +534,7 @@
       "type": "multiple",
       "question": "Melyek az alábbiak közül a visszalépéses keresés előnyei?",
       "options": [
-        "Véges g-gráfban optimális megoldást talált",
+        "Véges g-gráfban optimális megoldást talál",
         "Mindig terminál",
         "Ha van (mélységi korláton belül) megoldása, akkor talál egyet",
         "Kicsi a memória igénye"
@@ -570,7 +570,7 @@
       "type": "single",
       "question": "Mit tartalmaz a gráfkeresés globális munkaterülete?",
       "options": [
-        "A startcsúcsól kiinduló eddig felfedezett összes utat a nyílt csúcsokkal együtt",
+        "A startcsúcsból kiinduló eddig felfedezett összes utat a nyílt csúcsokkal együtt",
         "A reprezentációs gráfot, de külön megcímkézve benne a már bejárt csúcsokkal",
         "A reprezentációs gráf egy tetszőleges részgráfját",
         "Csak a nyílt csúcsok halmazát"
@@ -631,7 +631,7 @@
       "question": "Mit mutat a gráfkereséseknél a költségfüggvény (g)?",
       "options": [
         "A startcsúcsból a keresőgráfbeli csúcsokhoz, a keresőgráfban vezető egyik út költségét",
-        "A startcsúcsból a keresőgráfbeli csúcsokhoz vezető egyik új költségét",
+        "A startcsúcsból a keresőgráfbeli csúcsokhoz vezető egyik út költségét",
         "A startcsúcsból a keresőgráfbeli csúcsokhoz, a keresőgráfban vezető legolcsóbb út költségét",
         "A startcsúcsból a keresőgráfbeli csúcsokhoz a szülőre visszamutató pointerfüggvény által kijelölt út költségét"
       ],
@@ -654,7 +654,7 @@
       "type": "multiple",
       "question": "Hogyan lehet a keresőgráf korrektségét fenntartani?",
       "options": [
-        "Minden kiterjesztés után bejárjuk a kiterjesztéssel elért gyerekcsúcsok leszármazottiat (ha vannak), és kijavítjuk azok korrektségét",
+        "Minden kiterjesztés után bejárjuk a kiterjesztéssel elért gyerekcsúcsok leszármazottait (ha vannak), és kijavítjuk azok korrektségét",
         "Olyan kiértékelő függvényt használunk, amely kizárja, hogy egy már korábban kiterjesztett csúcshoz minden addiginál olcsóbb odavezető utat találjunk a startcsúcsból",
         "Visszahelyezzük az OPEN halmazba azt a zárt csúcsot, amelyhez minden eddiginél olcsóbb odavezető utat találunk a startcsúcsból",
         "Amikor egy minden eddiginél olcsóbb odavezető utat találunk egy csúcshoz, akkor módosítjuk a szülőre visszamutató pointerfüggvény értékét és a költségfüggvény értékét"
@@ -681,7 +681,7 @@
         "Véges g-gráfban mindig terminál",
         "Egy csúcsot legfeljebb véges sokszor terjesztett ki még végtelen nagy g-gráfok esetén is",
         "Véges g-gráfban talál megoldást, ha van",
-        "Véges g-gráfban optimális megoldást talál, ha van megoldást"
+        "Véges g-gráfban optimális megoldást talál, ha van megoldás"
       ],
       "answer": [0, 1, 2]
     },
@@ -884,7 +884,7 @@
       "options": [
         "Győztes végállásba vezető játszmáinak összessége",
         "A győztes végállásba vezető egyik játszmája",
-        "Azon győztes végállásba vezető játszmáinak összessége, amelyeik közül valamelyiket biztosan végig tudja játszani, ha nem hibázik",
+        "Azon győztes végállásba vezető játszmáinak összessége, amelyek közül valamelyiket biztosan végig tudja játszani, ha nem hibázik",
         "Győztes végállásainak összessége"
       ],
       "answer": [2]
@@ -906,8 +906,8 @@
       "type": "multiple",
       "question": "Hogyan lehet megtudni, hogy kinek van győztes stratégiája egy két kimenetelű kétszemélyes játékban?",
       "options": [
-        "úgy, hogy a minimax algoritmust alkalmazzuk a teljes játékfára, úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1et rendelünk. Ha a gyökérbe felfutatot érték +1, akkor az első játékosnak van győztes stratégiája, egyébként a másodiknak.",
-        "A játékfa leveleit megcímkézzük annak a játékosnak a nevével, aki a levélcsúccsal jelzet állásban nyerni fog. Szintről szintre felfelé haladva, az Y játékos szintjén lévő csúcs, ha van Y címkéjű gyereke, akkor Y címkét kap, különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
+        "úgy, hogy a minimax algoritmust alkalmazzuk a teljes játékfára, úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1et rendelünk. Ha a gyökérbe felfuttatott érték +1, akkor az első játékosnak van győztes stratégiája, egyébként a másodiknak.",
+        "A játékfa leveleit megcímkézzük annak a játékosnak a nevével, aki a levélcsúccsal jelzett állásban nyerni fog. Szintről szintre felfelé haladva, az Y játékos szintjén lévő csúcs, ha van Y címkéjű gyereke, akkor Y címkét kap, különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
         "Átalakítjuk a játékfát ÉS/VAGY fává, és ebben keresünk olyan gyökérből induló hiperutat, amely vagy kizárólag az egyik, vagy kizárólag a másik játékos csupa győztes levélcsúcsába vezet.",
         "Nem lehetséges véges lépésben megválaszolni ezt a kérdést."
       ],
@@ -942,7 +942,7 @@
       "type": "multiple",
       "question": "Mely állítások igazak az alábbiak közül a játékfára?",
       "options": [
-        "Szintjei a soron következő játékost szimbolizáljak",
+        "Szintjei a soron következő játékost szimbolizálják",
         "Levelei a győztes állásokat szimbolizálják",
         "Csúcsai a játék állásait szimbolizálják",
         "Ágai a lehetséges játszmákat szimbolizálják"
@@ -1159,9 +1159,9 @@
       "question": "Melyek a p || q és a !p || !q rezolvensei?",
       "options": [
         "p || q || !q és q || p || !q",
-        "p ||!q és q || !q",
+        "p || !p és q || !q",
         "üres klóz",
-        "nem rezerválhatóak"
+        "nem rezolválhatóak"
       ],
       "answer": [1]
     },
@@ -1209,7 +1209,7 @@
         "A tényállás egy L_{1} ||...|| L_{n} egzisztenciálisan kvantált formula...",
         "A szabályok L->W alakúak, ahol W egy ÉS/VAGY formula, L egy literál és minden változó univerzálisan kvantált",
         "A célállás egy univerzálisan kvantált ÉS/VAGY formula",
-        "A szabályok L->W alakúak, ahol W egy ÉS/VAGY formula, L egy literál, és minden változó univerzálisan kvantált"
+        "A szabályok W->L alakúak, ahol W egy ÉS/VAGY formula, L egy literál, és minden változó univerzálisan kvantált"
       ],
       "answer": [1]
     },
@@ -1232,7 +1232,7 @@
       "options": [
         "Ha elakad (nem tud újabb klózt előállítani), akkor a kiinduló klózhalmaz kielégíthető",
         "Ha üres klózzal terminál, akkor a kiinduló klózhalmaz kielégíthetetlen",
-        "Kicsit a futási ideje",
+        "Kicsi a futási ideje",
         "Mindig elő tudja állítani az üres klózt"
       ],
       "answer": [0, 1]
@@ -1247,7 +1247,7 @@
         "Ha a kiinduló klózhalmaz kielégíthető, akkor nem állítja elő az üres klózt",
         "Minden A_{1}, ... ,A_{n} => C alakú tétel bizonyítására vagy cáfolására alkalmas"
       ],
-      "answer": [1, 2]
+      "answer": [0, 1]
     },
     {
       "category": "9. Automatikus következtetés",
@@ -1387,9 +1387,9 @@
       "question": "Az alábbiak közül melyek igazak a valószínűségi hálókra",
       "options": [
         "Egyetlen célcsúcsa van",
-        "Irányított élei a valószínűségi változók közötti közvetlen ok-okozati összefüggések mutatják",
+        "Irányított élei a valószínűségi változók közötti közvetlen ok-okozati összefüggéseket mutatják",
         "Az éleiről elhagyva az irányítást a hálóból egy irányítatlan fát kapunk",
-        "Csúcsai egy adott tárgykör valószínűségét változóit reprezentálják"
+        "Csúcsai egy adott tárgykör valószínűségi változóit reprezentálják"
       ],
       "answer": [1, 3]
     },
@@ -1482,7 +1482,7 @@
       "type": "single",
       "question": "Hogyan értékelünk ki a döntési fa építése során egy levélcsúcsot akkor, ha nem tartoznak hozzá tanító minták?",
       "options": [
-        "Iyen eset nem fordulhat elő.",
+        "Ilyen eset nem fordulhat elő.",
         "A szülőcsúcsához tartozó attribútumok alapján.",
         "A szülőcsúcsához tartozó tanítóminták alapján.",
         "A csúcshoz tartozó attribútumok alapján, ha vannak ilyenek, különben véletlenszerű értéket kap."
@@ -1499,7 +1499,7 @@
         "Kiértékeletlen levélcsúcsok.",
         "Attribútummal címkézett belső csúcsok."
       ],
-      "answer": [0, 1, 2]
+      "answer": [0, 2, 3]
     },
     {
       "category": "11. Gépi tanulás",
@@ -1677,7 +1677,7 @@
         "A neuronok „bias” bemenete.",
         "A tanító minták száma és a tanulási együttható.",
         "A neuronokban használt kimeneti függvények.",
-        "A neuronok súlytényzői."
+        "A neuronok súlytényezői."
       ],
       "answer": [3]
     },
@@ -1780,17 +1780,6 @@
     {
       "category": "13. Egyéb talált kérdések",
       "type": "single",
-      "question": "Hogyan szokták az egyeneseket kódolni?",
-      "options": [
-        "Úgy, hogy a kód darabjai az egyed egy-egy tulajdonságát mutassa.",
-        "Úgy, hogy az egyed kódja egy kromoszóma legyen.",
-        "Úgy, hogy a kódolás és a dekódolás is hatékony legyen."
-      ],
-      "answer": [0]
-    },
-    {
-      "category": "13. Egyéb talált kérdések",
-      "type": "single",
       "question": "Hogyan nevezzük a gráfkeresések globális munkaterületén tárolt gráfot?",
       "options": [
         "keresőgráf",
@@ -1807,7 +1796,7 @@
       "options": [
         "Olyan sorozatot, amelynek elemei a hiperút csúcsaiból álló sorozatok.",
         "A hiperút összes csúcsát egyszer tartalmazó meghatározott sorrendű sorozat.",
-        "A hiperút összes hiperélét egyszer tartalmazó eghatározás.",
+        "A hiperút összes hiperélét egyszer tartalmazó meghatározás.",
         "A hiperút összes csúcsából összeállított meghatározott sorrendű sorozatot."
       ],
       "answer": [0]
@@ -1863,18 +1852,6 @@
     {
       "category": "13. Egyéb talált kérdések",
       "type": "single",
-      "question": "Mit tartalmaz a visszalépéses keresések globális munkaterülete?",
-      "options": [
-        "A reprezentációs gráfot és külön annak a startcsúcsból kiinduló egyik útját.",
-        "Az eddig bejárt részgráfot és külön annak a startcsúcsból kiinduló egyik útját annak csúcsaiból kivezető még nem vizsgált élekkel együtt.",
-        "Az eddig bejárt startcsúcsból kiinduló utakat azok csúcsaiból kivezető még nem vizsgált élekkel együtt",
-        "A startcsúcsból kiinduló egyik utat és annak csúcsaiból kivezető még nem vizsgált éleket"
-      ],
-      "answer": [3]
-    },
-    {
-      "category": "13. Egyéb talált kérdések",
-      "type": "single",
       "question": "A korlátkielégítési modellhez az alábbiak közül melyik reprezentációs gráfot érdemes elkészíteni?",
       "options": [
         "Olyan egy mélységű ÉS/VAGY fát, amelyben a gyökérből egy-egy hiperél vezet a modell érték n-eseihez.",
@@ -1890,9 +1867,9 @@
       "question": "Hogyan lehet megtudni, hogy kinek van nem-vesztő stratégiája egy három esélyes (győzelem, vereség, döntetlen) kimenetelű kétszemélyes játékban?",
       "options": [
         "Nem lehet véges lépésben megválaszolni ezt a kérdést.",
-        "A játékfa leveleit megcímkézzük annak a játékosnak a nevével (A vagy B), aki a levél csúccsal jelzett állásban nyerni fog, a döntetlen állásokhoz az X címkét írjuk. Szintről szintre felfelé haladva az Y játékos szintjén lévő csúcs, ha van Y cím gyereke akkor Y címkét kap, ha nincs, de van X címkéjű gyereke, akkor X címkét kap, különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
+        "A játékfa leveleit megcímkézzük annak a játékosnak a nevével (A vagy B), aki a levél csúccsal jelzett állásban nyerni fog, a döntetlen állásokhoz az X címkét írjuk. Szintről szintre felfelé haladva az Y játékos szintjén lévő csúcs, ha van Y címkéjű gyereke akkor Y címkét kap, ha nincs, de van X címkéjű gyereke, akkor X címkét kap, különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
         "Átalakítjuk a játékfát és/vagy fává és ebben keresünk olyan gyökérből induló hiperutat, amely vagy kizárólag az egyik, vagy kizárólag a másik játékos csupa győztes vagy döntetlen levélcsúcsába vezet.",
-        "A minimax algoritmussal ha a teljes játékfára alkalmazzuk úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1-et rendelünk a döntetlen állásokhoz 0-t. Ha a gyökérbe lefuttatott érték +1 akkor az első játékosnak győztes stratégiája van, ha 0 akkor mindkettőnek nemvesztő stratégiája, ha -1 akkor második játékosnak van győztes stratégiája."
+        "A minimax algoritmussal ha a teljes játékfára alkalmazzuk úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1-et rendelünk a döntetlen állásokhoz 0-t. Ha a gyökérbe felfuttatott érték +1 akkor az első játékosnak győztes stratégiája van, ha 0 akkor mindkettőnek nemvesztő stratégiája, ha -1 akkor második játékosnak van győztes stratégiája."
       ],
       "answer": [1, 3]
     },
@@ -1902,7 +1879,7 @@
       "question": "A félév során tanult módszerek közül melyik NEM tekinthető útkereső algoritmusnak?",
       "options": [
         "rezolúció",
-        "szimultált hűtés",
+        "szimulált hűtés",
         "B algoritmus",
         "k-legközelebbi szomszéd módszere"
       ],
