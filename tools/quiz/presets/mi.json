@@ -1912,15 +1912,15 @@
     },
     {
       "category": "13. Egyéb talált kérdések",
-      "type": "single",
-      "question": "Melyik állítás NEM igaz a visszalépéses keresés második változatára az alábbiak közül?",
+      "type": "multiple",
+      "question": "Mely állítások NEM igazak a visszalépéses keresés második változatára az alábbiak közül?",
       "options": [
         "Körmentes δ-gráfokon mindig talál megoldást, ha van.",
         "Véges körmentes δ-gráfokon mindig talál megoldást, ha van.",
         "Véges körmentes gráfokban mindig terminál.",
         "Véges körmentes gráfokban mindig talál megoldást, ha van."
       ],
-      "answer": [3],
+      "answer": [0, 1, 3],
       "explanation": "Bizonytalan: a PDF-ben ennél a kérdésnél tippként szerepel a megjelölt válasz."
     }
   ]
