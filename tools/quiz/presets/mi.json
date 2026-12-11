@@ -1,0 +1,1950 @@
+{
+  "title": "Mesterséges intelligencia",
+  "questions": [
+    {
+      "category": "1. MI fogalma",
+      "type": "single",
+      "question": "Az alábbiak közül melyik NEM utal a mesterséges intelligencia jelenlétére egy szoftverben?",
+      "options": [
+        "A megoldandó feladatnak hatalmas a problématere.",
+        "A szoftver viselkedése intelligens jegyeket mutat.",
+        "A szoftverbe különleges technológiák vannak beépítve.",
+        "A szoftver optimális megoldást talál a kitűzött problémához"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "single",
+      "question": "Mire utal egy algoritmussal kapcsolatban a kombinatorikus robbanás fogalma?",
+      "options": [
+        "Az algoritmus NP-teljes.",
+        "Az algoritmus végtelen ciklusba tud kerülni.",
+        "Az algoritmus kezelhetetlenül nagy memóriát igényel és/vagy a futási ideje óriási.",
+        "Az ilyen algoritmus nagyságrendekkel több megoldást tud előállítani adott időegység alatt."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "single",
+      "question": "Mit várunk el egy útkereső algoritmustól?",
+      "options": [
+        "Azt, hogy egy irányított gráfban egy adott csúcsból kiinduló megadott csúcsok valamelyikébe érkező irányított utat találjon meg.",
+        "Azt, hogy megadja egy irányított gráfban egy adott csúcsból kiinduló összes többi csúcsba vezető optimális költségű utat.",
+        "Azt, hogy egy irányított gráfban egy adott csúcsból kiinduló megadott csúcsok valamelyikébe érkező optimális költségű irányított utat találjon meg.",
+        "Azt, hogy megadja egy irányított gráfban egy adott csúcsból kiinduló összes többi csúcsba vezető valamelyik utat."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Hogyan definiáljuk az optimális költség fogalmát?",
+      "options": [
+        "Egy csúcsból csúcsok halmazába vezető utak költségeinek infínuma.",
+        "Egy csúcsból egy másik csúcsba vezető utak költségeinek minimuma.",
+        "Egy csúcsból csúcsok halmazába vezető utak költségeinek minimuma.",
+        "Egy csúcsból egy másik csúcsba vezető utak költségeinek infínuma."
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Mely állítások igazak az alábbiak közül (Turing/Kínai szoba)?",
+      "options": [
+        "A Turing kritérium cáfolataként született meg a kínai szoba elmélet.",
+        "A kínai szoba elmélet az MI szkeptikusok érveit erősíti.",
+        "A Turing kritérium az MI szkeptikusok érveit erősíti",
+        "A Turing kritérium és a kínai szoba elmélet egyaránt az erős MI hívők érveit erősítik."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Mikor nevezhetünk egy feladatot útkeresési problémának?",
+      "options": [
+        "Amikor egy gráfban keressük egy adott csúcsból az összes többibe vezető optimális utakat.",
+        "Amikor a megoldás egy irányított gráf egy útjának feleltethető meg.",
+        "Amikor a feladat problématerének elemei ugyanazon csúcsból kiinduló irányított utak.",
+        "Csak akkor, ha a feladat olyan állapottér modellel rendelkezik, amelyben a megoldást egy műveletsorozat írja le."
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Hogyan nyerhető ki egy útkeresési probléma megoldásakor kapott útból a feladat megoldása?",
+      "options": [
+        "Az út élei a feladat különböző megoldásait szimbolizálják.",
+        "Az út csúcsai a feladat különböző megoldásai.",
+        "Sokszor az út élei mutatják a feladat megoldásához szükséges lépéseket.",
+        "Néha az út végpontja szimbolizálja a feladat egy megoldását."
+      ],
+      "answer": [2, 3]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Mely állítások igazak egy δ-gráfra?",
+      "options": [
+        "Éleinek költsége pozitív valós szám.",
+        "Csúcsaiból véges sok irányított él indul ki.",
+        "Csúcsaiba véges sok irányított él fut be.",
+        "Végtelen sok csúcsa lehet."
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Egy útkeresési feladat gráfreprezentációjához meg kell adni a ...",
+      "options": [
+        "megoldási utakat",
+        "reprezentációs gráfot",
+        "startcsúcsot",
+        "alkalmazandó heurisztikákat"
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyek tartoznak a Turing kritériumok közé?",
+      "options": [
+        "természetes nyelvű kommunikáció",
+        "automatikus következtetés",
+        "megszerzett ismeret tárolása",
+        "optimális megoldás megtalálása"
+      ],
+      "answer": [0, 1, 2]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Állítsa párba: mely fogalmak kapcsolhatók egymáshoz!",
+      "options": [
+        "hatalmas problématér: kombinatorikus robbanás",
+        "kínai szoba elmélet: intuíció",
+        "útkeresési feladat: probléma modell",
+        "heurisztika: intuíció"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "1. MI fogalma",
+      "type": "multiple",
+      "question": "Egy hiperút egy bejárása",
+      "options": [
+        "nem lehet végtelen hosszú",
+        "a hiperút egy hiperélét legfeljebb annyiszor érinti, ahány közönséges irányított út vezet a hiperútban a hiperél kezdőcsúcsából a hiperél kezdőcsúcsába",
+        "a hiperút összes hiperélét legalább egyszer érinti.",
+        "kört nem tartalmazhat"
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "single",
+      "question": "Hogyan nem csökkenthető egy állapottér modell bonyolultsága",
+      "options": [
+        "Szigorítjuk az állapotok invariáns tulajdonságát",
+        "Csökkentjük a célállapotok számát",
+        "Növeljük az állapotok számát, de új műveleteket vezetünk be",
+        "Szigorítjuk a műveletek értelmezési tartományát"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "single",
+      "question": "Mitől nem függ egy reprezentációs gráf bonyolultsága?",
+      "options": [
+        "A csúcsai ki-be fok számától",
+        "A köreinek gyakoriságától, és hosszuk sokféleségétől",
+        "A csúcsainak és éleinek számától",
+        "A csúcsai be-fok számától"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "single",
+      "question": "Melyik NEM része a probléma dekompozíciós modelleknek?",
+      "options": [
+        "Dekompozíciós műveletek definiálása",
+        "Az állapotok definiálása",
+        "A kiinduló probléma leírása",
+        "Az egyszerű problémák megadása"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "single",
+      "question": "Milyen egy dekompozíciós operátor",
+      "options": [
+        "Egy probléma-sorozatot részsorozatokra bont fel.",
+        "Egy problémát megadott problémák egyikével helyettesít",
+        "Egy problémát több problémának a halmazára képez le",
+        "Egy problémát több problémának a sorozatára képez le"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyek NEM elemei az állapottér modellnek?",
+      "options": [
+        "műveletgráf",
+        "Állapotgráf",
+        "kezdő állapot vagy annak leírása",
+        "heurisztika"
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "multiple",
+      "question": "Mely állítások igazak az állapotgráfra az alábbiak közül?",
+      "options": [
+        "Célcsúcsai a modellezett feladat megoldásai",
+        "Csúcsai az állapotokat szimbolizálják",
+        "Élei a műveletek végrehajtásait szimbolizálják",
+        "Startcsúcsa a kezdőállapotot szimbolizálja"
+      ],
+      "answer": [1, 2, 3]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "multiple",
+      "question": "Az alábbi feladat-modellezések közül melyeknél NEM egyezett meg a problématér a reprezentációs gráf startcsúcsból kivezető útjaival?",
+      "options": [
+        "Hanoi-tornyai probléma",
+        "integrálszámítás",
+        "8-as kirakó játék",
+        "n-királynő probléma"
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "multiple",
+      "question": "Melyik ok-okozati összefüggések igazak az alábbiak közül?",
+      "options": [
+        "Az állapotgráfbeli körök hossza és száma kihat a problématér bonyolultságára.",
+        "Az optimális megoldások száma kihat a megoldó algoritmus hatékonyságára.",
+        "Az állapotgráf csúcsainak száma kihat a megoldó algoritmus hatékonyságára",
+        "A megoldó algoritmus számítási bonyolultsága kihat a problématér bonyolultságára"
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "multiple",
+      "question": "Hogyan csökkenthető egy állapottér modellben a műveletek kiszámítási bonyolultsága?",
+      "options": [
+        "Az állapotok extra információval egészítjük ki.",
+        "Több heurisztikát építünk a modellbe",
+        "Szigorítjuk az állapotok invariáns állítását.",
+        "Szigorítjuk a műveletek előfeltételét."
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz",
+      "options": [
+        "Dekompozíciós operátor: hiperél",
+        "Állapot: Csúcs",
+        "Művelet: irányított él",
+        "dekompozíciós művelet: hiperút"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "single",
+      "question": "Mely feltételei a visszafelé haladó keresésnek?",
+      "options": [
+        "A reprezentációs gráf kétirányú éleket tartalmazzon és legyen ismert az összes célállapot",
+        "A reprezentációs gráf startcsúcsaiból az összes célcsúcsba vezető úton kétirányú élek legyenek",
+        "A reprezentációs gráf kétirányú éleket tartalmazzon és legyen ismert valamelyik célállapot.",
+        "A reprezentációs gráf startcsúcsaiból valamelyik célcsúcsba vezető úton kétirányú élek legyenek."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "2. Modellezés",
+      "type": "single",
+      "question": "Mi célt szolgál a probléma-redukciós operátor?",
+      "options": [
+        "Az állapottér modell egy műveletére megadja, hogy a művelet segítségével mely állapotokból lehet eljutni adott állapotok egyikébe.",
+        "Megadja, hogy egy állapot mely állapotokból érhető el egy állapottér modellben",
+        "Egy állapottér modell egy műveletének inverze.",
+        "Egy problémát egyszerűbb problémákra vezet vissza."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "single",
+      "question": "Az alábbi módszerek közül melyiknél változhat futás közben a globális munkaterület mérete?",
+      "options": [
+        "Szimultán hűtésnél",
+        "Tabu keresésnél",
+        "Hegymászó módszernél",
+        "Véletlen újra indított hegymászó módszernél"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Melyik állítás NEM igaz a lokális keresésekre az alábbiak közül?",
+      "options": [
+        "Az aktuális csúcs környezetéből választja az út aktuális csúcsot",
+        "Memóriája az aktuális csúcs környezetének tárolására korlátozódik",
+        "Ezek mohó stratégájú algoritmusok",
+        "Csak egy lokálisan legjobb megoldást képes megtalálni"
+      ],
+      "answer": [2, 3]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Tekinthető-e a hegymászó módszer a tabu keresés speciális változatának?",
+      "options": [
+        "Nem, mert a tabu keresés véletlen módon választ új csúcsot.",
+        "Igen, amennyiben a hegymászó módszer tulajdonképpen egy egyelemű tabu halmazt használ, amely az előző aktuális csúcsot tárolja csak.",
+        "Nem, amennyiben a hegymászó módszer nem tárolja el az eddig megtalált legjobb kiértékelő függvényértékű csúcsot",
+        "Nem, mert a tabu keresés felismeri a köröket, a hegymászó algoritmus nem."
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "single",
+      "question": "Hány helyen használ a szimultán hűtés algoritmusa véletlenített módszert?",
+      "options": [
+        "Kettő. A következő csúcs kiválasztásához, illetve annak elfogadásához",
+        "Egy. A következő aktuális csúcs kiválasztásához",
+        "Három. A következő aktuális csúcs kiválasztásához, annak elfogadásához és a hűtési ütemterv változásához.",
+        "Nulla. Ez ugyan egy nem-determinisztikus módszer, de nem használ véletlenítést"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Mely állítások igazak az alábbiak közül?",
+      "options": [
+        "A heurisztika garantálja, hogy az algoritmus hatékonysága jobb lesz.",
+        "A heurisztikát a feladatot megoldó algoritmusba közvetlenül építjük be",
+        "A heurisztika garantálja, hogy az algoritmus az optimális megoldást találja meg.",
+        "A heurisztika egyszerre csökkentheti az algoritmus memória igényét és futási idejét"
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Melyek az alábbiak közül a tabu keresés hátrányai?",
+      "options": [
+        "Zsákutcába érve a keresés megáll",
+        "A tabu halmaz méretét csak kísérletezéssel lehet beállítani",
+        "Képes felismerni, és elkerülni a kisebb köröket",
+        "Kicsi a memória igénye"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Mely állítások NEM igazak a lokális keresésre az alábbiak közül?",
+      "options": [
+        "Talál megoldást, ha van megoldás",
+        "Körmentes gráfokban nem akad el.",
+        "Erősen összefüggő gráfokban nem akadnak el.",
+        "Kicsi memóriát használnak"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Melyek az alábbiak közül a hegymászó módszer hátrányai?",
+      "options": [
+        "Kicsit a memória igénye",
+        "Nem garantál optimális megoldást",
+        "Körök mentén végtelen működésbe kezdhet",
+        "Zsákutcába érve a keresés megáll"
+      ],
+      "answer": [1, 2, 3]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Hogyan hat a heurisztika információ tartalma egy kereső rendszer futási idejére?",
+      "options": [
+        "Nagyobb információ tartalom mellett egy lépés futási ideje nő",
+        "Minél nagyobb az információ tartalom, annál jobb lesz a hatékonysága",
+        "Minél kisebb az információ tartalma, annál gyorsabban tud új lépést választani",
+        "Nagyobb információ tartalom mellet a lépések száma csökkenhet"
+      ],
+      "answer": [0, 2, 3]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "multiple",
+      "question": "Mely algoritmusok születtek a hegymászó módszer zsákutcájában való beragadásának elkerülésére?",
+      "options": [
+        "Lokális nyaláb keresés (local beam search)",
+        "Véletlen újraindított keresés (random restart search)",
+        "Szimultán hűtés algoritmusa",
+        "Tabu keresés"
+      ],
+      "answer": [0, 1, 2]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "single",
+      "question": "Mi a lokális keresések általános vezérlési stratégiája?",
+      "options": [
+        "Az aktuális csúcs környezetéből válasszuk a legjobb csúcsot!",
+        "Az aktuális csúcs(ok) környezetéből válasszunk egy (vagy több) viszonylag jó csúcsot!",
+        "Az aktuális csúcs szomszédjai közül válasszuk a legjobb csúcsot",
+        "Az aktuális csúcs(ok) környezetéből válasszuk a legjobb csúcsot (csúcsokat)"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "3. Lokális keresések",
+      "type": "single",
+      "question": "A tabu keresésnél használt kiértékelő függvény, amellyel össze tudjuk hasonlítani az aktuális csúcs gyerekeit, heurisztikus stratégiának számít?",
+      "options": [
+        "A heurisztikának nincs köze a vezérlési stratégiához",
+        "Nem, mert ezt csak az olyan feladatoknál használhatjuk, amelyek állapottér modell-lel rendelkeznek. Ez tehát egy modell-függő stratégia.",
+        "Igen, ez a függvény a konkrét feladatból származik.",
+        "Nem mert ilyen függvényt minden tabu keresés használ"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz a visszalépéses keresés esetén?",
+      "options": [
+        "Globális munkaterület: Irányított út",
+        "keresési szabály: visszalépés",
+        "másodlagos vezérlési stratégia: sorrendi szabály",
+        "Második változat: mélységi korlát figyelés"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "single",
+      "question": "Mit tartalmaz a visszalépéses keresésnek a globális munkaterülete?",
+      "options": [
+        "A startcsúcsból kiinduló egyik utat és annak csúcsaiból kivezető még nem vizsgált éleket.",
+        "Az eddig bejárt részgráfot és külön annak a startcsúcsból kiinduló egyik útját annak csúcsaiból kivezető még nem vizsgált élekkel együtt",
+        "Ez eddig bejárt startcsúcsból kiinduló utakat azok csúcsaiból kivezető még nem vizsgált élekkel együtt",
+        "A reprezentációs gráfot és külön annak a startcsúcsból kiinduló egyik útját"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "single",
+      "question": "Melyek a visszalépéses keresés keresési szabályai?",
+      "options": [
+        "A nyilvántartott út kiterjesztése, illetve a visszalépés",
+        "A nyilvántartott út végcsúcsácsól kivezető egyik él hozzávétele az úthoz, illetve az út utolsó élének elvétele",
+        "A nyilvántartott úthoz egy újabb kivezető él hozzávétele, illetve az utolsó él elvétele",
+        "A nyilvántartott út utolsó csúcsának kiterjesztése, illetve az utolsó él elvétel"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Mi a visszalépéses keresés általános vezérlési stratégiája",
+      "options": [
+        "A továbblépést meghatározó sorrendi és a vágó szabályok",
+        "A visszalépés szabálya mindig elsőbbséget élvez a többi keresési szabállyal szemben",
+        "Zsákutcába jutva mindig a visszalépés szabályát kell választani",
+        "A visszalépés szabályát csak a legvégső esetben válasszuk"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Melyek az alábbiak közül a visszalépéses keresés hátrányai",
+      "options": [
+        "Kezdetben hozott rossz döntést csak sok visszalépés árán korrigálja",
+        "Nagy memória igénye",
+        "Nehéz az implementációja",
+        "Ugyanezt a részgráfot többször is bejárja"
+      ],
+      "answer": [0, 3]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "single",
+      "question": "4-királynő probléma 2. állapottér modellje: Hány startcsúcsból kivezető utat vizsgál meg ebben a visszalépéses keresés második változata, ha a mélységi korlát 2?",
+      "options": [
+        "20",
+        "8",
+        "21",
+        "16"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Mely állítások igazak a visszalépéses keresés második változatára az alábbiak közül?",
+      "options": [
+        "Minden g-gráfban talál megoldást, ha annak hossza rövidebb, mint a mélységi korlát",
+        "Minden g-gráfban terminál",
+        "Minden g-gráfban talál megoldást, ha van",
+        "Minden g-gráfban megmutatja, hogy van-e megoldás"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Mely állítások NEM igazak a visszalépéses keresés második változatára?",
+      "options": [
+        "Képes megtalálni a legrövidebb megoldást, ha van",
+        "Ha van megoldást a mélységi korláton belül akkor talál megoldást",
+        "A körfigyelés önmagában is elég ahhoz, hogy garantáltan termináljon",
+        "A mélységi korlát figyelés önmagában is elég ahhoz, hogy garantáltan termináljon"
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Melyek az alábbiak közül a visszalépéses keresés előnyei?",
+      "options": [
+        "Véges g-gráfban optimális megoldást talált",
+        "Mindig terminál",
+        "Ha van (mélységi korláton belül) megoldása, akkor talál egyet",
+        "Kicsi a memória igénye"
+      ],
+      "answer": [1, 2, 3]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "multiple",
+      "question": "Mely állítások NEM igazak az alábbiak közül?",
+      "options": [
+        "A sorrendi szabály egy heurisztikus vezérlési szabály",
+        "A mélységi korlát felfogható egy speciális vágó szabálynak",
+        "A sorrendi és a vágó szabály egyaránt épülhet heurisztikára",
+        "Vágó szabály nem alkalmazható sorrendi szabályokkal együtt"
+      ],
+      "answer": [0, 3]
+    },
+    {
+      "category": "4. Visszalépéses keresés",
+      "type": "single",
+      "question": "Képzelje maga elé a Hanoi tornyai probléma állapotgráfját három korong esetén. A startcsúcsból kivezető utak közül hányat vizsgál meg a visszalépéses keresés második változata, ha a mélységi korlát 3?",
+      "options": [
+        "15",
+        "8",
+        "14",
+        "9"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "Mit tartalmaz a gráfkeresés globális munkaterülete?",
+      "options": [
+        "A startcsúcsól kiinduló eddig felfedezett összes utat a nyílt csúcsokkal együtt",
+        "A reprezentációs gráfot, de külön megcímkézve benne a már bejárt csúcsokkal",
+        "A reprezentációs gráf egy tetszőleges részgráfját",
+        "Csak a nyílt csúcsok halmazát"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "Melyek a gráfkeresés keresési szabályai?",
+      "options": [
+        "A nyílt csúcsok kiterjesztései",
+        "Egy újabb él hozzávétele a kereső gráf egyik csúcsához",
+        "A továbblépés (újabb él felfedezése) és a visszalépés",
+        "A továbblépés (egy csúcsból kivezető összes él felfedezése) és a visszalépés"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "Mi a gráfkeresés általános vezérlési stratégiája",
+      "options": [
+        "Minden lépésben a legígéretesebb nyílt csúcsot választja kiterjesztésre",
+        "A legutoljára felfedezett nyílt csúcs kiterjesztése",
+        "A startcsúcsból legkisebb költségű úton elérhető nyílt csúcs kiterjesztése",
+        "A startcsúcsból legkisebb költségű már felfedezett úton elérhető nyílt csúcs kiterjesztése"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "mely csúcsokat nevezzük a gráfkereséseknél nyílt csúcsoknak?",
+      "options": [
+        "A keresőgráf azon csúcsait, amelyek gyermekeit még nem, vagy nem eléggé jól ismerjük, ennél fogva kiterjesztésre várnak",
+        "A keresőgráf azon csúcsait, amelyekből kivezető éleket még nem fedeztük fel.",
+        "A keresőgráf azon csúcsait, amelyeket még nem terjesztettünk ki",
+        "A reprezentációs gráf azon csúcsait, amelyeket még nem terjesztettünk ki"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "Mit mutat a gráfkereséseknél a szülőre visszamutató pointerfüggvény (pi)",
+      "options": [
+        "A keresőgráfbeli csúcsok egyik szülőjét",
+        "A reprezentációs gráfbeli csúcsok legjobb szülőjét",
+        "A keresőgráfbeli csúcsok legjobb szülőjét",
+        "A reprezentációs gráfbeli csúcsok egyik szülőjét"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "Mit mutat a gráfkereséseknél a költségfüggvény (g)?",
+      "options": [
+        "A startcsúcsból a keresőgráfbeli csúcsokhoz, a keresőgráfban vezető egyik út költségét",
+        "A startcsúcsból a keresőgráfbeli csúcsokhoz vezető egyik új költségét",
+        "A startcsúcsból a keresőgráfbeli csúcsokhoz, a keresőgráfban vezető legolcsóbb út költségét",
+        "A startcsúcsból a keresőgráfbeli csúcsokhoz a szülőre visszamutató pointerfüggvény által kijelölt út költségét"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "single",
+      "question": "Mikor nevezünk egy kiértékelő függvény csökkenőnek",
+      "options": [
+        "Ha egy csúcs függvényértéke soha nem nő, viszont mindig csökken valahányszor olcsóbb odavezető utat találunk hozzá",
+        "Ha egy csúcs értéke csak akkor változik, de akkor csökken, ha egy olcsóbb odavezető utat találunk hozzá",
+        "Ha egy startcsúcsból kiinduló már felfedezett út mentén a csúcsok függvényértékei monoton csökkennek",
+        "Ha az algoritmus által kiterjesztett csúcsok függvényértékei monoton csökkennek"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "multiple",
+      "question": "Hogyan lehet a keresőgráf korrektségét fenntartani?",
+      "options": [
+        "Minden kiterjesztés után bejárjuk a kiterjesztéssel elért gyerekcsúcsok leszármazottiat (ha vannak), és kijavítjuk azok korrektségét",
+        "Olyan kiértékelő függvényt használunk, amely kizárja, hogy egy már korábban kiterjesztett csúcshoz minden addiginál olcsóbb odavezető utat találjunk a startcsúcsból",
+        "Visszahelyezzük az OPEN halmazba azt a zárt csúcsot, amelyhez minden eddiginél olcsóbb odavezető utat találunk a startcsúcsból",
+        "Amikor egy minden eddiginél olcsóbb odavezető utat találunk egy csúcshoz, akkor módosítjuk a szülőre visszamutató pointerfüggvény értékét és a költségfüggvény értékét"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "multiple",
+      "question": "Mikor mondjuk a keresőgráf egyik csúcsára, hogy korrekt?",
+      "options": [
+        "Ha a szülőre visszamutató pointerek a keresőgráfra nézve optimális utat jelölnek ki hozzá a startcsúcsból, és ennek az útnak a költségét mutatja a költségfüggvény",
+        "Ha optimális és konzisztens",
+        "Ha a gráfkeresés már kiterjesztette a gyerekeit is",
+        "Ha a költségfüggvény értéke a visszamutató pointerfüggvény által kijelölt szülő csúcsánál mért költségfüggvény értékének és a szülőtől hozzávezető él költségének összege"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "multiple",
+      "question": "Mely állítások igazak az alábbiak közül a gráfkeresés általános algoritmusára?",
+      "options": [
+        "Véges g-gráfban mindig terminál",
+        "Egy csúcsot legfeljebb véges sokszor terjesztett ki még végtelen nagy g-gráfok esetén is",
+        "Véges g-gráfban talál megoldást, ha van",
+        "Véges g-gráfban optimális megoldást talál, ha van megoldást"
+      ],
+      "answer": [0, 1, 2]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "multiple",
+      "question": "Melyik állítások NEM igazak az alábbiak közül a gráfkeresés általános algoritmusára?",
+      "options": [
+        "Körmentes g-gráfban talál megoldást, ha van",
+        "g-gráfban mindig terminál",
+        "Csökkenthető kiértékelő függvényt használva soha nem terjeszt ki inkorrekt csúcsot",
+        "Véges g-gráfban talál megoldást, ha van"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "5. Gráfkeresés",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz a gráfkereséseknél:",
+      "options": [
+        "globális munkaterület: keresőgráf",
+        "keresési szabály: kiterjesztés",
+        "pointerfüggvény: szülőcsúcs",
+        "csökkenő kiértékelő függvény: korrektség"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Lehet-e sorrendi heurisztika egy nem informált gráfkeresés másodlagos vezérlési stratégiájában?",
+      "options": [
+        "Igen",
+        "Nem",
+        "Csak akkor, ha már az elsődleges vezérlési stratégia is alkalmaz heurisztikát",
+        "A másodlagos stratégiában nem lehet heurisztikát beépíteni"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Mit jelent a gráfkereséseknél a megengedhetőség fogalma",
+      "options": [
+        "Olyan heurisztikus függvényt, amely alulról becsüli egy reprezentációs gráfban a csúcsokból a célba vezető optimális út költségét",
+        "Olyan gráfkereső algoritmus, amelyik optimális megoldást talál, ha van",
+        "Olyan algoritmus, amely lépésről lépésre szűkíti a megoldások halmazát, amíg az már csak az optimális megoldásokat tartalmazza",
+        "Olyan gráfkereséseket, amelyek kiértékelő függvényében megengedett a heurisztika használata"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Melyik állítás NEM igaz az azonosan nulla függvényről?",
+      "options": [
+        "Nem választható kiértékelő függvénynek",
+        "Becsüli a célba vezető optimális út költségét",
+        "Megengedhető és monoton megszorításos",
+        "Nem tartalmaz extra ismeretet, azaz heurisztikát"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Melyik gráfkereső algoritmust nevezzük A* algoritmusnak?",
+      "options": [
+        "Amelyik kiértékelő függvénye g+h alakú, ahol h nem-negatív és megengedő",
+        "Amelyik kiértékelő függvénye g+h alakú, ahol h nem-negatív, megengedő és monoton megszorításos",
+        "Amelyik garantáltan optimális megoldást talál, ha van",
+        "Amelyik kiértékelő függvénye g+h alakú, ahol h megengedhető, és garantáltan optimális megoldást talál, ha van"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Mi az alábbiak közül az A algoritmus tulajdonsága?",
+      "options": [
+        "g-gráfban megengedhető heurisztikával optimális megoldást talál, ha van",
+        "Heurisztikus függvénye megengedhető",
+        "g-gráfban egy csúcsot legfeljebb egyszer terjeszt ki",
+        "g-gráfban optimális megoldást talál, ha van"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Mely állítás NEM igaz a következetes A^c algoritmusra?",
+      "options": [
+        "A kiterjesztéseinek száma akár a kiterjesztett csúcsok száma mínusz egynek a kettő hatványa is lehet.",
+        "Egy csúcsot legfeljebb egyszer terjeszthet ki",
+        "Amikor a csúcsot kiterjeszti, már ismeri a start csúcsból odavezető optimális utat",
+        "Optimális megoldással terminál, ha van megoldás"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Mennyi a B algoritmus kiterjesztéseinek száma legrosszabb esetben, ha a kiterjesztett csúcsok száma k?",
+      "options": [
+        "½ k^2",
+        "2^(k-1)",
+        "k",
+        "k log2 k"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Mikor mondunk egy A* algoritmust jobban informáltnak egy másiknál?",
+      "options": [
+        "Ha a heurisztikus függvényének értéke a nem célcsúcsokban nagyobb, mint a másik algoritmus heurisztikus függvényének értéke.",
+        "Ha kevesebb csúcs kiterjesztése mellett terminál.",
+        "Ha a memória igénye nem nagyobb a másikénál.",
+        "Ha a heurisztikus függvényének értéke a nem célcsúcsokban közelebbi becslést ad, mint a másik algoritmus heurisztikus függvényének értéke."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "single",
+      "question": "Mikor mondjuk a gráfkereséseknél egy heurisztikus függvényről azt, hogy monoton megszorításos?",
+      "options": [
+        "Ha bármelyik él költsége nagyobb-egyenlő, mint az a különbség, amit úgy kapunk, hogy az él kezdőcsúcsának függvényértékéből levonjuk a végcsúcsának függvényértékét.",
+        "Ha a függvényt használó gráfkeresés működési grafikonja monoton növekedő.",
+        "Ha a függvény megengedhető és nem negatív.",
+        "Ha a függvény alulról becsüli minden csúcsban a hátralevő optimális költséget."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "multiple",
+      "question": "Melyik állítás igaz az egyenletes gráfkeresésre?",
+      "options": [
+        "Optimális megoldást talál, ha van.",
+        "Egy már kiterjesztett csúcshoz soha nem talál minden addiginál olcsóbb utat.",
+        "Kiértékelő függvénye az élek élköltségeit egységnyinek tekinti.",
+        "Dijkstra legrövidebb utak algoritmusának szinonimája."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyek a megengedhető gráfkereső algoritmusok?",
+      "options": [
+        "A algoritmus",
+        "B algoritmus",
+        "Egyenletes gráfkeresés",
+        "A** algoritmus"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "6. A* algoritmus",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz a gráfkereséseknél?",
+      "options": [
+        "mélységi gráfkeresés: nem-informált gráfkeresés",
+        "A* algoritmus: optimális megoldás",
+        "B algoritmus: Martelli",
+        "memória igény: zárt csúcsok száma"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "single",
+      "question": "Az alábbiak közül melyik tulajdonság NEM volt érvényes a kurzuson tárgyalt játékokra?",
+      "options": [
+        "zéró összegű",
+        "véges",
+        "egyik játékosnak biztos van győztes stratégiája",
+        "determinisztikus"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "single",
+      "question": "Hogyan modellezzük a kétszemélyes játékokat?",
+      "options": [
+        "Probléma dekompozícióval",
+        "ÉS/VAGY fákkal",
+        "Állapottér modellel",
+        "Korlát kielégítéses modellel"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "single",
+      "question": "Mi a nyerő stratégiája egy játékosnak egy kétszemélyes játékban?",
+      "options": [
+        "Győztes végállásba vezető játszmáinak összessége",
+        "A győztes végállásba vezető egyik játszmája",
+        "Azon győztes végállásba vezető játszmáinak összessége, amelyeik közül valamelyiket biztosan végig tudja játszani, ha nem hibázik",
+        "Győztes végállásainak összessége"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "single",
+      "question": "Melyik állítás igaz az alábbiak közül egy játékos nyerő stratégiára?",
+      "options": [
+        "A játékfából készített ÉS/VAGY fában egy olyan hiperút amelyik a startcsúcsból csupa a játékos számára nyerő végállásba vezet",
+        "Az egyik játékos biztosan rendelkezik vele",
+        "Mindkét játékos számára előállítható",
+        "A játékfából a játékos szempontjából készített ÉS/VAGY fában egy olyan hiperút amelyik a startcsúcsból csupa a játékos számára nyerő végállásba vezet"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Hogyan lehet megtudni, hogy kinek van győztes stratégiája egy két kimenetelű kétszemélyes játékban?",
+      "options": [
+        "úgy, hogy a minimax algoritmust alkalmazzuk a teljes játékfára, úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1et rendelünk. Ha a gyökérbe felfutatot érték +1, akkor az első játékosnak van győztes stratégiája, egyébként a másodiknak.",
+        "A játékfa leveleit megcímkézzük annak a játékosnak a nevével, aki a levélcsúccsal jelzet állásban nyerni fog. Szintről szintre felfelé haladva, az Y játékos szintjén lévő csúcs, ha van Y címkéjű gyereke, akkor Y címkét kap, különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
+        "Átalakítjuk a játékfát ÉS/VAGY fává, és ebben keresünk olyan gyökérből induló hiperutat, amely vagy kizárólag az egyik, vagy kizárólag a másik játékos csupa győztes levélcsúcsába vezet.",
+        "Nem lehetséges véges lépésben megválaszolni ezt a kérdést."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "single",
+      "question": "Mikor következik be vágás az alfa-béta algoritmus működése során?",
+      "options": [
+        "Ha az aktuális csúcs alfa értéke nagyobb vagy egyenlő az alatta, vagy felette levő csúcs béta értékével",
+        "Ha az aktuális út egy alfa értéke nagyobb vagy egyenlő az út egy béta értékénél",
+        "Ha az aktuális csúcs egy alfa értéke kisebb vagy egyenlő az út egy béta értékénél",
+        "Ha az aktuális csúcs alfa értéke nagyobb vagy egyenlő a csúcs béta értékénél"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Mi a nyugalmi teszt?",
+      "options": [
+        "A heurisztikus kiértékelő függvény konstruálásához használt lehetséges módszer",
+        "Az alfa-béta algoritmus vágási feltételét ellenőrző teszt",
+        "Váltakozó mélységű keresésnél a részfa felépítéséhez használt feltétel",
+        "Egy szülőcsúcs és egy gyerekének kiértékelő függvényértékei különbséget vizsgáló teszt"
+      ],
+      "answer": [2, 3]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Mely állítások igazak az alábbiak közül a játékfára?",
+      "options": [
+        "Szintjei a soron következő játékost szimbolizáljak",
+        "Levelei a győztes állásokat szimbolizálják",
+        "Csúcsai a játék állásait szimbolizálják",
+        "Ágai a lehetséges játszmákat szimbolizálják"
+      ],
+      "answer": [0, 2, 3]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Melyek az alábbiak közül a minimax algoritmusnak a lépései",
+      "options": [
+        "Megadjuk a legnagyobb értékű levélcsúcshoz vezető ágat",
+        "A saját szintjeink csúcsaihoz a gyerekeik értékeinek maximumát írjuk",
+        "Kiértékeljük a felépített fa leveleit",
+        "felépítjük a játékfát"
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Az alábbi részleges játékfa kiértékelő módszerek közül melyik ad a minimax-szal azonos eredményt",
+      "options": [
+        "negamax algoritmus",
+        "szelektív algoritmus",
+        "Alfa-béta algoritmus",
+        "(n,m) átlagoló algoritmus"
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Mi a játékfa?",
+      "options": [
+        "Olyan ÉS/VAGY fa, amelyik szintjeiről váltakozva, vagy csak ÉS kapcsolatú élek indulnak ki, vagy csak VAGY kapcsolatú élek",
+        "Egy ÉS/VAGY fa",
+        "Az összes játszmát irányított útként megjelenítő irányított fa",
+        "A kétszemélyes játék modelljének állapotgráfjából kialakított irányított fa"
+      ],
+      "answer": [2, 3]
+    },
+    {
+      "category": "7. Kétszemélyes játékok",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz a részleges játékfa-kiértékeléseknél",
+      "options": [
+        "negamax algoritmus: könnyebb implementáció",
+        "(n,m) átlagoló kiértékelés: kiértékelő függvény tévedései",
+        "váltakozó mélységű kiértékelés: megbízhatóbb kiértékelés",
+        "alfa-béta algoritmus: hatékonyabb módszer"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "single",
+      "question": "Milyen az általános vezérlési stratégiája az evolúciós algoritmusoknak?",
+      "options": [
+        "nem-módosítható",
+        "mohó",
+        "gráfkereső",
+        "visszalépéses"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "single",
+      "question": "Mit tárol az evolúciós algoritmus a globális munkaterületén?",
+      "options": [
+        "A populációt.",
+        "A rekombinációra kiválasztott egyedek halmazát.",
+        "Az evolúciós operátorokat.",
+        "Az egyedek alkotta problémateret."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "single",
+      "question": "Melyik NEM evolúciós operátor az alábbiak közül?",
+      "options": [
+        "Egy egyed kódolása.",
+        "Rulett kerék algoritmus.",
+        "Véletlen cseréje a kód két elemének.",
+        "Kétpontos keresztezés."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "multiple",
+      "question": "Hogyan szokták az egyedeket kódolni?",
+      "options": [
+        "Úgy, hogy a dekódolás gyors legyen, mert a fittnesz függvényt az egyedre lehet kiszámolni.",
+        "Úgy, hogy a kód darabjai az egyed egy-egy tulajdonságát mutassa.",
+        "Úgy, hogy a kódolás és a dekódolás is hatékony legyen.",
+        "Úgy, hogy az egyed kódja egy kromoszóma legyen."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "single",
+      "question": "Hol épülhet véletlenített módszer az evolúciós algoritmusba?",
+      "options": [
+        "Csak a kezdeti populáció kialakításában és mind a négy evolúciós operátorban.",
+        "Csak a populáció lecserélendő egyedeinek előállításában.",
+        "Csak a keresztezési pontok megadásában.",
+        "Csak a kiválasztásban, a rekombinációban, és a mutációban."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "multiple",
+      "question": "Hol van szerepe a kiválasztásnak az evolúciós algoritmusban?",
+      "options": [
+        "A keresztezési pontok megadásában.",
+        "A rekombinációhoz szükséges szülő egyedek előállításában és az új populáció kialakításában.",
+        "A populáció lecserélendő egyedeinek előállításában.",
+        "Ez az első lépése az evolúciós ciklusnak."
+      ],
+      "answer": [1, 2, 3]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "single",
+      "question": "Mi a lényege a jó kiválasztási módszernek az evolúciós algoritmusokban?",
+      "options": [
+        "A rátermett egyedeket nagyobb valószínűséggel választja ki, de ad esélyt a kevésbé rátermettek kiválasztására is.",
+        "Figyelembe veszi, hogy a kódban melyek az egyed tulajdonságait jelző szakaszok.",
+        "A fittnesz függvény alapján rendezi sorba a populáció egyedeit.",
+        "Megkeresi a populáció legjobb egyedét."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "single",
+      "question": "Mi a kapcsolat a keresztezés és a rekombináció között?",
+      "options": [
+        "A keresztezések speciális rekombinációk.",
+        "A rekombináció a szülő egyedeken, míg a keresztezés azok kódjával dolgozik.",
+        "A keresztezés mindig megelőzi a rekombinációt.",
+        "A rekombinációk speciális keresztezések."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "multiple",
+      "question": "Melyek lehetnek a feltételei az evolúciós algoritmus leállásának?",
+      "options": [
+        "A populáció összesített fittneszértéke már egy ideje nem változik.",
+        "Célegyed megjelenése a populációban.",
+        "A populáció minden egyedének fittneszértéke meghalad egy adott korlátot.",
+        "Nincsen a populációnak adott korlátnál nagyobb fittneszértékű egyede."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "multiple",
+      "question": "Mely keresztezési módszerek őrizik meg permutáció tulajdonságot?",
+      "options": [
+        "Parciálisan illesztett keresztezés.",
+        "Egyenletes keresztezés.",
+        "Egypontos keresztezés.",
+        "Ciklikus keresztezés."
+      ],
+      "answer": [0, 3]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "multiple",
+      "question": "Az alábbiak közül, melyek alkalmas módszerek a permutáció tulajdonságot megőrző mutációra?",
+      "options": [
+        "Kód egy szakaszának átrendezése.",
+        "Kód növekvő sorba rendezése.",
+        "Kód két véletlen választott elemének cseréje.",
+        "Kód első két elemének cseréje."
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "8. Evolúciós algoritmusok",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz az evolúciós algoritmusoknál?",
+      "options": [
+        "kétpontos keresztezés: parciális illesztett keresztezés",
+        "kiválasztás: fittnesz függvény",
+        "egyed: kód",
+        "stratégiai paraméter: populáció mérete"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "single",
+      "question": "Mi a rezolúciós gráf?",
+      "options": [
+        "Az összes klóz előállítását bemutató gráf",
+        "Logikai következtetést szimbolizáló ÉS/VAGY gráf",
+        "Az útkeresési feladatot leíró irányított gráf",
+        "Az üres klóz előállítását bemutató gráf"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "single",
+      "question": "Melyek a p || q és a !p || !q rezolvensei?",
+      "options": [
+        "p || q || !q és q || p || !q",
+        "p ||!q és q || !q",
+        "üres klóz",
+        "nem rezerválhatóak"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "single",
+      "question": "Mi a globális munkaterülete a rezolúciónak",
+      "options": [
+        "A formalizációban részt vevő predikátumok halmaza",
+        "A kiinduló és az eddig előállított klózok halmaza",
+        "Az egyedek populációja",
+        "Az axiómákból és a célállítás negáltjából kialakított klózok halmaza"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "single",
+      "question": "Mi a keresési szabálya a rezolúciónak?",
+      "options": [
+        "A rezolvens képzés",
+        "Az üres klóz előállítása",
+        "A Skolemizálás",
+        "Az üres klóz levezetése"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "single",
+      "question": "Melyik az alábbiak közül a visszafelé haladó szabályalapú reprezentáció jellemzője",
+      "options": [
+        "A célállítás egy L_{1} ||...|| L_{n} egzisztenciálisan kvantált formula...",
+        "A szabályok W->L alakúak, ahol W egy ÉS/VAGY formula, L egy literál és minden változó univerzálisan kvantált",
+        "A tényállás egy univerzálisan kvantált ÉS/VAGY formula",
+        "A szabályok L->W alakúak, ahol W egy ÉS/VAGY formula, L egy literál és minden változó univerzálisan kvantált"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "single",
+      "question": "Melyik az alábbiak közül az előrefelé haladó szabályalapú reprezentáció jellemzője",
+      "options": [
+        "A tényállás egy L_{1} ||...|| L_{n} egzisztenciálisan kvantált formula...",
+        "A szabályok L->W alakúak, ahol W egy ÉS/VAGY formula, L egy literál és minden változó univerzálisan kvantált",
+        "A célállás egy univerzálisan kvantált ÉS/VAGY formula",
+        "A szabályok L->W alakúak, ahol W egy ÉS/VAGY formula, L egy literál, és minden változó univerzálisan kvantált"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "multiple",
+      "question": "Hogyan kell a rezolúciót válaszadásra felhasználni",
+      "options": [
+        "A rezolúció csak igen/nem jellegű választ képes adni",
+        "A kérdésre adható választ egy külön predikátummal jelenítjük meg a célállításban",
+        "Az A_{1},...,A_{n} => C kérdés helyett az A_{1} && ... && A_{n} && !C kielégíthetetlenségét vizsgáljuk",
+        "A választ egy egzisztenciálisan kvantált változóval kell megjeleníteni a célállításban"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "multiple",
+      "question": "Mi következik abból, hogy a rezolúció módszere helyes",
+      "options": [
+        "Ha elakad (nem tud újabb klózt előállítani), akkor a kiinduló klózhalmaz kielégíthető",
+        "Ha üres klózzal terminál, akkor a kiinduló klózhalmaz kielégíthetetlen",
+        "Kicsit a futási ideje",
+        "Mindig elő tudja állítani az üres klózt"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "multiple",
+      "question": "Mi következik abból, hogy a rezolúció módszere teljes",
+      "options": [
+        "Ha a kiinduló klózhalmaz kielégíthetetlen, akkor véges lépésen belül terminál",
+        "Ha a kiinduló klózhalmaz kielégíthetetlen, akkor levezethető az üres klóz",
+        "Ha a kiinduló klózhalmaz kielégíthető, akkor nem állítja elő az üres klózt",
+        "Minden A_{1}, ... ,A_{n} => C alakú tétel bizonyítására vagy cáfolására alkalmas"
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "multiple",
+      "question": "Melyek az alábbiak közül a rezolúció reprezentációs gráfjának különös tulajdonságai",
+      "options": [
+        "Ha a startcsúcsból vezet út a célcsúcsba, akkor mindegyik startcsúcsból elérhető a csúcsból is vezet célcsúcsba út",
+        "Nincs benne kör",
+        "Nincs benne zsákutca",
+        "Bármelyik csúcsból bármelyik csúcsba el lehet jutni"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "multiple",
+      "question": "Melyek lehetnek az alábbiak közül a rezolúció modellfüggő vágó stratégiái",
+      "options": [
+        "Mindig azt a klózpárt rezolváljuk előbb, amelyikben a literálok száma a legkevesebb.",
+        "Minden rezolúciós lépésben az egyik szülőklóz egyetlen literálból jön létre",
+        "Minden rezolúciós lépésben az egyik szülőklóz azt utoljára előállított klóz legyen",
+        "Soroljuk be szintekre a rezolúciós gráf klózait. Nulladik szinten a kiinduló klózok, az i+1-dik szinten azok, amelyek egyik szülője az i-dik szinten van, a másik szülő az első i szint valamelyikén. Állítsuk elő szintenként a klózokat."
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "9. Automatikus következtetés",
+      "type": "multiple",
+      "question": "Melyik az alábbiak közül a rezolúció modellfüggő sorrendi stratégiái?",
+      "options": [
+        "Minden rezolúciós lépésben az egyik szülőklóz az utoljára előállított klóz legyen",
+        "Soroljuk be szintekre a rezolúciós gráf klózait. Nulladik szinten a kiinduló klózok, az i+1-dik szinten azok, amelyek egyik szülője az i-dik szinten van, a másik szülő az első i szint valamelyikén. Állítsuk elő szintenként a klózokat.",
+        "Mindig azt a klózpárt rezolváljuk előbb, amelyikben a literálok száma a legkevesebb.",
+        "Minden rezolúciós lépésben az egyik szülőklóz egyetlen literálból jön létre"
+      ],
+      "answer": [1, 2]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Hogyan szimuláljuk az A esemény valószínűségét feltéve, hogy B esemény – amely valószínűsége nagyobb, mint nulla – bekövetkezik?",
+      "options": [
+        "P(A|B) = P(A, B) / P(A)",
+        "P(A|B) = P(A, B) / P(B)",
+        "P(A|B) = P(A)P(B) / P(B)",
+        "P(A|B) = P(B|A)P(B) / P(A)"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Mikor mondjuk, hogy A és B események feltételesen függetlenek E eseményre nézve?",
+      "options": [
+        "P(AB|E) = P(A|E)P(B|E)",
+        "P(AB|E) = P(A|E)P(B|E) / P(E)",
+        "P(AB|E) = P(A|E)",
+        "P(AB|E) = P(B|E)"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Az alábbiak közül melyik a Bayes tétel?",
+      "options": [
+        "P(A|B) = P(B|A)P(B) / P(A)",
+        "P(A|B) = P(B|A)P(A) / P(B)",
+        "P(B|A,E) = P(A,B|E)P(A|E) / P(B|E)",
+        "P(B|A,E) = P(A|B,E)P(A|E) / P(B|E)"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Az alábbiak közül melyik NEM igényel bizonytalanság kezelést?",
+      "options": [
+        "Hiányzó adatok alapján történő következtetés",
+        "Ellentmondó adatokra épülő következtetés",
+        "Elmosódott jelentésű állítások alapján történő következtetés.",
+        "Axiómákból kiinduló logikai következtetés"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Milyen gráf a valószínűségi háló",
+      "options": [
+        "g-gráf",
+        "Véges körmentes irányított gráf",
+        "Véges fa-gráf",
+        "Véges fa"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Mit mutat meg a valószínűségi háló feltételes valószínűségi táblája",
+      "options": [
+        "Azt, hogy egy csúcs valószínűségi változója milyen valószínűséggel vesz fel egy adott értéket feltéve, hogy a gyerek csúcsok valószínűségi változói adott értékűek.",
+        "Azt, hogy egy él valószínűségi változója milyen valószínűséggel vesz fel egy adott értéket feltéve, hogy az él végcsúcsából kifutó élek valószínűségi változói adott értékűek.",
+        "Azt, hogy egy él valószínűségi változója milyen valószínűséggel vesz fel egy adott értéket feltéve, hogy az él kezdőcsúcsába futó élek valószínűségi változói adott értékűek.",
+        "Azt, hogy egy csúcs valószínűségi változója milyen valószínűséggel vesz fel egy adott értéket feltéve, hogy a szülő csúcsok valószínűségi változói adott értékűek"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "multiple",
+      "question": "Mit jelent a normalizálás technikája?",
+      "options": [
+        "Adott összegű kifejezések közös együthatójának kiszámolását",
+        "A kettes norma alkalmazását",
+        "Adott kifejezések olyan együthatóval történő szorzását, hogy ezáltal az összegük 1 legyen",
+        "Bayes hálók fa-gráfokká történő átalakítását"
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "single",
+      "question": "Mit jelent az, hogy egy valószínűségi háló egyszeresen kötött?",
+      "options": [
+        "Azt, hogy a háló körmentes",
+        "Azt, hogy a háló egy irányított fa",
+        "Azt, hogy a háló egy fa-gráf",
+        "Azt, hogy a háló éleinek irányítását megfordítva irányított fát kapunk"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyek igazak a valószínűségi hálókra",
+      "options": [
+        "Egyetlen célcsúcsa van",
+        "Irányított élei a valószínűségi változók közötti közvetlen ok-okozati összefüggések mutatják",
+        "Az éleiről elhagyva az irányítást a hálóból egy irányítatlan fát kapunk",
+        "Csúcsai egy adott tárgykör valószínűségét változóit reprezentálják"
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "multiple",
+      "question": "Hogyan javítható a valószínűségi hálóban való számítás hatékonysága, ha a háló nem fa-gráf?",
+      "options": [
+        "Nem javítható",
+        "A valószínűségi hálót példák generálására használjuk, amelyekből relatív gyakoriságot számolunk.",
+        "Csúcsok elhagyásával több fa-gráfokra bontjuk a valószínűségi hálót.",
+        "Csúcsok összevonásával fa-gráffá alakítjuk a valószínűségi hálót"
+      ],
+      "answer": [1, 2, 3]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "multiple",
+      "question": "Milyen heurisztikus bizonytalanságkezelő technikákról hallott?",
+      "options": [
+        "MYCIN szakértő rendszer következtetése",
+        "Fuzzy következtetés",
+        "Bayes-i frissítés módszere",
+        "Zárt világ feltételezés"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "10. Bizonytalanság kezelése",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók egymáshoz a bizonytalanság kezelésénél",
+      "options": [
+        "fa-gráf: csúcsok összevonása",
+        "heurisztikus módszer: MYCIN",
+        "bizonytalanság következmény: feltételes valószínűség",
+        "valószínűségi háló: véges körmentes gráf"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "single",
+      "question": "Mit jelent az, hogy egy tanulás felügyelt?",
+      "options": [
+        "A tanulási folyamatnak ki kell számolni a tanító minták elvárt kimenetét is.",
+        "A tanulás folyamata nem teljesen automatikus.",
+        "A tanító minták elvárt kimenetét is felhasználja a tanulási folyamat.",
+        "A tanulás folyamatát módosítani kell, ha az elvárt kimenet eltér a számítottól."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "single",
+      "question": "Mit jelent az, hogy egy tanulás felügyelet nélküli?",
+      "options": [
+        "A tanító minták elvárt kimenetét automatikusan számolja a tanulás módszere.",
+        "A tanító mintákra kiszámolt kimenet eltérhet az elvárt kimenettől.",
+        "A tanulás folyamata teljesen automatikus.",
+        "A tanulásnak nincs szüksége a tanító minták elvárt kimenetére."
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "single",
+      "question": "Mit jelent a zaj a tanító minták esetén?",
+      "options": [
+        "Amikor a tanítóminták elvárt kimenete hasonló.",
+        "Amikor azonos attribútumokkal rendelkező minták eltérő elvárt kimenetekkel rendelkeznek.",
+        "Amikor két vagy több eltérő attribútumokkal rendelkező minta elvárt kimenetei megegyeznek.",
+        "Amikor a tanítóminták elvárt kimenetének jelentése elmosódott."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "single",
+      "question": "Különböző tanító minták halmazának mikor a legkisebb az információ (entrópia) tartalma a döntési fáknál?",
+      "options": [
+        "Ha a minták inputjai közötti legnagyobb távolság (valamilyen távolság metrika mellett) kisebb a legnagyobb input értéknél (ugyanazon metrika szerint).",
+        "Ha mind azonos kimeneti értékkel rendelkezik.",
+        "Ha a kimeneteik értékei mind különböznek.",
+        "Ha a minták kimeneti értékei közötti legnagyobb távolság (valamilyen távolság metrika mellett) kisebb a legnagyobb kimeneti értéknél (ugyanazon metrika szerint)."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "single",
+      "question": "Hogyan értékelünk ki a döntési fa építése során egy levélcsúcsot akkor, ha nem tartoznak hozzá tanító minták?",
+      "options": [
+        "Iyen eset nem fordulhat elő.",
+        "A szülőcsúcsához tartozó attribútumok alapján.",
+        "A szülőcsúcsához tartozó tanítóminták alapján.",
+        "A csúcshoz tartozó attribútumok alapján, ha vannak ilyenek, különben véletlenszerű értéket kap."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "A döntési fa építése során az alábbiak közül milyen csúcsok fordulhatnak elő a fában?",
+      "options": [
+        "Kiértékelt levélcsúcsok.",
+        "Attribútummal címkézett levél csúcsok.",
+        "Kiértékeletlen levélcsúcsok.",
+        "Attribútummal címkézett belső csúcsok."
+      ],
+      "answer": [0, 1, 2]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "Mely állítások igazak a döntési fára?",
+      "options": [
+        "Belső csúcsai egy-egy attribútumot reprezentálnak.",
+        "Gyökércsúcsa a kiinduló problémát reprezentálja.",
+        "Ágai egy probléma lehetséges megoldását adják.",
+        "Egy csúcsból kivezető élei a csúcs attribútumának lehetséges értékeit szimbolizálják."
+      ],
+      "answer": [0, 3]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "Mely állítások igazak a döntési fa módszerére?",
+      "options": [
+        "A mintákat a válaszadásnál is ismerni kell.",
+        "Optimális megoldást ad.",
+        "A tanulási idő hosszú.",
+        "A válaszadási idő rövid."
+      ],
+      "answer": [2, 3]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "Mely állítások igazak k-legközelebbi szomszéd módszerére?",
+      "options": [
+        "A megtanult paraméter a minták összessége",
+        "Egyszerű implementálni",
+        "A tanulási idő hosszú",
+        "A válaszadási idő rövid"
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "Milyen felügyelt tanulási módszereket ismert meg a kurzuson?",
+      "options": [
+        "Véletlen erdő módszere.",
+        "k-legközelebbi szomszéd módszere.",
+        "k-közép módszer.",
+        "Error backpropagation algoritmus."
+      ],
+      "answer": [0, 1, 3]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "Hol jutott szerepe a véletlennek a véletlen erdő módszerében?",
+      "options": [
+        "Az erdő egy fájának felépítéséhez a minták attribútumai közül véletlen választott attribútumokat használ.",
+        "Az erdő fáinak számát véletlen módon határozzák meg.",
+        "A fa egy csúcsához rendelt attribútumot véletlen módon választja ki.",
+        "Az erdő egy fájának felépítéséhez a minták véletlen választott részhalmazát használja."
+      ],
+      "answer": [0, 3]
+    },
+    {
+      "category": "11. Gépi tanulás",
+      "type": "multiple",
+      "question": "Mely fogalmak kapcsolhatók össze az alábbiak közül a gépi tanulás témakörében?",
+      "options": [
+        "Felügyelt tanulás: tanító minták elvárt kimenete",
+        "kereszt entrópia: 2-es norma",
+        "döntési fa: véletlen erdő",
+        "k-közép módszer: osztályozási feladat"
+      ],
+      "answer": [0, 1, 2, 3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyik jellemzik a homogén többrétegű előrecsatolt hálózatot?",
+      "options": [
+        "Az i-edik réteg egy neuronjának kimenete csak az i-1-dik réteg neuronjának lehet bemeneti értéke.",
+        "Az azonos réteghez tartozó neuronok között nincs közvetlen kapcsolat.",
+        "A különböző rétegek neuronjainak aktivációs (kimeneti) függvénye eltérhet, de egy réteghez tartozó neuronok esetében nem.",
+        "Az i-dik réteg neuronjának kimenete csak az i+1-dik réteg neuronjának lehet bemeneti értéke."
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Mit jelent az input vektorizálása?",
+      "options": [
+        "A megoldandó probléma lineárisan szeparálható feladattá konvertálását.",
+        "Az inputot egy síkvektorként fogjuk fel, amelynek kiinduló pontja az origó.",
+        "Egy inputot a jellemzői (attribútumai) segítségével egy számsorozattal ábrázolunk.",
+        "Az inputok azonos hosszúságú számsorozatok."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Jellemezze a szigmoid kimeneti függvényt!",
+      "options": [
+        "Folytonos, majdnem mindenhol deriválható, monoton növekedő, ]0,1[ intervallumba képző függvény.",
+        "Folytonos, mindenhol deriválható, monoton növekedő, [0,1] intervallumba képző függvény.",
+        "Egyetlen szakadási ponttal rendelkező, máshol deriválható, monoton növekedő, [0,1] intervallumba képző függvény.",
+        "Folytonos, mindenhol deriválható, szigorúan monoton növekedő, ]0,1[ intervallumba képző függvény."
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Az alábbiak közül melyik hálózatnak NEM lehet több rétegű topológiája?",
+      "options": [
+        "Rekurrens neurális hálózat.",
+        "Konvolúciós neurális hálózat.",
+        "Backpropagation modell hálózata.",
+        "Hopfield neurális hálózat."
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Mi a delta tanulási szabály?",
+      "options": [
+        "Egy súly megváltoztatása a súlyhoz tartozó bemeneti értéknek és a súlynak szorzatától függ.",
+        "Egy súly megváltoztatása a súlyhoz tartozó bemeneti értéknek és a súlyt tartalmazó neuron várt kimeneti értékének szorzatától függ.",
+        "Egy súly megváltoztatása a súlyhoz tartozó bemeneti értéknek, és a súlyt tartalmazó neuron számított kimeneti értékének szorzatától függ.",
+        "Egy súly megváltoztatása a súlyhoz tartozó bemeneti értéknek, és a súlyt tartalmazó neuron számított és várt kimeneti értékei különbségének szorzatától függ."
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Mire alkalmazzák a lineárisan szeparálható kifejezést?",
+      "options": [
+        "Arra, hogy a mintapontokhoz a legkisebb négyzetek módszerével meghatározott egyenes elválasztja egymástól a mintapontokat.",
+        "A Rosenblatt-féle perceptronokból épített neurális hálózatokra.",
+        "Arra, hogy a perceptronnal megoldható problémák két osztályba sorolhatóak be.",
+        "Azokra a feladatokra, amelyek lehetséges bemeneti érték n-esei egy hipersíkkal elválaszthatók aszerint, hogy az ezekre elvárt válasz A vagy B."
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "A mesterséges neuron hálózatokra felügyelt vagy felügyelet nélküli tanulási módszer alkalmazható?",
+      "options": [
+        "Csak felügyelt.",
+        "Egyik sem.",
+        "Mindkettő.",
+        "Csak felügyelet nélkül."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Hogyan lehet Rosenblatt-féle perceptronok felhasználásával koordinátapárokat úgy osztályozni, hogy megmondjuk melyek esnek bele egy megadott háromszögbe, és melyek nem?",
+      "options": [
+        "Egy rétegű három neuront tartalmazó hálózattal.",
+        "Olyan kétrétegű előrecsatolt hálózattal, ahol az első rétegben három, a második rétegben egy neuron van.",
+        "Nem lehet, mert többrétegű Rosenblatt-féle perceptronokból álló hálózathoz nem ismerünk tanuló algoritmust.",
+        "Nem lehet, mert a Rosenblatt-féle neuronokkal csak lineárisan szeparálható problémákat lehet megoldani."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "A mesterséges neuronhálózatot egy olyan paraméteres függvénynek tekinthetjük, amellyel a megoldandó problémát reprezentáló leképezést közelítjük. Melyek ebben a paraméterek?",
+      "options": [
+        "A neuronok „bias” bemenete.",
+        "A tanító minták száma és a tanulási együttható.",
+        "A neuronokban használt kimeneti függvények.",
+        "A neuronok súlytényzői."
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "single",
+      "question": "Mit értünk a hiba-visszaterjesztés (error-backpropagation) módszere alatt?",
+      "options": [
+        "Azt a folyamatot, amellyel a Hopfield modell stabil konfigurációba jut.",
+        "Azt, amikor egy többrétegű előre csatolt hálózat kimeneti rétegének elvárt kimenetei alapján határozzuk meg, hogy a hálóbeli neuronoknak milyen elvárt kimenete van.",
+        "Azt, amikor egy többrétegű előre csatolt hálózat kimeneti rétegének számított és várt outputjai alapján határozzuk meg, hogy hogyan kell a hálóbeli neuronok súlyait változtatni.",
+        "Olyan többrétegű hálózat építését, amelyben megengedjük a visszacsatolást a szomszédos rétegek között."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "multiple",
+      "question": "Mit értünk a Hopfield modell konfigurációs terén?",
+      "options": [
+        "A neuronok kimeneteinek összességét.",
+        "A neuronok által felvett állapotok összességét.",
+        "A neuronok bemeneteinek összességét.",
+        "A neuronok súlyainak összességét."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "12. Neurális hálók",
+      "type": "multiple",
+      "question": "Az alábbiak közül mely állítások igazak a mesterséges neuronhálózatokra?",
+      "options": [
+        "A válaszadási idő rövid.",
+        "A tanulási idő hosszú.",
+        "A mintákat egyesével el kell tárolni.",
+        "Optimális megoldást ad."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Mit nevezünk egy kereső rendszer globális munkaterületének?",
+      "options": [
+        "A kereső rendszer által használt memóriaterületet.",
+        "Azt a memóriaterületet, amelyen a keresés eltárolja a megszerzett, és megőrzésre hasznosnak ítélt ismereteket.",
+        "A kereső rendszer algoritmusának globális változóit.",
+        "A soron következő lépés kiválasztásánál használt memória területet."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Melyek a hiperút tulajdonságai?",
+      "options": [
+        "Egyetlen végcsúcsa van",
+        "Csúcsaiból legfeljebb egyetlen hiperél indul",
+        "Nem tartalmazhat irányított kört.",
+        "Kezdőcsúcsából bármelyik csúcsába vezet hiperútbeli irányított út."
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Az alábbi algoritmusok közül melyek használnak módosítható stratégiát?",
+      "options": [
+        "szélességi gráfkeresés",
+        "tabu keresés",
+        "evolúciós algoritmus",
+        "rezolúció"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Az alábbi módszerek közül melyekbe épült be visszalépéses keresés?",
+      "options": [
+        "Mélységi gráfkeresésben.",
+        "Alfa-béta kiértékelő algoritmusban a kétszemélyes játékoknál.",
+        "A tabu keresésnél.",
+        "Szabályalapú következtetésnél."
+      ],
+      "answer": [0, 1]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Mit reprezentál egy kétszemélyes játéknak egy állapota?",
+      "options": [
+        "Egy állást és a soron következő játékost.",
+        "Az aktuális állást az oda vezető lépésekkel együtt.",
+        "Az aktuális állást az arra alkalmazható lépésekkel együtt.",
+        "Az aktuális állást."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Hogyan szokták az egyeneseket kódolni?",
+      "options": [
+        "Úgy, hogy a kód darabjai az egyed egy-egy tulajdonságát mutassa.",
+        "Úgy, hogy az egyed kódja egy kromoszóma legyen.",
+        "Úgy, hogy a kódolás és a dekódolás is hatékony legyen."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Hogyan nevezzük a gráfkeresések globális munkaterületén tárolt gráfot?",
+      "options": [
+        "keresőgráf",
+        "cáfolati gráf",
+        "reprezentációs gráf",
+        "játékgráf"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Mit nevezünk egy hiperút bejárásának?",
+      "options": [
+        "Olyan sorozatot, amelynek elemei a hiperút csúcsaiból álló sorozatok.",
+        "A hiperút összes csúcsát egyszer tartalmazó meghatározott sorrendű sorozat.",
+        "A hiperút összes hiperélét egyszer tartalmazó eghatározás.",
+        "A hiperút összes csúcsából összeállított meghatározott sorrendű sorozatot."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyik NEM modellfüggő vezérlési stratégia?",
+      "options": [
+        "A legjobb csúcsot válasszuk a szomszédos csúcsok közül.",
+        "A visszalépéses keresés részlegesen előre vizsgáló (FC) módszere.",
+        "A szabályalapú következtetéseknél a tényliterál illesztése előzze meg a szabályillesztést.",
+        "A rezolúciós lépés egyik klóza legyen mindig (egy literálból álló) egységklóz."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Mit nem kell eltárolni egy döntési fa építése során egy levélcsúcsban?",
+      "options": [
+        "A csúcsra leképezhető tanító minták halmazát",
+        "A csúcs gyökércsúcstól vett távolságát",
+        "A csúcshoz vezető úton már felhasznált attribútumok kivételével az összes attribútumot",
+        "A csúcshoz rendelt tanító minták információs tartalmát"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Hány lépésből áll az evolúciós ciklus?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Melyik állítás igaz a mélységi gráfkeresésre?",
+      "options": [
+        "A csúcsokat a mélységi stratégia sorrendje alapján terjeszti ki",
+        "A csúcsokat a mélységi bejárásnak megfelelő sorrendben terjeszti ki.",
+        "Végtelen gráfokban is terminál.",
+        "A csúcsokat a visszalépéses kereséssel történő bejárásnak megfelelő sorrendben terjeszti ki"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Mit tartalmaz a visszalépéses keresések globális munkaterülete?",
+      "options": [
+        "A reprezentációs gráfot és külön annak a startcsúcsból kiinduló egyik útját.",
+        "Az eddig bejárt részgráfot és külön annak a startcsúcsból kiinduló egyik útját annak csúcsaiból kivezető még nem vizsgált élekkel együtt.",
+        "Az eddig bejárt startcsúcsból kiinduló utakat azok csúcsaiból kivezető még nem vizsgált élekkel együtt",
+        "A startcsúcsból kiinduló egyik utat és annak csúcsaiból kivezető még nem vizsgált éleket"
+      ],
+      "answer": [3]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "A korlátkielégítési modellhez az alábbiak közül melyik reprezentációs gráfot érdemes elkészíteni?",
+      "options": [
+        "Olyan egy mélységű ÉS/VAGY fát, amelyben a gyökérből egy-egy hiperél vezet a modell érték n-eseihez.",
+        "Olyan irányított gráfot, amelyben a modell érték n-eseit irányított körök szimbolizálják.",
+        "Egy n mélységű irányított fát, amely k-adik szintjének csúcsai a modell összes olyan érték n-esét szimbolizálja, amelyek első k eleme azonos.",
+        "Olyan irányított gráfot, amelynek csúcsai a modellbeli érték n-esek, élei pedig az érték n-esek egy komponensének változását szimbolizálják."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Hogyan lehet megtudni, hogy kinek van nem-vesztő stratégiája egy három esélyes (győzelem, vereség, döntetlen) kimenetelű kétszemélyes játékban?",
+      "options": [
+        "Nem lehet véges lépésben megválaszolni ezt a kérdést.",
+        "A játékfa leveleit megcímkézzük annak a játékosnak a nevével (A vagy B), aki a levél csúccsal jelzett állásban nyerni fog, a döntetlen állásokhoz az X címkét írjuk. Szintről szintre felfelé haladva az Y játékos szintjén lévő csúcs, ha van Y cím gyereke akkor Y címkét kap, ha nincs, de van X címkéjű gyereke, akkor X címkét kap, különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
+        "Átalakítjuk a játékfát és/vagy fává és ebben keresünk olyan gyökérből induló hiperutat, amely vagy kizárólag az egyik, vagy kizárólag a másik játékos csupa győztes vagy döntetlen levélcsúcsába vezet.",
+        "A minimax algoritmussal ha a teljes játékfára alkalmazzuk úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1-et rendelünk a döntetlen állásokhoz 0-t. Ha a gyökérbe lefuttatott érték +1 akkor az első játékosnak győztes stratégiája van, ha 0 akkor mindkettőnek nemvesztő stratégiája, ha -1 akkor második játékosnak van győztes stratégiája."
+      ],
+      "answer": [1, 3]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "A félév során tanult módszerek közül melyik NEM tekinthető útkereső algoritmusnak?",
+      "options": [
+        "rezolúció",
+        "szimultált hűtés",
+        "B algoritmus",
+        "k-legközelebbi szomszéd módszere"
+      ],
+      "answer": [3],
+      "explanation": "Bizonytalan: a questions.js a k-legközelebbi szomszédot jelöli helyesnek, a PDF a rezolúciót."
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "multiple",
+      "question": "Tekintsünk három eseményt (A, B, E), amelyiket egy valószínűség háló három különböző csúcsához írt valószínűségi változóinak segítségével fogalmazhatunk meg (E változók csúcsait röviden az A, B és E csúcsainak is hívhatjuk.) Mikor mondhatjuk, hogy az A és a B feltételesen független E-re nézve?",
+      "options": [
+        "Ha A csúcsából E csúcsába, E csúcsából B csúcsába vezet irányított él, de A és B csúcsai között nem.",
+        "Ha A csúcsából B csúcsába, B csúcsából E csúcsába vezet irányított él, de A és E csúcsai között nem.",
+        "Ha A és B csúcsaiba vezet irányított él az E csúcsából, de A és B csúcsai között nem.",
+        "Ha A és B csúcsaiból vezet irányított él az E csúcsába, de A és B csúcsai között nem."
+      ],
+      "answer": [0, 2]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Mi a feladata a vezérlési stratégiának a kereső rendszerekben?",
+      "options": [
+        "Kiválasztani a soron következő keresési szabályt.",
+        "Ellátni a kereső rendszert a megoldandó feladatból származó ismerettel.",
+        "Megváltoztatni a globális munkaterület tartalmát.",
+        "Ellenőrizni, hogy a globális munkaterület kielégíti-e a terminálási feltételt."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "13. Egyéb talált kérdések",
+      "type": "single",
+      "question": "Melyik állítás NEM igaz a visszalépéses keresés második változatára az alábbiak közül?",
+      "options": [
+        "Körmentes δ-gráfokon mindig talál megoldást, ha van.",
+        "Véges körmentes δ-gráfokon mindig talál megoldást, ha van.",
+        "Véges körmentes gráfokban mindig terminál.",
+        "Véges körmentes gráfokban mindig talál megoldást, ha van."
+      ],
+      "answer": [3],
+      "explanation": "Bizonytalan: a PDF-ben ennél a kérdésnél tippként szerepel a megjelölt válasz."
+    }
+  ]
+}
