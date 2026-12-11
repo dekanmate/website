@@ -1450,6 +1450,7 @@ el.reviewOpen.addEventListener("click", () => goTo(byOrig[reviewOrig]));
 /* ---------- keyboard ---------- */
 // 1-9: pick answer (toggle on multiple choice) · Enter: check, then next
 // Backspace / ←: previous · →: next · Ctrl+Enter: finish · Esc: step back
+// C: star · S: shuffle on/off · E: export · R: start over (asks first)
 
 function pickByKey(n) {
   const item = items[index];
@@ -1481,6 +1482,20 @@ document.addEventListener("keydown", (e) => {
     return;
   }
 
+  if ((view === "quiz" || view === "result") && !e.ctrlKey && !e.shiftKey) {
+    const key = e.key.toLowerCase();
+    if (key === "e") {
+      e.preventDefault();
+      openTransfer();
+      return;
+    }
+    if (key === "r") {
+      e.preventDefault();
+      confirmRestart();
+      return;
+    }
+  }
+
   if (view !== "quiz") return;
   const item = items[index];
 
@@ -1496,9 +1511,13 @@ document.addEventListener("keydown", (e) => {
   if (/^[1-9]$/.test(e.key)) {
     e.preventDefault();
     pickByKey(Number(e.key) - 1);
-  } else if (e.key === "s" || e.key === "S") {
+  } else if (e.key === "c" || e.key === "C") {
     e.preventDefault();
     toggleStar();
+  } else if (e.key === "s" || e.key === "S") {
+    e.preventDefault();
+    el.liveShuffle.checked = !el.liveShuffle.checked;
+    el.liveShuffle.dispatchEvent(new Event("change"));
   } else if (e.key === " " || e.code === "Space") {
     e.preventDefault(); // no page scroll / no click on the focused button
   } else if (e.key === "Enter") {

@@ -131,7 +131,7 @@
       <aside class="navigator panel" aria-label="Questions">
         <h2 data-i18n="quiz.questions">Questions</h2>
         <p id="nav-stats" class="nav-stats"></p>
-        <label class="toggle nav-toggle">
+        <label class="toggle nav-toggle" data-i18n-title="quiz.shuffle.title" title="Shuffle question order (S)">
           <input id="live-shuffle" type="checkbox" checked>
           <span class="toggle-track" aria-hidden="true"></span>
           <span class="toggle-text" data-i18n="quiz.start.shuffle">Shuffle question order</span>
@@ -149,10 +149,10 @@
         <div id="nav-tip" class="nav-tip" role="tooltip" hidden></div>
         <div class="nav-actions">
           <button id="finish" class="button" type="button" data-i18n="quiz.finish">Finish quiz</button>
-          <button id="nav-export" class="button" type="button" data-i18n-title="quiz.export.title" title="Export progress" data-i18n="quiz.export.button">Export</button>
+          <button id="nav-export" class="button" type="button" data-i18n-title="quiz.export.title" title="Export progress (E)" data-i18n="quiz.export.button">Export</button>
         </div>
         <div class="nav-links">
-          <button id="nav-restart" class="link-button" type="button" data-i18n="quiz.restart">Start over</button>
+          <button id="nav-restart" class="link-button" type="button" data-i18n-title="quiz.restart.title" title="Start over (R)" data-i18n="quiz.restart">Start over</button>
           <button id="change" class="link-button" type="button" data-i18n="quiz.change">Choose another quiz</button>
         </div>
       </aside>
@@ -163,10 +163,10 @@
       <p id="score-detail" class="score-detail"></p>
       <div class="actions">
         <button id="back" class="button" type="button" data-i18n="quiz.back">Back to quiz</button>
-        <button id="restart" class="button" type="button" data-i18n="quiz.restart">Start over</button>
+        <button id="restart" class="button" type="button" data-i18n-title="quiz.restart.title" title="Start over (R)" data-i18n="quiz.restart">Start over</button>
         <button id="wrong-round" class="button button-primary" type="button" hidden>Wrong answers again</button>
         <button id="star-wrong" class="button" type="button">Star wrong answers</button>
-        <button id="result-export" class="button" type="button" data-i18n="quiz.export.button">Export</button>
+        <button id="result-export" class="button" type="button" data-i18n-title="quiz.export.title" title="Export progress (E)" data-i18n="quiz.export.button">Export</button>
       </div>
       <p class="legend" data-i18n="quiz.legend">Click a square to see the question. Green: correct, red: wrong, empty: unanswered.</p>
       <div id="result-grid" class="nav-grid result-grid"></div>
