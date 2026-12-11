@@ -68,6 +68,7 @@ const el = {
   reviewOpen: $("review-open"),
   back: $("back"),
   restart: $("restart"),
+  liveShuffle: $("live-shuffle"),
 };
 
 let setTitle = "";
@@ -81,6 +82,7 @@ let reviewOrig = 0;
 let view = "start"; // "start" | "resume" | "quiz" | "result"
 let saveKey = "";
 let finished = false;
+let shuffled = true; // current question-order mode of the running quiz
 
 /* ---------- helpers ---------- */
 
@@ -300,7 +302,9 @@ function startQuiz() {
   clearSave();
   finished = false;
   const order = questions.map((q, orig) => ({ q, orig }));
-  const ordered = el.shuffleBox.checked ? shuffle(order) : order;
+  shuffled = el.shuffleBox.checked;
+  el.liveShuffle.checked = shuffled;
+  const ordered = shuffled ? shuffle(order) : order;
   items = ordered.map(({ q, orig }) => {
     const answers = answersOf(q);
     return {
@@ -538,6 +542,7 @@ function save() {
     title: setTitle,
     index,
     finished,
+    shuffled,
     items: items.map((it) => ({
       o: it.orig,
       opts: it.options.map((op) => op.i),
@@ -599,6 +604,8 @@ function restore(data) {
   items = restored;
   index = Math.min(Math.max(0, Number(data.index) || 0), items.length - 1);
   finished = Boolean(data.finished);
+  shuffled = data.shuffled !== false;
+  el.liveShuffle.checked = shuffled;
   beginItems();
   return true;
 }
@@ -761,6 +768,27 @@ el.resumeContinue.addEventListener("click", () => {
 });
 el.resumeNew.addEventListener("click", startQuiz);
 el.restart.addEventListener("click", startQuiz);
+
+/* ---------- shuffle on/off while playing ---------- */
+
+el.liveShuffle.addEventListener("change", () => {
+  if (!items.length) return;
+  shuffled = el.liveShuffle.checked;
+  el.shuffleBox.checked = shuffled;
+  if (shuffled) {
+    // Keep what was already shown; shuffle only the questions after the current one.
+    items = [...items.slice(0, index + 1), ...shuffle(items.slice(index + 1))];
+  } else {
+    // Back to the original order, continuing at the first unanswered question.
+    items = [...items].sort((a, b) => a.orig - b.orig);
+    const firstOpen = items.findIndex((it) => !it.answered);
+    index = firstOpen >= 0 ? firstOpen : items.length - 1;
+  }
+  byOrig = [];
+  items.forEach((item, pos) => (byOrig[item.orig] = pos));
+  showQuiz();
+  save();
+});
 el.reviewOpen.addEventListener("click", () => goTo(byOrig[reviewOrig]));
 
 document.addEventListener("keydown", (e) => {

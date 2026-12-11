@@ -753,3 +753,9 @@ main > h1, main > p, .tiles > li { animation: rise 0.4s var(--ease) both; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
+
+/* Shuffle switch in the navigator */
+.nav-toggle { margin-top: 0.5rem; font-size: 0.78rem; }
+.nav-toggle .toggle-track { width: 2rem; height: 1.15rem; }
+.nav-toggle .toggle-track::after { width: 0.85rem; height: 0.85rem; }
+.nav-toggle input:checked + .toggle-track::after { transform: translateX(0.85rem); }
