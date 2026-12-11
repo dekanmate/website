@@ -107,7 +107,8 @@ let byOrig = []; // byOrig[orig] = position of that question in items
 let index = 0; // position in items
 let reviewOrig = 0;
 let view = "start"; // "start" | "resume" | "quiz" | "result"
-let saveKey = "";
+let saveKey = ""; // localStorage key of the progress
+let contentKey = ""; // hash of the question set; transfer links carry it to find the same set
 let finished = false;
 let shuffled = true; // current question-order mode of the running quiz
 let presetId = ""; // id of the loaded ready-made set, "" for an own file
@@ -167,6 +168,10 @@ function checkTyped(q, typed) {
 }
 
 const matches = (q, typed) => checkTyped(q, typed) !== null;
+
+// The one rule for a right answer: the typed text matches, or exactly the correct options are picked.
+const isRight = (item) =>
+  item.text ? matches(item.q, item.typed) : item.options.every((o, i) => o.isAnswer === item.selected.includes(i));
 
 function isValid(q) {
   if (q === null || typeof q !== "object" || Array.isArray(q)) return false;
@@ -230,7 +235,6 @@ function updateTitle() {
 /* ---------- start screen ---------- */
 
 async function loadPresetList() {
-  el.presetList.replaceChildren();
   let presets = [];
   try {
     const res = await fetch(new URL("index.json", presetsBase));
@@ -241,6 +245,8 @@ async function loadPresetList() {
   } catch {
     presets = [];
   }
+  // Cleared only now, so when two loads overlap the last one wins instead of both adding cards.
+  el.presetList.replaceChildren();
   for (const p of presets.filter((p) => isPresetId(p.id))) {
     const li = document.createElement("li");
     const card = document.createElement("button");
@@ -284,7 +290,7 @@ async function loadPresetList() {
           .filter(Boolean)
           .join(" · ");
         const title = typeof d.title === "string" ? d.title.slice(0, 200) : "";
-        const saved = readSave(keyFor(title, valid), valid.length);
+        const saved = readSave(saveKeyFor(p.id, title, valid), valid.length);
         if (saved) {
           const { answered, right } = savedStats(saved, valid);
           badge.textContent = saved.finished
@@ -389,12 +395,13 @@ function useData(data) {
   questions = valid.map((v) => v.q);
   numbers = valid.map((v) => v.n);
   setTitle = typeof data.title === "string" ? data.title.slice(0, 200) : "";
-  saveKey = keyFor(setTitle, questions);
+  contentKey = keyFor(setTitle, questions);
+  saveKey = saveKeyFor(presetId, setTitle, questions);
   loadStars();
   if (pendingImport) {
     const data = pendingImport;
     pendingImport = null;
-    if (data.key === saveKey) {
+    if (data.key === contentKey) {
       offerImport(data);
       return;
     }
@@ -453,14 +460,20 @@ function optionNumber(i) {
   return num;
 }
 
-// Builds an option row showing the answered state of an item.
-function answeredOption(item, option, i) {
+// Option row with its number in front.
+function optionButton(item, option, i) {
   const button = document.createElement("button");
   button.type = "button";
-  button.disabled = true;
   button.className = item.multi ? "option multi" : "option single";
   button.textContent = option.text;
   button.prepend(optionNumber(i));
+  return button;
+}
+
+// Builds an option row showing the answered state of an item.
+function answeredOption(item, option, i) {
+  const button = optionButton(item, option, i);
+  button.disabled = true;
   const picked = item.selected.includes(i);
   if (picked) button.classList.add("picked");
   if (option.isAnswer) button.classList.add("correct");
@@ -507,11 +520,7 @@ function render() {
       el.options.append(answeredOption(item, option, i));
       return;
     }
-    const button = document.createElement("button");
-    button.type = "button";
-    button.className = item.multi ? "option multi" : "option single";
-    button.textContent = option.text;
-    button.prepend(optionNumber(i));
+    const button = optionButton(item, option, i);
     if (item.multi) {
       const on = item.selected.includes(i);
       button.classList.toggle("picked", on);
@@ -594,28 +603,23 @@ function textAnswer(item) {
   return [input];
 }
 
-function solutionLine(item) {
+// "<label> <strong>text</strong>" line under a typed answer.
+function answerLine(className, labelKey, text) {
   const p = document.createElement("p");
-  p.className = "text-solution";
+  p.className = className;
   const label = document.createElement("span");
-  label.textContent = `${t("quiz.solution")} `;
+  label.textContent = `${t(labelKey)} `;
   const answer = document.createElement("strong");
-  answer.textContent = answersOf(item.q).join(" / ");
+  answer.textContent = text;
   p.append(label, answer);
   return p;
 }
 
+const solutionLine = (item) => answerLine("text-solution", "quiz.solution", answersOf(item.q).join(" / "));
+
 function alternativeLine(item) {
   const alt = checkTyped(item.q, item.typed);
-  if (!alt) return [];
-  const p = document.createElement("p");
-  p.className = "text-solution text-alt";
-  const label = document.createElement("span");
-  label.textContent = `${t("quiz.alternative")} `;
-  const answer = document.createElement("strong");
-  answer.textContent = alt;
-  p.append(label, answer);
-  return [p];
+  return alt ? [answerLine("text-solution text-alt", "quiz.alternative", alt)] : [];
 }
 
 // Read-only typed answer for the results review.
@@ -638,7 +642,7 @@ function textReview(item) {
 function submit() {
   const item = items[index];
   item.answered = true;
-  item.right = item.text ? matches(item.q, item.typed) : item.options.every((o, i) => o.isAnswer === item.selected.includes(i));
+  item.right = isRight(item);
   render();
   replay(el.verdict, "pop");
   if (!item.right) replay(el.options, "shake");
@@ -878,9 +882,7 @@ function checkPending() {
     if (item.answered || item.out) continue;
     if (item.text ? normalize(item.typed) !== "" : item.selected.length > 0) {
       item.answered = true;
-      item.right = item.text
-        ? matches(item.q, item.typed)
-        : item.options.every((o, i) => o.isAnswer === item.selected.includes(i));
+      item.right = isRight(item);
     }
   }
 }
@@ -932,8 +934,9 @@ function showReview(orig) {
 }
 
 /* ---------- saved progress (localStorage) ---------- */
-// One save per question set, keyed by a hash of its content, so presets and
-// uploaded files are kept apart and a changed file does not reuse an old save.
+// One save per question set. Presets are keyed by their id, so fixing a typo in
+// a preset keeps everyone's progress. Uploaded files are keyed by a hash of their
+// content, so a changed file does not reuse an old save.
 
 function hash(text) {
   let h = 0x811c9dc5; // FNV-1a
@@ -968,6 +971,27 @@ function save() {
 
 function keyFor(title, list) {
   return `quiz-progress:${hash(JSON.stringify([title, list]))}`;
+}
+
+const starsKeyOf = (key) => key.replace("quiz-progress:", "quiz-stars:");
+
+// Progress key of a question set. Preset saves made before the id keys sit under
+// the content hash: they are moved to the id key once, if that has nothing yet.
+function saveKeyFor(id, title, list) {
+  const old = keyFor(title, list);
+  if (!id) return old;
+  const key = `quiz-progress:preset:${id}`;
+  try {
+    for (const [from, to] of [[old, key], [starsKeyOf(old), starsKeyOf(key)]]) {
+      const value = localStorage.getItem(from);
+      if (value === null || localStorage.getItem(to) !== null) continue;
+      localStorage.setItem(to, value);
+      localStorage.removeItem(from);
+    }
+  } catch {
+    // Storage full or blocked: the old save simply stays where it is.
+  }
+  return key;
 }
 
 function loadSave() {
@@ -1005,7 +1029,7 @@ function validSavedItem(it, count) {
 // Stars survive "Start over": they are stored under their own key per question set.
 
 let stars = new Set();
-const starsKey = () => saveKey.replace("quiz-progress:", "quiz-stars:");
+const starsKey = () => starsKeyOf(saveKey);
 
 function loadStars() {
   stars = new Set();
@@ -1035,34 +1059,38 @@ function clearSave() {
   }
 }
 
+// Builds a quiz item from one saved entry; null if it does not fit the question.
+function itemFromSave(s, q) {
+  if (!q || !Array.isArray(s.opts)) return null;
+  const base = { q, orig: s.o, answered: Boolean(s.a), right: false, starred: s.s === true || stars.has(s.o), out: s.x === true };
+  let item;
+  if (typeOf(q) === "text") {
+    if (s.opts.length) return null;
+    const typed = typeof s.t === "string" ? s.t : s.ok ? answersOf(q)[0] : "";
+    item = { ...base, multi: false, text: true, typed, options: [], selected: [] };
+  } else {
+    if (s.opts.length === 0 && s.a) return null;
+    // Unanswered items from a transfer link carry no option order: shuffle them here.
+    const opts = s.opts.length === 0 && !s.a ? shuffle(q.options.map((_, i) => i)) : s.opts;
+    if (opts.length !== q.options.length) return null;
+    const answers = answersOf(q);
+    const options = opts.map((i) => ({ text: q.options[i], i, isAnswer: answers.includes(i) }));
+    if (options.some((o) => o.text === undefined)) return null;
+    const selected = (Array.isArray(s.sel) ? s.sel : []).filter((k) => Number.isInteger(k) && k >= 0 && k < options.length);
+    item = { ...base, multi: typeOf(q) === "multiple", text: false, typed: "", options, selected };
+  }
+  item.right = item.answered && isRight(item);
+  return item;
+}
+
 // Rebuilds the quiz state from a save; returns false if it does not fit the questions.
 function restore(data) {
   const seen = new Set();
   const restored = [];
   for (const s of data.items) {
-    const q = questions[s.o];
-    if (!q || seen.has(s.o) || !Array.isArray(s.opts)) return false;
-    if (typeOf(q) === "text") {
-      if (s.opts.length) return false;
-      seen.add(s.o);
-      const typed = typeof s.t === "string" ? s.t : s.ok ? answersOf(q)[0] : "";
-      const answered = Boolean(s.a);
-      const item = { q, orig: s.o, multi: false, text: true, typed, options: [], selected: [], answered, right: false, starred: s.s === true || stars.has(s.o), out: s.x === true };
-      item.right = answered && matches(q, typed);
-      restored.push(item);
-      continue;
-    }
-    if (s.opts.length === 0 && s.a) return false;
-    // Unanswered items from a transfer link carry no option order: shuffle them here.
-    const opts = s.opts.length === 0 && !s.a ? shuffle(q.options.map((_, i) => i)) : s.opts;
-    if (opts.length !== q.options.length) return false;
+    const item = seen.has(s.o) ? null : itemFromSave(s, questions[s.o]);
+    if (!item) return false;
     seen.add(s.o);
-    const answers = answersOf(q);
-    const options = opts.map((i) => ({ text: q.options[i], i, isAnswer: answers.includes(i) }));
-    if (options.some((o) => o.text === undefined)) return false;
-    const selected = (Array.isArray(s.sel) ? s.sel : []).filter((k) => Number.isInteger(k) && k >= 0 && k < options.length);
-    const item = { q, orig: s.o, multi: typeOf(q) === "multiple", text: false, typed: "", options, selected, answered: Boolean(s.a), right: false, starred: s.s === true || stars.has(s.o), out: s.x === true };
-    item.right = item.answered && options.every((o, k) => o.isAnswer === selected.includes(k));
     restored.push(item);
   }
   items = restored;
@@ -1077,23 +1105,10 @@ function restore(data) {
   return true;
 }
 
-// Answered / correct counts of a save, computed from the saved picks.
+// Answered / correct counts of a save, scored with the same rule as the quiz.
 function savedStats(saved, list) {
-  const round = saved.items.filter((it) => !it.x);
-  const answered = round.filter((it) => it.a).length;
-  let right = 0;
-  for (const s of round) {
-    const q = list[s.o];
-    if (!q || !s.a || !Array.isArray(s.opts)) continue;
-    if (typeOf(q) === "text") {
-      if (typeof s.t === "string" ? matches(q, s.t) : s.ok === true) right++;
-      continue;
-    }
-    const answers = answersOf(q);
-    const picked = (s.sel || []).map((k) => s.opts[k]);
-    if (picked.length === answers.length && answers.every((a) => picked.includes(a))) right++;
-  }
-  return { answered, right };
+  const round = saved.items.filter((s) => !s.x).map((s) => itemFromSave(s, list[s.o])).filter(Boolean);
+  return { answered: round.filter((it) => it.answered).length, right: round.filter((it) => it.right).length };
 }
 
 // Launch screen of a quiz: continue (only with a local save), start new or import.
@@ -1204,23 +1219,26 @@ function renderPrompt() {
   promptCopied.textContent = "";
 }
 
-let copyTimer = 0;
+const copyTimers = new Map();
 
-// Shows a short message on the copy button itself, then puts the label back.
-function flashCopy(key) {
-  clearTimeout(copyTimer);
-  promptCopy.textContent = t(key);
-  promptCopy.classList.add("copied");
-  copyTimer = setTimeout(() => {
-    promptCopy.textContent = t("quiz.prompt.copy");
-    promptCopy.classList.remove("copied");
-  }, 1800);
+// Shows a short message on a copy button itself, then puts its label back.
+function flashCopy(button, doneKey, labelKey) {
+  clearTimeout(copyTimers.get(button));
+  button.textContent = t(doneKey);
+  button.classList.add("copied");
+  copyTimers.set(
+    button,
+    setTimeout(() => {
+      button.textContent = t(labelKey);
+      button.classList.remove("copied");
+    }, 1800),
+  );
 }
 
 promptCopy.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(promptText.textContent);
-    flashCopy("quiz.prompt.copied");
+    flashCopy(promptCopy, "quiz.prompt.copied", "quiz.prompt.copy");
   } catch {
     // Clipboard API blocked (e.g. no HTTPS): select the text so it can be copied by hand.
     const range = document.createRange();
@@ -1241,11 +1259,13 @@ el.prev.addEventListener("click", goPrev);
 el.next.addEventListener("click", goNext);
 el.finish.addEventListener("click", showResult);
 el.change.addEventListener("click", showStart);
-el.back.addEventListener("click", () => {
+function backToQuiz() {
   finished = false;
   save();
   showQuiz();
-});
+}
+
+el.back.addEventListener("click", backToQuiz);
 el.resumeContinue.addEventListener("click", () => {
   const saved = loadSave();
   if (saved && restore(saved)) {
@@ -1302,8 +1322,7 @@ el.liveShuffle.addEventListener("change", () => {
     const firstOpen = items.findIndex((it) => !it.answered && !it.out);
     index = firstOpen >= 0 ? firstOpen : Math.max(0, items.findLastIndex((it) => !it.out));
   }
-  byOrig = [];
-  items.forEach((item, pos) => (byOrig[item.orig] = pos));
+  beginItems();
   showQuiz();
   save();
   el.liveShuffle.blur(); // give the keyboard back to the quiz
@@ -1329,9 +1348,7 @@ document.addEventListener("keydown", (e) => {
   if (e.key === "Escape") {
     if (view === "result") {
       e.preventDefault();
-      finished = false;
-      save();
-      showQuiz();
+      backToQuiz();
     } else if (view === "quiz" || view === "resume") {
       e.preventDefault();
       showStart();
@@ -1348,6 +1365,8 @@ document.addEventListener("keydown", (e) => {
     return;
   }
   if (e.ctrlKey) return;
+  // Enter / Space on a focused control outside the answers presses that control.
+  if ((e.key === "Enter" || e.key === " ") && e.target.closest("button, a, input") && !e.target.closest("#options")) return;
 
   if (/^[1-9]$/.test(e.key)) {
     e.preventDefault();
@@ -1404,15 +1423,10 @@ const TRANSFER_VERSION = 3; // 2 added a star bit, 3 a "left out of this round" 
 const bitsFor = (n) => Math.max(1, Math.ceil(Math.log2(Math.max(2, n))));
 
 // UTF-8 bytes of a text, cut to at most `max` bytes without splitting a character.
+// encodeInto stops before a character that would not fit whole.
 function utf8Prefix(text, max) {
-  const enc = new TextEncoder();
-  let out = enc.encode(text);
-  let chars = [...text];
-  while (out.length > max) {
-    chars = chars.slice(0, -1);
-    out = enc.encode(chars.join(""));
-  }
-  return out;
+  const buf = new Uint8Array(max);
+  return buf.subarray(0, new TextEncoder().encodeInto(text, buf).written);
 }
 
 function encodeTransfer() {
@@ -1421,7 +1435,7 @@ function encodeTransfer() {
     for (let b = width - 1; b >= 0; b--) bits.push(Math.floor(value / 2 ** b) % 2);
   };
   const count = items.length;
-  const key = parseInt(saveKey.split(":")[1], 36) >>> 0;
+  const key = parseInt(contentKey.split(":")[1], 36) >>> 0;
   put(TRANSFER_VERSION, 4);
   put(finished ? 1 : 0, 1);
   put(shuffled ? 1 : 0, 1);
@@ -1472,7 +1486,8 @@ function encodeTransfer() {
 
 // Returns { key, preset, save } or null when the code is broken or does not make sense.
 function decodeTransfer(code) {
-  if (typeof code !== "string" || code.length < 2 || code.length > 20000 || !/^[\w-]+$/.test(code)) return null;
+  // Worst case export: 2000 typed answers, each wrong with 40 bytes of text, is about 116 000 characters.
+  if (typeof code !== "string" || code.length < 2 || code.length > 120000 || !/^[\w-]+$/.test(code)) return null;
   const values = [...code].map((c) => B64.indexOf(c));
   const check = values.pop();
   if (values.reduce((a, v) => (a + v) % 64, 0) !== check) return null;
@@ -1603,7 +1618,7 @@ el.importBox.addEventListener("submit", (e) => {
     el.importError.textContent = t("quiz.import.bad");
     return;
   }
-  if (data.key !== saveKey) {
+  if (data.key !== contentKey) {
     el.importError.textContent = t("quiz.import.otherQuiz");
     return;
   }
@@ -1666,17 +1681,10 @@ el.transfer.addEventListener("click", (e) => {
   if (e.target === el.transfer) el.transfer.close();
 });
 
-let transferTimer = 0;
 el.transferCopy.addEventListener("click", async () => {
   try {
     await navigator.clipboard.writeText(el.transferLink.value);
-    clearTimeout(transferTimer);
-    el.transferCopy.textContent = t("quiz.export.copied");
-    el.transferCopy.classList.add("copied");
-    transferTimer = setTimeout(() => {
-      el.transferCopy.textContent = t("quiz.export.copy");
-      el.transferCopy.classList.remove("copied");
-    }, 1800);
+    flashCopy(el.transferCopy, "quiz.export.copied", "quiz.export.copy");
   } catch {
     el.transferLink.focus();
     el.transferLink.select();
