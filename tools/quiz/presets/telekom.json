@@ -212,7 +212,7 @@
     {
       "category": "Angol → magyar",
       "type": "text",
-      "question": "representaion layer",
+      "question": "representation layer",
       "answer": [
         "megjelenítési réteg"
       ]
@@ -550,7 +550,7 @@
       "type": "text",
       "question": "checksum",
       "answer": [
-        "ellenörző összeg"
+        "ellenőrző összeg"
       ]
     },
     {
@@ -750,7 +750,7 @@
       "type": "text",
       "question": "packet scheduling",
       "answer": [
-        "csomag ütmezés"
+        "csomag ütemezés"
       ]
     },
     {
@@ -798,7 +798,7 @@
       "type": "text",
       "question": "count to infinity",
       "answer": [
-        "végetelenig számolás"
+        "végtelenig számolás"
       ]
     },
     {
@@ -982,7 +982,7 @@
       "type": "text",
       "question": "advertised window",
       "answer": [
-        "meghírdetett ablak"
+        "meghirdetett ablak"
       ]
     },
     {
@@ -1020,7 +1020,7 @@
     {
       "category": "Angol → magyar",
       "type": "text",
-      "question": "virual private network (VPN)",
+      "question": "virtual private network (VPN)",
       "answer": [
         "virtuális magánhálózat"
       ]
@@ -1398,7 +1398,7 @@
       "type": "text",
       "question": "megjelenítési réteg",
       "answer": [
-        "representaion layer"
+        "representation layer"
       ]
     },
     {
@@ -1732,7 +1732,7 @@
     {
       "category": "Magyar → angol",
       "type": "text",
-      "question": "ellenörző összeg",
+      "question": "ellenőrző összeg",
       "answer": [
         "checksum"
       ]
@@ -1932,7 +1932,7 @@
     {
       "category": "Magyar → angol",
       "type": "text",
-      "question": "csomag ütmezés",
+      "question": "csomag ütemezés",
       "answer": [
         "packet scheduling"
       ]
@@ -1980,7 +1980,7 @@
     {
       "category": "Magyar → angol",
       "type": "text",
-      "question": "végetelenig számolás",
+      "question": "végtelenig számolás",
       "answer": [
         "count to infinity"
       ]
@@ -2164,7 +2164,7 @@
     {
       "category": "Magyar → angol",
       "type": "text",
-      "question": "meghírdetett ablak",
+      "question": "meghirdetett ablak",
       "answer": [
         "advertised window"
       ]
@@ -2206,7 +2206,7 @@
       "type": "text",
       "question": "virtuális magánhálózat",
       "answer": [
-        "virual private network (VPN)"
+        "virtual private network (VPN)"
       ]
     },
     {
