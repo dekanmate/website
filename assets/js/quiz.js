@@ -103,6 +103,10 @@ const el = {
   navFilter: $("nav-filter"),
   navEmpty: $("nav-empty"),
   navTip: $("nav-tip"),
+  rangeOn: $("range-on"),
+  rangeSelects: $("range-selects"),
+  rangeFrom: $("range-from"),
+  rangeTo: $("range-to"),
 };
 
 let setTitle = "";
@@ -226,7 +230,8 @@ function isValid(q) {
 
 // Items in the current round ("wrong answers again" leaves the others out).
 const activeItems = () => items.filter((it) => !it.out);
-const inRound = () => items.some((it) => it.out);
+// A "wrong answers again" round leaves out answered questions too; a question range only leaves out untouched ones.
+const inRound = () => items.some((it) => it.out && it.answered);
 
 // Next (dir 1) or previous (dir -1) position that is in the round, or -1.
 function stepFrom(pos, dir) {
@@ -479,10 +484,81 @@ function startQuiz() {
       out: false,
     };
   });
-  index = 0;
+  // Questions outside the chosen range sit out the whole attempt.
+  const range = currentRange();
+  if (range) for (const it of items) it.out = it.orig < range[0] || it.orig > range[1];
+  index = Math.max(0, stepFrom(-1, 1));
   beginItems();
   showQuiz();
 }
+
+/* ---------- question range (from–to, original numbering) ---------- */
+// Kept per question set, apart from the progress, so it survives "Start over".
+
+const rangeKey = () => saveKey.replace("quiz-progress:", "quiz-range:");
+
+function loadRange() {
+  try {
+    const r = JSON.parse(localStorage.getItem(rangeKey()) || "null");
+    if (r && isIndex(r.from, questions.length) && isIndex(r.to, questions.length) && r.from <= r.to) return r;
+  } catch {
+    // broken or blocked storage: full range
+  }
+  return { on: false, from: 0, to: questions.length - 1 };
+}
+
+function saveRange() {
+  try {
+    localStorage.setItem(rangeKey(), JSON.stringify({ on: el.rangeOn.checked, from: Number(el.rangeFrom.value), to: Number(el.rangeTo.value) }));
+  } catch {
+    // storage blocked: the range lasts for this visit only
+  }
+}
+
+// [first, last] question index (original order) when the range is on, else null.
+function currentRange() {
+  if (!el.rangeOn.checked) return null;
+  const from = Number(el.rangeFrom.value);
+  const to = Number(el.rangeTo.value);
+  if (!isIndex(from, questions.length) || !isIndex(to, questions.length)) return null;
+  return [Math.min(from, to), Math.max(from, to)];
+}
+
+// "To" cannot go below "from" and "from" cannot go above "to".
+function limitRange() {
+  const from = Number(el.rangeFrom.value);
+  const to = Number(el.rangeTo.value);
+  for (const o of el.rangeTo.options) o.disabled = Number(o.value) < from;
+  for (const o of el.rangeFrom.options) o.disabled = Number(o.value) > to;
+  el.rangeSelects.classList.toggle("off", !el.rangeOn.checked);
+  el.rangeFrom.disabled = el.rangeTo.disabled = !el.rangeOn.checked;
+}
+
+function fillRange() {
+  const r = loadRange();
+  const options = () => questions.map((_, orig) => new Option(String(numbers[orig]), String(orig)));
+  el.rangeFrom.replaceChildren(...options());
+  el.rangeTo.replaceChildren(...options());
+  el.rangeOn.checked = Boolean(r.on);
+  el.rangeFrom.value = String(r.from);
+  el.rangeTo.value = String(r.to);
+  limitRange();
+}
+
+el.rangeOn.addEventListener("change", () => {
+  limitRange();
+  saveRange();
+});
+el.rangeFrom.addEventListener("change", () => {
+  if (Number(el.rangeTo.value) < Number(el.rangeFrom.value)) el.rangeTo.value = el.rangeFrom.value;
+  limitRange();
+  saveRange();
+});
+el.rangeTo.addEventListener("change", () => {
+  if (Number(el.rangeFrom.value) > Number(el.rangeTo.value)) el.rangeFrom.value = el.rangeTo.value;
+  limitRange();
+  saveRange();
+});
 
 function beginItems() {
   byOrig = [];
@@ -1223,6 +1299,7 @@ function savedStats(saved, list) {
 
 // Launch screen of a quiz: continue (only with a local save), start new or import.
 function askResume(saved) {
+  fillRange();
   el.resumeContinue.hidden = !saved;
   el.resumeTitle.textContent = t(saved ? "quiz.resume.title" : "quiz.resume.titleNew");
   if (saved) {

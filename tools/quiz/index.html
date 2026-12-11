@@ -69,6 +69,18 @@
     <section id="resume" class="panel start launch" hidden>
       <h2 id="resume-title" class="start-title">How do you want to start?</h2>
       <p id="resume-info" class="hint"></p>
+      <div class="range-box">
+        <label class="toggle">
+          <input id="range-on" type="checkbox">
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span class="toggle-text" data-i18n="quiz.range.toggle">Only a range of questions</span>
+        </label>
+        <div id="range-selects" class="range-selects">
+          <label class="range-field"><span data-i18n="quiz.range.from">From</span> <select id="range-from"></select></label>
+          <span class="range-dash" aria-hidden="true">–</span>
+          <label class="range-field"><span data-i18n="quiz.range.to">to</span> <select id="range-to"></select></label>
+        </div>
+      </div>
       <div class="launch-options">
         <button id="resume-continue" class="launch-option" type="button">
           <span class="launch-icon" aria-hidden="true">↻</span>
