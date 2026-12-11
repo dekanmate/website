@@ -790,3 +790,12 @@ main > h1, main > p, .tiles > li { animation: rise 0.4s var(--ease) both; }
 .confirm-actions { display: flex; justify-content: flex-end; gap: 0.6rem; margin-top: 1.25rem; }
 .button-danger { background: var(--bad); border-color: var(--bad); color: #fff; }
 .button-danger:hover:not(:disabled) { filter: brightness(1.08); }
+
+/* Multiple choice: correct options the user did not pick are a paler green */
+.option.correct.missed,
+body.wide .option.correct.missed {
+  border-color: color-mix(in srgb, var(--ok) 45%, var(--line));
+  background: color-mix(in srgb, var(--ok) 5%, transparent);
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--ok) 45%, transparent);
+}
+.option.correct.missed::before { border-color: color-mix(in srgb, var(--ok) 55%, var(--line)); }

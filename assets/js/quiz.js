@@ -343,6 +343,7 @@ function answeredOption(item, option, i) {
   if (picked) button.classList.add("picked");
   if (option.isAnswer) button.classList.add("correct");
   else if (picked) button.classList.add("wrong");
+  if (option.isAnswer && !picked && item.multi) button.classList.add("missed");
   if (picked) {
     const tag = document.createElement("span");
     tag.className = "tag-you";
