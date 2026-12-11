@@ -69,6 +69,10 @@ const el = {
   back: $("back"),
   restart: $("restart"),
   liveShuffle: $("live-shuffle"),
+  navRestart: $("nav-restart"),
+  confirm: $("confirm"),
+  confirmYes: $("confirm-yes"),
+  confirmNo: $("confirm-no"),
 };
 
 let setTitle = "";
@@ -766,8 +770,26 @@ el.resumeContinue.addEventListener("click", () => {
     else showQuiz();
   } else startQuiz();
 });
-el.resumeNew.addEventListener("click", startQuiz);
-el.restart.addEventListener("click", startQuiz);
+el.resumeNew.addEventListener("click", () => confirmRestart());
+el.restart.addEventListener("click", () => confirmRestart());
+el.navRestart.addEventListener("click", () => confirmRestart());
+
+/* ---------- restart confirmation ---------- */
+
+function confirmRestart() {
+  el.confirm.showModal();
+  el.confirmNo.focus();
+}
+
+el.confirmNo.addEventListener("click", () => el.confirm.close());
+el.confirmYes.addEventListener("click", () => {
+  el.confirm.close();
+  startQuiz();
+});
+// Click on the dark backdrop closes the dialog.
+el.confirm.addEventListener("click", (e) => {
+  if (e.target === el.confirm) el.confirm.close();
+});
 
 /* ---------- shuffle on/off while playing ---------- */
 

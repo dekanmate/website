@@ -754,8 +754,30 @@ main > h1, main > p, .tiles > li { animation: rise 0.4s var(--ease) both; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
 }
 
-/* Shuffle switch in the navigator */
+/* Shuffle switch and links in the navigator */
 .nav-toggle { margin-top: 0.5rem; font-size: 0.78rem; }
 .nav-toggle .toggle-track { width: 2rem; height: 1.15rem; }
 .nav-toggle .toggle-track::after { width: 0.85rem; height: 0.85rem; }
 .nav-toggle input:checked + .toggle-track::after { transform: translateX(0.85rem); }
+.nav-links { display: flex; justify-content: space-between; gap: 0.5rem; }
+
+/* Restart confirmation dialog */
+.confirm {
+  margin: auto;
+  width: min(24rem, calc(100% - 2rem));
+  padding: 1.5rem;
+  color: var(--fg);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+  font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+.confirm::backdrop { background: rgba(0, 0, 0, 0.45); backdrop-filter: blur(2px); }
+.confirm[open] { animation: pop-in 0.2s var(--ease); }
+@keyframes pop-in { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: none; } }
+.confirm h2 { font-size: 1.1rem; font-weight: 700; }
+.confirm p { margin-top: 0.5rem; color: var(--muted); font-size: 0.9rem; }
+.confirm-actions { display: flex; justify-content: flex-end; gap: 0.6rem; margin-top: 1.25rem; }
+.button-danger { background: var(--bad); border-color: var(--bad); color: #fff; }
+.button-danger:hover:not(:disabled) { filter: brightness(1.08); }

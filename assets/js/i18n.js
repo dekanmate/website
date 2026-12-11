@@ -9,6 +9,10 @@
 
   const strings = {
     en: {
+      "quiz.confirm.title": "Start over?",
+      "quiz.confirm.text": "Your current answers and progress in this quiz will be lost.",
+      "quiz.confirm.no": "Cancel",
+      "quiz.confirm.yes": "Start over",
       "quiz.prompt.title": "No JSON yet? Let an AI make one",
       "quiz.prompt.sub": "Copy this prompt into ChatGPT, Claude or any other AI, paste your questions and answers under it, and save the reply as a .json file.",
       "quiz.prompt.copy": "Copy prompt",
@@ -91,6 +95,10 @@
       "quiz.openInQuiz": "Open in quiz",
     },
     hu: {
+      "quiz.confirm.title": "Biztosan újrakezded?",
+      "quiz.confirm.text": "Ebben a kvízben az eddigi válaszaid és az állásod elvész.",
+      "quiz.confirm.no": "Mégse",
+      "quiz.confirm.yes": "Újrakezdés",
       "quiz.prompt.title": "Nincs még JSON-od? Csináltasd meg egy AI-jal",
       "quiz.prompt.sub": "Másold be ezt a promptot a ChatGPT-be, Claude-ba vagy más AI-ba, alá illeszd be a kérdéseidet és válaszaidat, a választ pedig mentsd el .json fájlként.",
       "quiz.prompt.copy": "Prompt másolása",

@@ -101,7 +101,10 @@
         </label>
         <div id="nav-grid" class="nav-grid"></div>
         <button id="finish" class="button" type="button" data-i18n="quiz.finish">Finish quiz</button>
-        <button id="change" class="link-button" type="button" data-i18n="quiz.change">Choose another quiz</button>
+        <div class="nav-links">
+          <button id="nav-restart" class="link-button" type="button" data-i18n="quiz.restart">Start over</button>
+          <button id="change" class="link-button" type="button" data-i18n="quiz.change">Choose another quiz</button>
+        </div>
       </aside>
     </div>
 
@@ -122,6 +125,14 @@
         <button id="review-open" class="button" type="button" data-i18n="quiz.openInQuiz">Open in quiz</button>
       </div>
     </section>
+    <dialog id="confirm" class="confirm" aria-labelledby="confirm-title">
+      <h2 id="confirm-title" data-i18n="quiz.confirm.title">Start over?</h2>
+      <p data-i18n="quiz.confirm.text">Your current answers and progress in this quiz will be lost.</p>
+      <div class="confirm-actions">
+        <button id="confirm-no" class="button" type="button" data-i18n="quiz.confirm.no">Cancel</button>
+        <button id="confirm-yes" class="button button-danger" type="button" data-i18n="quiz.confirm.yes">Start over</button>
+      </div>
+    </dialog>
   </main>
   <footer>© 2026 dmate.dev</footer>
 </body>
