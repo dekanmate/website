@@ -799,3 +799,17 @@ body.wide .option.correct.missed {
   box-shadow: inset 3px 0 0 color-mix(in srgb, var(--ok) 45%, transparent);
 }
 .option.correct.missed::before { border-color: color-mix(in srgb, var(--ok) 55%, var(--line)); }
+
+/* Position number in front of the option marker (matches the 1–9 keys) */
+.option-num {
+  order: -1;
+  flex: none;
+  min-width: 0.8rem;
+  margin-right: -0.35rem;
+  font-family: ui-monospace, Consolas, monospace;
+  font-size: 0.75rem;
+  line-height: 1.5rem;
+  color: var(--muted);
+  text-align: right;
+}
+body.wide .option-num { line-height: 1.4rem; }

@@ -332,6 +332,15 @@ function beginItems() {
   buildGrid(el.navGrid, (orig) => goTo(byOrig[orig]));
 }
 
+// Small position number in front of an option; it matches the 1–9 keys.
+function optionNumber(i) {
+  const num = document.createElement("span");
+  num.className = "option-num";
+  num.setAttribute("aria-hidden", "true");
+  num.textContent = String(i + 1);
+  return num;
+}
+
 // Builds an option row showing the answered state of an item.
 function answeredOption(item, option, i) {
   const button = document.createElement("button");
@@ -339,6 +348,7 @@ function answeredOption(item, option, i) {
   button.disabled = true;
   button.className = item.multi ? "option multi" : "option single";
   button.textContent = option.text;
+  button.prepend(optionNumber(i));
   const picked = item.selected.includes(i);
   if (picked) button.classList.add("picked");
   if (option.isAnswer) button.classList.add("correct");
@@ -387,6 +397,7 @@ function render() {
     button.type = "button";
     button.className = item.multi ? "option multi" : "option single";
     button.textContent = option.text;
+    button.prepend(optionNumber(i));
     if (item.multi) {
       const on = item.selected.includes(i);
       button.classList.toggle("picked", on);
