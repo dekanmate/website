@@ -19,6 +19,10 @@
 //   ]
 // }
 //
+// Matching question (one dropdown per row, exactly one correct choice per row):
+//   { "type": "match", "question": "…", "rows": ["left 1", "left 2"],
+//     "options": ["right A", "right B"], "answer": [1, 0] }  // answer[k] = correct option of row k
+//
 // Answer options are always shuffled. Question order is shuffled when the
 // "shuffle" box is ticked. The navigator always shows the original numbers.
 
@@ -135,7 +139,7 @@ function answersOf(q) {
 }
 
 function typeOf(q) {
-  if (q.type === "single" || q.type === "multiple" || q.type === "text") return q.type;
+  if (q.type === "single" || q.type === "multiple" || q.type === "text" || q.type === "match") return q.type;
   return answersOf(q).length > 1 ? "multiple" : "single";
 }
 
@@ -173,8 +177,18 @@ function checkTyped(q, typed) {
 const matches = (q, typed) => checkTyped(q, typed) !== null;
 
 // The one rule for a right answer: the typed text matches, or exactly the correct options are picked.
-const isRight = (item) =>
-  item.text ? matches(item.q, item.typed) : item.options.every((o, i) => o.isAnswer === item.selected.includes(i));
+const isRight = (item) => {
+  if (item.text) return matches(item.q, item.typed);
+  if (item.match) return item.picks.every((p, k) => p >= 0 && item.options[p]?.i === answersOf(item.q)[k]);
+  return item.options.every((o, i) => o.isAnswer === item.selected.includes(i));
+};
+
+// Something was answered but not checked yet.
+const hasInput = (item) =>
+  item.text ? normalize(item.typed) !== "" : item.match ? item.picks.some((p) => p >= 0) : item.selected.length > 0;
+// Ready to check: a typed text, a pick in every row, or at least one option.
+const canCheck = (item) =>
+  item.text ? normalize(item.typed) !== "" : item.match ? item.picks.every((p) => p >= 0) : item.selected.length > 0;
 
 function isValid(q) {
   if (q === null || typeof q !== "object" || Array.isArray(q)) return false;
@@ -182,6 +196,21 @@ function isValid(q) {
   if (q.type === "text") {
     const answers = answersOf(q);
     return answers.length > 0 && answers.length <= MAX_OPTIONS && answers.every((a) => isText(a) && a.trim() !== "");
+  }
+  if (q.type === "match") {
+    const answers = answersOf(q);
+    return (
+      Array.isArray(q.rows) &&
+      q.rows.length >= 2 &&
+      q.rows.length <= MAX_OPTIONS &&
+      q.rows.every(isText) &&
+      Array.isArray(q.options) &&
+      q.options.length >= 2 &&
+      q.options.length <= MAX_OPTIONS &&
+      q.options.every(isText) &&
+      answers.length === q.rows.length &&
+      answers.every((i) => Number.isInteger(i) && i >= 0 && i < q.options.length)
+    );
   }
   return (
     Array.isArray(q.options) &&
@@ -433,14 +462,17 @@ function startQuiz() {
   items = ordered.map(({ q, orig }) => {
     const answers = answersOf(q);
     const text = typeOf(q) === "text";
+    const match = typeOf(q) === "match";
     return {
       q,
       orig,
       multi: typeOf(q) === "multiple",
       text,
+      match,
       typed: "",
-      options: text ? [] : shuffle(q.options.map((text, i) => ({ text, i, isAnswer: answers.includes(i) }))),
+      options: text ? [] : shuffle(q.options.map((text, i) => ({ text, i, isAnswer: !match && answers.includes(i) }))),
       selected: [],
+      picks: match ? q.rows.map(() => -1) : [],
       answered: false,
       right: false,
       starred: stars.has(orig),
@@ -507,9 +539,13 @@ function replay(node, cls) {
 function render() {
   const item = items[index];
   const { q } = item;
+  const body = el.question.closest(".quiz-body");
   if (lastShown !== item) {
     lastShown = item;
-    replay(el.question.closest(".quiz-body"), "enter");
+    replay(body, "enter");
+  } else {
+    // Same question drawn again (pick, check, language switch): no slide-in.
+    body.classList.remove("enter");
   }
 
   el.progress.textContent = t("quiz.progress", { n: numbers[item.orig] });
@@ -518,10 +554,14 @@ function render() {
     .filter(Boolean)
     .join(" · ");
   el.question.textContent = q.question;
-  el.hint.textContent = t(item.text ? "quiz.hint.text" : item.multi ? "quiz.hint.multi" : "quiz.hint.single");
+  el.hint.textContent = t(
+    item.text ? "quiz.hint.text" : item.match ? "quiz.hint.match" : item.multi ? "quiz.hint.multi" : "quiz.hint.single",
+  );
 
   el.options.replaceChildren();
   if (item.text) el.options.append(...textAnswer(item));
+  if (item.match) el.options.append(...matchRows(item));
+  else
   item.options.forEach((option, i) => {
     if (item.answered) {
       el.options.append(answeredOption(item, option, i));
@@ -561,8 +601,8 @@ function render() {
     el.verdict.textContent = t("quiz.status.skipped");
   }
 
-  el.check.hidden = !(item.multi || item.text) || item.answered;
-  el.check.disabled = item.text ? normalize(item.typed) === "" : item.selected.length === 0;
+  el.check.hidden = !(item.multi || item.text || item.match) || item.answered;
+  el.check.disabled = !canCheck(item);
   el.prev.disabled = stepFrom(index, -1) < 0;
   el.next.textContent = t(stepFrom(index, 1) >= 0 ? "quiz.next" : "quiz.seeResults");
   paintStar(item);
@@ -571,6 +611,54 @@ function render() {
   if (item.text && !item.answered && window.matchMedia("(hover: hover)").matches) {
     el.options.querySelector("input")?.focus({ preventScroll: true });
   }
+}
+
+// Rows of a matching question: the left text and a dropdown of the right-hand options.
+// Once checked (or in the review) the dropdowns are locked and wrong rows show the right pair.
+function matchRows(item, review = false) {
+  const answers = answersOf(item.q);
+  return item.q.rows.map((label, k) => {
+    const row = document.createElement("div");
+    row.className = "match-row";
+    const name = document.createElement("span");
+    name.className = "match-label";
+    name.id = `match-${review ? "r" : "q"}-${k}`;
+    name.textContent = label;
+    const select = document.createElement("select");
+    select.className = "match-select";
+    select.setAttribute("aria-labelledby", name.id);
+    const empty = document.createElement("option");
+    empty.value = "-1";
+    empty.textContent = t("quiz.match.choose");
+    select.append(empty, ...item.options.map((o, p) => {
+      const option = document.createElement("option");
+      option.value = String(p);
+      option.textContent = o.text;
+      return option;
+    }));
+    select.value = String(item.picks[k]);
+    row.append(name, select);
+    if (item.answered || review) {
+      select.disabled = true;
+      const ok = item.picks[k] >= 0 && item.options[item.picks[k]].i === answers[k];
+      if (item.answered) row.classList.add(ok ? "correct" : "wrong");
+      if (!ok) {
+        const fix = document.createElement("p");
+        fix.className = "text-solution match-fix";
+        const strong = document.createElement("strong");
+        strong.textContent = item.q.options[answers[k]];
+        fix.append(`${t("quiz.solution")} `, strong);
+        row.append(fix);
+      }
+      return row;
+    }
+    select.addEventListener("change", () => {
+      item.picks[k] = Number(select.value);
+      el.check.disabled = !canCheck(item);
+      save();
+    });
+    return row;
+  });
 }
 
 // Input row of a typed-answer question (or its result once checked).
@@ -883,7 +971,7 @@ function updateStats() {
 function checkPending() {
   for (const item of items) {
     if (item.answered || item.out) continue;
-    if (item.text ? normalize(item.typed) !== "" : item.selected.length > 0) {
+    if (hasInput(item)) {
       item.answered = true;
       item.right = isRight(item);
     }
@@ -931,7 +1019,11 @@ function showReview(orig) {
   el.reviewStatus.textContent = `${t("quiz.progress", { n: numbers[orig] })} · ${t(`quiz.status.${status}`)}`;
   el.reviewQuestion.textContent = item.q.question;
   el.reviewOptions.replaceChildren(
-    ...(item.text ? textReview(item) : item.options.map((option, k) => answeredOption(item, option, k))),
+    ...(item.text
+      ? textReview(item)
+      : item.match
+        ? matchRows(item, true)
+        : item.options.map((option, k) => answeredOption(item, option, k))),
   );
   el.reviewExplanation.textContent = item.q.explanation || "";
 }
@@ -962,7 +1054,15 @@ function save() {
     items: items.map((it) =>
       it.text
         ? { o: it.orig, opts: [], t: it.typed, a: it.answered, s: it.starred || undefined, x: it.out || undefined }
-        : { o: it.orig, opts: it.options.map((op) => op.i), sel: it.selected, a: it.answered, s: it.starred || undefined, x: it.out || undefined },
+        : {
+            o: it.orig,
+            opts: it.options.map((op) => op.i),
+            sel: it.selected,
+            m: it.match ? it.picks : undefined,
+            a: it.answered,
+            s: it.starred || undefined,
+            x: it.out || undefined,
+          },
     ),
   };
   try {
@@ -1007,7 +1107,7 @@ function readSave(key, count) {
     if (!data || typeof data !== "object" || data.v !== 1 || !Array.isArray(data.items)) return null;
     if (data.items.length !== count) return null;
     if (!data.items.every((it) => validSavedItem(it, count))) return null;
-    if (!data.items.some((it) => it.a || (it.sel || []).length || it.t || it.s) && !data.index) return null;
+    if (!data.items.some((it) => it.a || (it.sel || []).length || (it.m || []).some((p) => p >= 0) || it.t || it.s) && !data.index) return null;
     return data;
   } catch {
     return null;
@@ -1025,6 +1125,8 @@ function validSavedItem(it, count) {
   if (it.opts.length === 0 && it.a && typeof it.t !== "string" && it.ok !== true) return false;
   if (!it.opts.every((i) => isIndex(i, it.opts.length)) || new Set(it.opts).size !== it.opts.length) return false;
   if (it.sel !== undefined && !(Array.isArray(it.sel) && it.sel.every((k) => isIndex(k, it.opts.length)))) return false;
+  // Matching picks: one per row, -1 = nothing picked yet.
+  if (it.m !== undefined && !(Array.isArray(it.m) && it.m.length <= MAX_OPTIONS && it.m.every((p) => p === -1 || isIndex(p, it.opts.length)))) return false;
   return true;
 }
 
@@ -1070,7 +1172,7 @@ function itemFromSave(s, q) {
   if (typeOf(q) === "text") {
     if (s.opts.length) return null;
     const typed = typeof s.t === "string" ? s.t : s.ok ? answersOf(q)[0] : "";
-    item = { ...base, multi: false, text: true, typed, options: [], selected: [] };
+    item = { ...base, multi: false, text: true, match: false, typed, options: [], selected: [], picks: [] };
   } else {
     if (s.opts.length === 0 && s.a) return null;
     // Unanswered items from a transfer link carry no option order: shuffle them here.
@@ -1079,8 +1181,13 @@ function itemFromSave(s, q) {
     const answers = answersOf(q);
     const options = opts.map((i) => ({ text: q.options[i], i, isAnswer: answers.includes(i) }));
     if (options.some((o) => o.text === undefined)) return null;
-    const selected = (Array.isArray(s.sel) ? s.sel : []).filter((k) => Number.isInteger(k) && k >= 0 && k < options.length);
-    item = { ...base, multi: typeOf(q) === "multiple", text: false, typed: "", options, selected };
+    const match = typeOf(q) === "match";
+    if (match) options.forEach((o) => (o.isAnswer = false));
+    const selected = match ? [] : (Array.isArray(s.sel) ? s.sel : []).filter((k) => Number.isInteger(k) && k >= 0 && k < options.length);
+    // A save made before the question became a matching one has no row picks: start that question fresh.
+    const picks = match ? (Array.isArray(s.m) && s.m.length === q.rows.length ? [...s.m] : q.rows.map(() => -1)) : [];
+    if (match && !picks.some((p) => p >= 0)) base.answered = false;
+    item = { ...base, multi: typeOf(q) === "multiple", text: false, match, typed: "", options, selected, picks };
   }
   item.right = item.answered && isRight(item);
   return item;
@@ -1172,6 +1279,7 @@ Rules:
 - Leave out the answer letters/numbers (like "a)", "B.", "1.") from the option texts.
 - Every question needs at least 2 options and at least 1 correct answer.
 - For questions answered by typing (e.g. vocabulary), use "type": "text", leave out "options", and give the accepted answer text(s) in "answer", e.g. "answer": ["switch"]. The typed answer must match exactly. An answer written as "main (alternative)" accepts either form.
+- For matching questions (pair each item on the left with one on the right), use "type": "match", put the left-hand items in "rows", the right-hand items in "options", and in "answer" give for each row the position of its correct option, e.g. "rows": ["dog", "cat"], "options": ["meow", "woof"], "answer": [1, 0].
 - "category" and "explanation" are optional: include them only if the source has topics or explanations. Do not invent explanations.
 - If the correct answer of a question is not marked in the source, do not guess: skip that question and list the skipped questions after the JSON, separated by a line containing only ---.
 - The output must be valid JSON: double quotes, no trailing commas, no comments.
@@ -1204,6 +1312,7 @@ Szabályok:
 - A válaszok elejéről hagyd el a betűjeleket és sorszámokat (pl. "a)", "B.", "1.").
 - Minden kérdésnek legalább 2 válaszlehetősége és legalább 1 helyes válasza legyen.
 - Beírós kérdésnél (pl. szójegyzék) legyen "type": "text", maradjon el az "options", és az "answer" a helyes válasz szövege(i), pl. "answer": ["switch"]. A beírt válasznak pontosan egyeznie kell. A "fő alak (alternatíva)" formában megadott választ mindkét alakban elfogadja.
+- Párosítós kérdésnél (bal oldali fogalmakhoz kell a jobb oldaliakat párosítani) legyen "type": "match", a bal oldali elemek a "rows", a jobb oldaliak az "options" tömbbe kerüljenek, az "answer" pedig soronként a helyes válasz sorszáma, pl. "rows": ["kutya", "macska"], "options": ["miaú", "vau"], "answer": [1, 0].
 - A "category" és az "explanation" nem kötelező: csak akkor add meg, ha a forrásban van téma vagy magyarázat. Magyarázatot ne találj ki.
 - Ha egy kérdésnél nincs megjelölve a helyes válasz, ne tippelj: hagyd ki a kérdést, és a JSON után, egy csak ----t tartalmazó sor után sorold fel a kihagyott kérdéseket.
 - A kimenet érvényes JSON legyen: dupla idézőjelek, nincs felesleges vessző, nincsenek megjegyzések.
@@ -1345,6 +1454,10 @@ el.reviewOpen.addEventListener("click", () => goTo(byOrig[reviewOrig]));
 function pickByKey(n) {
   const item = items[index];
   if (!item || item.answered || item.text) return;
+  if (item.match) {
+    el.options.querySelectorAll("select")[n]?.focus();
+    return;
+  }
   const button = el.options.children[n];
   if (button) button.click();
 }
@@ -1391,7 +1504,7 @@ document.addEventListener("keydown", (e) => {
   } else if (e.key === "Enter") {
     e.preventDefault();
     // Enter checks a multiple-choice question first, the next Enter moves on.
-    if (item.multi && !item.answered && item.selected.length) submit();
+    if ((item.multi || item.match) && !item.answered && canCheck(item)) submit();
     else goNext();
   } else if (e.key === "Backspace" || e.key === "ArrowLeft") {
     e.preventDefault();
@@ -1440,9 +1553,11 @@ document.addEventListener("langchange", () => {
 //   question number, answered(1) and, when answered: option count(5),
 //   option order as a Lehmer code, picks as a bit mask. Last symbol: checksum.
 // Unanswered items keep only their place; their options are reshuffled on import.
+// Version 4: answered items with options get a "matching" bit; matching items store
+// one pick per row (row count(5), then pick+1 per row) instead of the pick mask.
 
 const B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
-const TRANSFER_VERSION = 3; // 2 added a star bit, 3 a "left out of this round" bit; older links still import
+const TRANSFER_VERSION = 4; // 2 added a star bit, 3 a "left out of this round" bit, 4 matching questions; older links still import
 const bitsFor = (n) => Math.max(1, Math.ceil(Math.log2(Math.max(2, n))));
 
 // UTF-8 bytes of a text, cut to at most `max` bytes without splitting a character.
@@ -1494,7 +1609,13 @@ function encodeTransfer() {
       put(pos, bitsFor(rest.length));
       rest.splice(pos, 1);
     }
-    for (let k = 0; k < n; k++) put(it.selected.includes(k) ? 1 : 0, 1);
+    put(it.match ? 1 : 0, 1);
+    if (it.match) {
+      put(it.picks.length, 5);
+      for (const p of it.picks) put(p + 1, bitsFor(n + 1));
+    } else {
+      for (let k = 0; k < n; k++) put(it.selected.includes(k) ? 1 : 0, 1);
+    }
   }
   while (bits.length % 6) bits.push(0);
   let out = "";
@@ -1525,7 +1646,7 @@ function decodeTransfer(code) {
   };
   try {
     const version = get(4);
-    if (version < 1 || version > 3) return null;
+    if (version < 1 || version > 4) return null;
     const fin = get(1) === 1;
     const shuf = get(1) === 1;
     const count = get(12);
@@ -1565,6 +1686,14 @@ function decodeTransfer(code) {
         const p = get(bitsFor(rest.length));
         if (p >= rest.length) return null;
         opts.push(rest.splice(p, 1)[0]);
+      }
+      if (version >= 4 && get(1) === 1) {
+        const rows = get(5);
+        const m = [];
+        for (let r = 0; r < rows; r++) m.push(get(bitsFor(n + 1)) - 1);
+        if (m.some((p) => p >= n)) return null;
+        push({ o, opts, sel: [], m, a: true });
+        continue;
       }
       const sel = [];
       for (let i = 0; i < n; i++) if (get(1)) sel.push(i);

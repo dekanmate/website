@@ -123,13 +123,19 @@
     },
     {
       "category": "1. MI fogalma",
-      "type": "multiple",
+      "type": "match",
       "question": "Állítsa párba: mely fogalmak kapcsolhatók egymáshoz!",
+      "rows": [
+        "hatalmas problématér",
+        "kínai szoba elmélet",
+        "útkeresési feladat",
+        "heurisztika"
+      ],
       "options": [
-        "hatalmas problématér: kombinatorikus robbanás",
-        "kínai szoba elmélet: MI szkeptikusok",
-        "útkeresési feladat: probléma modell",
-        "heurisztika: intuíció"
+        "kombinatorikus robbanás",
+        "MI szkeptikusok",
+        "probléma modell",
+        "intuíció"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -255,13 +261,19 @@
     },
     {
       "category": "2. Modellezés",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz?",
+      "rows": [
+        "Dekompozíciós operátor",
+        "Állapot",
+        "Művelet",
+        "dekompozíciós folyamat"
+      ],
       "options": [
-        "Dekompozíciós operátor: hiperél",
-        "Állapot: Csúcs",
-        "Művelet: irányított él",
-        "dekompozíciós folyamat: hiperút"
+        "hiperél",
+        "Csúcs",
+        "irányított él",
+        "hiperút"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -435,13 +447,19 @@
     },
     {
       "category": "4. Visszalépéses keresés",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz a visszalépéses keresés esetén?",
+      "rows": [
+        "Globális munkaterület",
+        "keresési szabály",
+        "másodlagos vezérlési stratégia",
+        "Második változat"
+      ],
       "options": [
-        "Globális munkaterület: Irányított út",
-        "keresési szabály: visszalépés",
-        "másodlagos vezérlési stratégia: sorrendi szabály",
-        "Második változat: mélységi korlát figyelés"
+        "Irányított út",
+        "visszalépés",
+        "sorrendi szabály",
+        "mélységi korlát figyelés"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -699,13 +717,19 @@
     },
     {
       "category": "5. Gráfkeresés",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz a gráfkereséseknél:",
+      "rows": [
+        "globális munkaterület",
+        "keresési szabály",
+        "pointerfüggvény",
+        "csökkenő kiértékelő függvény"
+      ],
       "options": [
-        "globális munkaterület: keresőgráf",
-        "keresési szabály: kiterjesztés",
-        "pointerfüggvény: szülőcsúcs",
-        "csökkenő kiértékelő függvény: korrektség"
+        "keresőgráf",
+        "kiterjesztés",
+        "szülőcsúcs",
+        "korrektség"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -843,13 +867,19 @@
     },
     {
       "category": "6. A* algoritmus",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz a gráfkereséseknél?",
+      "rows": [
+        "mélységi gráfkeresés",
+        "A* algoritmus",
+        "B algoritmus",
+        "memória igény"
+      ],
       "options": [
-        "mélységi gráfkeresés: nem-informált gráfkeresés",
-        "A* algoritmus: optimális megoldás",
-        "B algoritmus: Martelli",
-        "memória igény: zárt csúcsok száma"
+        "nem-informált gráfkeresés",
+        "optimális megoldás",
+        "Martelli",
+        "zárt csúcsok száma"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -987,13 +1017,19 @@
     },
     {
       "category": "7. Kétszemélyes játékok",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz a részleges játékfa-kiértékeléseknél",
+      "rows": [
+        "negamax algoritmus",
+        "(m,n) átlagoló kiértékelés",
+        "váltakozó mélységű kiértékelés",
+        "alfa-béta algoritmus"
+      ],
       "options": [
-        "negamax algoritmus: könnyebb implementáció",
-        "(m,n) átlagoló kiértékelés: kiértékelő függvény tévedései",
-        "váltakozó mélységű kiértékelés: megbízhatóbb kiértékelés",
-        "alfa-béta algoritmus: hatékonyabb módszer"
+        "könnyebb implementáció",
+        "kiértékelő függvény tévedései",
+        "megbízhatóbb kiértékelés",
+        "hatékonyabb módszer"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -1131,13 +1167,19 @@
     },
     {
       "category": "8. Evolúciós algoritmusok",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz az evolúciós algoritmusoknál?",
+      "rows": [
+        "kétpontos keresztezés",
+        "kiválasztás",
+        "egyed",
+        "stratégiai paraméter"
+      ],
       "options": [
-        "kétpontos keresztezés: parciális illesztett keresztezés",
-        "kiválasztás: fittnesz függvény",
-        "egyed: kód",
-        "stratégiai paraméter: populáció mérete"
+        "parciális illesztett keresztezés",
+        "fittnesz függvény",
+        "kód",
+        "populáció mérete"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -1419,13 +1461,19 @@
     },
     {
       "category": "10. Bizonytalanság kezelése",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók egymáshoz a bizonytalanság kezelésénél?",
+      "rows": [
+        "fa-gráf",
+        "heurisztikus módszer",
+        "bizonytalan következmény",
+        "valószínűségi háló"
+      ],
       "options": [
-        "fa-gráf: csúcsok összevonása",
-        "heurisztikus módszer: MYCIN",
-        "bizonytalan következmény: feltételes valószínűség",
-        "valószínűségi háló: véges körmentes gráf"
+        "csúcsok összevonása",
+        "MYCIN",
+        "feltételes valószínűség",
+        "véges körmentes gráf"
       ],
       "answer": [0, 1, 2, 3]
     },
@@ -1563,13 +1611,19 @@
     },
     {
       "category": "11. Gépi tanulás",
-      "type": "multiple",
+      "type": "match",
       "question": "Mely fogalmak kapcsolhatók össze az alábbiak közül a gépi tanulás témakörében?",
+      "rows": [
+        "Felügyelt tanulás",
+        "kereszt entrópia",
+        "döntési fa",
+        "k-közép módszer"
+      ],
       "options": [
-        "Felügyelt tanulás: tanító minták elvárt kimenete",
-        "kereszt entrópia: 2-es norma",
-        "döntési fa: véletlen erdő",
-        "k-közép módszer: osztályozási feladat"
+        "tanító minták elvárt kimenete",
+        "2-es norma",
+        "véletlen erdő",
+        "osztályozási feladat"
       ],
       "answer": [0, 1, 2, 3]
     },
