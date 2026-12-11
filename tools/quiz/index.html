@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exam practice quiz · dmate.dev</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../assets/js/theme.js"></script>
+  <script src="../../assets/js/i18n.js" defer></script>
+  <script src="../../assets/js/quiz.js" defer></script>
+</head>
+<body class="wide">
+  <header>
+    <a class="logo" href="../../index.html">dmate<span>.dev</span></a>
+    <nav>
+      <a href="../../index.html" data-i18n="nav.home">Home</a>
+      <a href="../../pages/portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="../../pages/projects.html" data-i18n="nav.projects">Projects</a>
+      <a href="../../pages/tools.html" aria-current="page" data-i18n="nav.tools">Tools</a>
+    </nav>
+  </header>
+  <main>
+    <h1 id="quiz-title">Exam practice quiz</h1>
+
+    <section id="start" class="start" hidden>
+      <div class="start-head">
+        <div>
+          <h2 class="start-title" data-i18n="quiz.start.title">Choose a quiz</h2>
+          <p class="start-sub" data-i18n="quiz.start.sub">Pick a ready-made question set or load your own.</p>
+        </div>
+        <label class="toggle">
+          <input id="shuffle" type="checkbox" checked>
+          <span class="toggle-track" aria-hidden="true"></span>
+          <span class="toggle-text" data-i18n="quiz.start.shuffle">Shuffle question order</span>
+        </label>
+      </div>
+
+      <h3 class="start-label" data-i18n="quiz.start.presets">Ready-made question sets</h3>
+      <ul id="preset-list" class="preset-list"></ul>
+
+      <h3 class="start-label" data-i18n="quiz.start.own">Your own questions</h3>
+      <label id="drop-zone" class="drop-zone">
+        <input id="file-input" type="file" accept=".json,application/json">
+        <span class="drop-icon" aria-hidden="true">{ }</span>
+        <span class="drop-main" data-i18n="quiz.start.drop">Drop a JSON file here or click to choose one</span>
+        <span class="drop-sub" data-i18n="quiz.start.ownHint">The file stays in your browser, nothing is uploaded.</span>
+      </label>
+      <p id="start-error" class="start-error" aria-live="polite"></p>
+
+      <details class="prompt-box">
+        <summary>
+          <span class="prompt-title" data-i18n="quiz.prompt.title">No JSON yet? Let an AI make one</span>
+          <span class="prompt-sub" data-i18n="quiz.prompt.sub">Copy this prompt into ChatGPT, Claude or any other AI, paste your questions and answers under it, and save the reply as a .json file.</span>
+        </summary>
+        <div class="prompt-body">
+          <pre id="prompt-text" class="prompt-text"></pre>
+          <div class="prompt-actions">
+            <button id="prompt-copy" class="button button-primary" type="button" data-i18n="quiz.prompt.copy">Copy prompt</button>
+            <span id="prompt-copied" class="prompt-copied" aria-live="polite"></span>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section id="resume" class="panel start" hidden>
+      <h2 class="start-title" data-i18n="quiz.resume.title">Continue where you left off?</h2>
+      <p id="resume-info" class="hint"></p>
+      <div class="actions">
+        <button id="resume-continue" class="button button-primary" type="button" data-i18n="quiz.resume.continue">Continue</button>
+        <button id="resume-new" class="button" type="button" data-i18n="quiz.resume.new">Start new</button>
+      </div>
+    </section>
+
+    <div id="quiz" class="quiz-layout" hidden>
+      <section class="panel quiz-card">
+        <div class="quiz-top">
+          <p id="progress" class="progress"></p>
+          <p id="verdict" class="verdict" aria-live="polite"></p>
+        </div>
+        <div class="quiz-body">
+          <p id="category" class="topic"></p>
+          <h2 id="question" class="question">Loading…</h2>
+          <p id="hint" class="hint"></p>
+          <div id="options" class="options"></div>
+          <p id="feedback" class="feedback"></p>
+          <div class="nav-buttons">
+            <button id="prev" class="button" type="button" data-i18n="quiz.prev">Previous</button>
+            <button id="check" class="button button-primary" type="button" hidden data-i18n="quiz.check">Check</button>
+            <button id="next" class="button" type="button">Next</button>
+          </div>
+        </div>
+      </section>
+
+      <aside class="navigator panel" aria-label="Questions">
+        <h2 data-i18n="quiz.questions">Questions</h2>
+        <p id="nav-stats" class="nav-stats"></p>
+        <div id="nav-grid" class="nav-grid"></div>
+        <button id="finish" class="button" type="button" data-i18n="quiz.finish">Finish quiz</button>
+        <button id="change" class="link-button" type="button" data-i18n="quiz.change">Choose another quiz</button>
+      </aside>
+    </div>
+
+    <section id="result" class="panel result" hidden>
+      <p id="score" class="score"></p>
+      <p id="score-detail" class="score-detail"></p>
+      <div class="actions">
+        <button id="back" class="button" type="button" data-i18n="quiz.back">Back to quiz</button>
+        <button id="restart" class="button" type="button" data-i18n="quiz.restart">Start over</button>
+      </div>
+      <p class="legend" data-i18n="quiz.legend">Click a square to see the question. Green: correct, red: wrong, empty: unanswered.</p>
+      <div id="result-grid" class="nav-grid result-grid"></div>
+      <div class="review-detail">
+        <p id="review-status" class="review-status"></p>
+        <h2 id="review-question" class="question"></h2>
+        <div id="review-options" class="options"></div>
+        <p id="review-explanation" class="feedback"></p>
+        <button id="review-open" class="button" type="button" data-i18n="quiz.openInQuiz">Open in quiz</button>
+      </div>
+    </section>
+  </main>
+  <footer>© 2026 dmate.dev</footer>
+</body>
+</html>
