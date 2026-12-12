@@ -877,7 +877,18 @@ function showQuiz() {
   show("quiz");
   updateTitle();
   render();
-  el.navGrid.querySelector(".current")?.scrollIntoView({ block: "nearest" });
+  revealCurrent(el.navGrid);
+}
+
+// Scrolls only the grid box so the current square is visible. scrollIntoView would also
+// scroll the page whenever the square sits below the fold (e.g. the navigator under the card).
+function revealCurrent(grid) {
+  const button = grid.querySelector(".current");
+  if (!button) return;
+  const box = grid.getBoundingClientRect();
+  const at = button.getBoundingClientRect();
+  if (at.top < box.top) grid.scrollTop += at.top - box.top;
+  else if (at.bottom > box.bottom) grid.scrollTop += at.bottom - box.bottom;
 }
 
 /* ---------- square grids (navigator and results), in original order ---------- */
