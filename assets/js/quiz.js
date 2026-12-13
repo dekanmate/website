@@ -112,6 +112,7 @@ const el = {
   liveRangeSelects: $("live-range-selects"),
   liveRangeFrom: $("live-range-from"),
   liveRangeTo: $("live-range-to"),
+  timer: $("quiz-timer"),
 };
 
 let setTitle = "";
@@ -132,6 +133,9 @@ let presetId = ""; // id of the loaded ready-made set, "" for an own file
 let pendingImport = null; // decoded transfer link waiting for its question set
 let navFilter = "all"; // which squares the navigator shows: all | correct | wrong | skipped | starred
 let navQuery = ""; // search text in the navigator
+let elapsedMs = 0; // quiz time counted so far, without the running stretch
+let runStart = null; // Date.now() when the timer last started, null while it stands
+let timerTick = null;
 
 /* ---------- helpers ---------- */
 
@@ -273,7 +277,50 @@ function show(next) {
   const key = view === "start" ? "quiz.toTools" : "quiz.toSelection";
   el.backLink.dataset.i18n = key;
   el.backLink.textContent = t(key);
+  syncTimer();
 }
+
+/* ---------- elapsed time ---------- */
+// Runs while a quiz is open and not finished, and stands while the tab is hidden.
+
+const elapsed = () => elapsedMs + (runStart === null ? 0 : Date.now() - runStart);
+
+// mm:ss, or h:mm:ss from one hour on.
+function formatTime(ms) {
+  const sec = Math.floor(ms / 1000);
+  const h = Math.floor(sec / 3600);
+  const ss = String(sec % 60).padStart(2, "0");
+  if (h) return `${h}:${String(Math.floor(sec / 60) % 60).padStart(2, "0")}:${ss}`;
+  return `${String(Math.floor(sec / 60)).padStart(2, "0")}:${ss}`;
+}
+
+function paintTimer() {
+  el.timer.textContent = formatTime(elapsed());
+}
+
+function setElapsed(ms) {
+  elapsedMs = Math.max(0, Number(ms) || 0);
+  if (runStart !== null) runStart = Date.now();
+  paintTimer();
+}
+
+function syncTimer() {
+  const run = view === "quiz" && !finished && !document.hidden;
+  if (run && runStart === null) {
+    runStart = Date.now();
+    timerTick = setInterval(paintTimer, 250);
+  } else if (!run && runStart !== null) {
+    elapsedMs = elapsed();
+    runStart = null;
+    clearInterval(timerTick);
+  }
+  paintTimer();
+}
+
+document.addEventListener("visibilitychange", () => {
+  syncTimer();
+  if (document.hidden && (view === "quiz" || view === "result")) save();
+});
 
 function updateTitle() {
   const title = view === "start" ? "" : setTitle;
@@ -468,6 +515,7 @@ function startQuiz() {
   lastShown = null;
   clearSave();
   finished = false;
+  setElapsed(0);
   const order = questions.map((q, orig) => ({ q, orig }));
   setShuffleBoxes(el.shuffleBox.checked);
   const ordered = shuffled ? shuffle(order) : order;
@@ -1069,6 +1117,7 @@ function startWrongRound() {
   index = 0;
   finished = false;
   lastShown = null;
+  setElapsed(0);
   beginItems();
   save();
   showQuiz();
@@ -1119,6 +1168,7 @@ function checkPending() {
 function showResult() {
   checkPending();
   finished = true;
+  syncTimer(); // stops the clock; "Back to quiz" goes on from here
   save();
   const list = activeItems();
   const answered = list.filter((i) => i.answered).length;
@@ -1128,7 +1178,7 @@ function showResult() {
   el.scoreDetail.textContent = t("quiz.scoreDetail", {
     wrong: answered - right,
     skipped: list.length - answered,
-  });
+  }) + ` ${t("quiz.time", { time: formatTime(elapsed()) })}`;
 
   buildGrid(el.resultGrid, (orig) => {
     showReview(orig);
@@ -1190,6 +1240,7 @@ function save() {
     finished,
     shuffled,
     r: rangeNow,
+    elapsed: Math.floor(elapsed() / 1000), // seconds; older saves have none
     items: items.map((it) =>
       it.text
         ? { o: it.orig, opts: [], t: it.typed, a: it.answered, s: it.starred || undefined, x: it.out || undefined }
@@ -1348,6 +1399,7 @@ function restore(data) {
   index = Math.min(Math.max(0, Number(data.index) || 0), items.length - 1);
   if (items[index].out) index = stepFrom(-1, 1);
   finished = Boolean(data.finished);
+  setElapsed(Number.isFinite(data.elapsed) ? data.elapsed * 1000 : 0);
   setShuffleBoxes(data.shuffled !== false);
   // Saves made before the range existed only leave questions out for a "wrong answers again" round.
   rangeNow = validRange(data.r) ? [...data.r] : null;
@@ -1739,9 +1791,12 @@ document.addEventListener("langchange", () => {
 // Unanswered items keep only their place; their options are reshuffled on import.
 // Version 4: answered items with options get a "matching" bit; matching items store
 // one pick per row (row count(5), then pick+1 per row) instead of the pick mask.
+// Version 5: after the preset id, range flag(1) and, when set, first and last question.
+// Version 6: after the range, the elapsed quiz time in seconds (20 bits, at most ~12 days).
 
 const B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
-const TRANSFER_VERSION = 5; // 2 added a star bit, 3 a "left out of this round" bit, 4 matching questions, 5 the question range; older links still import
+const TRANSFER_VERSION = 6; // 2 added a star bit, 3 a "left out of this round" bit, 4 matching questions, 5 the question range, 6 the elapsed time; older links still import
+const MAX_ELAPSED = 2 ** 20 - 1; // seconds
 const bitsFor = (n) => Math.max(1, Math.ceil(Math.log2(Math.max(2, n))));
 
 // UTF-8 bytes of a text, cut to at most `max` bytes without splitting a character.
@@ -1773,6 +1828,7 @@ function encodeTransfer() {
     put(rangeNow[0], oBits);
     put(rangeNow[1], oBits);
   }
+  put(Math.min(MAX_ELAPSED, Math.floor(elapsed() / 1000)), 20);
   for (const it of items) {
     put(it.orig, oBits);
     put(it.answered ? 1 : 0, 1);
@@ -1835,7 +1891,7 @@ function decodeTransfer(code) {
   };
   try {
     const version = get(4);
-    if (version < 1 || version > 5) return null;
+    if (version < 1 || version > TRANSFER_VERSION) return null;
     const fin = get(1) === 1;
     const shuf = get(1) === 1;
     const count = get(12);
@@ -1849,6 +1905,7 @@ function decodeTransfer(code) {
     let range;
     if (version >= 5) range = get(1) === 1 ? [get(oBits), get(oBits)] : null;
     if (range && (range[0] > range[1] || range[1] >= count)) return null;
+    const secs = version >= 6 ? get(20) : undefined;
     const list = [];
     for (let k = 0; k < count; k++) {
       const o = get(oBits);
@@ -1896,7 +1953,7 @@ function decodeTransfer(code) {
     return {
       key,
       preset,
-      save: { v: 1, savedAt: Date.now(), index: idx, finished: fin, shuffled: shuf, ...(range !== undefined ? { r: range } : {}), items: list },
+      save: { v: 1, savedAt: Date.now(), index: idx, finished: fin, shuffled: shuf, ...(range !== undefined ? { r: range } : {}), ...(secs !== undefined ? { elapsed: secs } : {}), items: list },
     };
   } catch {
     return null;

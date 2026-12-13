@@ -147,7 +147,10 @@
       </section>
 
       <aside class="navigator panel" aria-label="Questions">
-        <h2 data-i18n="quiz.questions">Questions</h2>
+        <div class="nav-head">
+          <h2 data-i18n="quiz.questions">Questions</h2>
+          <span id="quiz-timer" class="nav-timer" role="timer" data-i18n-title="quiz.timer" title="Time spent">00:00</span>
+        </div>
         <p id="nav-stats" class="nav-stats"></p>
         <label class="toggle nav-toggle" data-i18n-title="quiz.shuffle.title" title="Shuffle question order (S)">
           <input id="live-shuffle" type="checkbox" checked>

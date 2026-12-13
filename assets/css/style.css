@@ -180,6 +180,8 @@ body.wide .actions:not(:has(:not([hidden]))) { display: none; }
 
 /* Question navigator */
 .navigator h2 { font-size: 1.25rem; font-weight: 700; }
+.nav-head { display: flex; align-items: baseline; justify-content: space-between; gap: 0.75rem; }
+.nav-timer { font-size: 0.85rem; color: var(--muted); font-variant-numeric: tabular-nums; }
 .nav-stats { font-size: 0.75rem; color: var(--muted); margin-top: 0.25rem; }
 .nav-grid {
   display: grid;
