@@ -154,7 +154,7 @@
     {
       "category": "2. Modellezés",
       "type": "single",
-      "question": "Hogyan nem csökkenthető egy állapottér modell bonyolultsága",
+      "question": "Hogyan nem csökkenthető egy állapottér modell bonyolultsága?",
       "options": [
         "Szigorítjuk az állapotok invariáns tulajdonságát",
         "Csökkentjük a célállapotok számát",
@@ -190,7 +190,7 @@
     {
       "category": "2. Modellezés",
       "type": "single",
-      "question": "Milyen egy dekompozíciós operátor",
+      "question": "Milyen egy dekompozíciós operátor?",
       "options": [
         "Egy probléma-sorozatot részsorozatokra bont fel.",
         "Egy problémát megadott problémák egyikével helyettesít",
@@ -490,7 +490,7 @@
     {
       "category": "4. Visszalépéses keresés",
       "type": "single",
-      "question": "Mi a visszalépéses keresés általános vezérlési stratégiája",
+      "question": "Mi a visszalépéses keresés általános vezérlési stratégiája?",
       "options": [
         "A továbblépést meghatározó sorrendi és a vágó szabályok",
         "A visszalépés szabálya mindig elsőbbséget élvez a többi keresési szabállyal szemben",
@@ -502,7 +502,7 @@
     {
       "category": "4. Visszalépéses keresés",
       "type": "multiple",
-      "question": "Melyek az alábbiak közül a visszalépéses keresés hátrányai",
+      "question": "Melyek az alábbiak közül a visszalépéses keresés hátrányai?",
       "options": [
         "Kezdetben hozott rossz döntést csak sok visszalépés árán korrigálja",
         "Nagy a memória igénye",
@@ -610,7 +610,7 @@
     {
       "category": "5. Gráfkeresés",
       "type": "single",
-      "question": "Mi a gráfkeresés általános vezérlési stratégiája",
+      "question": "Mi a gráfkeresés általános vezérlési stratégiája?",
       "options": [
         "Minden lépésben a legígéretesebb nyílt csúcsot választja kiterjesztésre",
         "A legutoljára felfedezett nyílt csúcs kiterjesztése",
@@ -748,7 +748,7 @@
     {
       "category": "6. A* algoritmus",
       "type": "single",
-      "question": "Mit jelent a gráfkereséseknél a megengedhetőség fogalma",
+      "question": "Mit jelent a gráfkereséseknél a megengedhetőség fogalma?",
       "options": [
         "Olyan heurisztikus függvényt, amely alulról becsüli egy reprezentációs gráfban a csúcsokból a célba vezető optimális út költségét",
         "Olyan gráfkereső algoritmust, amelyik optimális megoldást talál, ha van",
@@ -936,7 +936,7 @@
       "type": "multiple",
       "question": "Hogyan lehet megtudni, hogy kinek van győztes stratégiája egy két kimenetelű kétszemélyes játékban?",
       "options": [
-        "úgy, hogy a minimax algoritmust alkalmazzuk a teljes játékfára, úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1et rendelünk. Ha a gyökérbe felfuttatott érték +1, akkor az első játékosnak van győztes stratégiája, egyébként a másodiknak.",
+        "Úgy, hogy a minimax algoritmust alkalmazzuk a teljes játékfára, úgy, hogy az első játékos győztes állásaihoz +1-et, a vesztes állásaihoz -1et rendelünk. Ha a gyökérbe felfuttatott érték +1, akkor az első játékosnak van győztes stratégiája, egyébként a másodiknak.",
         "A játékfa leveleit megcímkézzük annak a játékosnak a nevével, aki a levélcsúccsal jelzett állásban nyerni fog. Szintről szintre felfelé haladva az Y játékos szintjén levő csúcs, ha van Y címkéjű gyereke, akkor Y címkét kap; különben a másik játékos nevét írjuk oda. A gyökér címkéje adja meg a választ.",
         "Átalakítjuk a játékfát ÉS/VAGY fává, és ebben keresünk olyan gyökérből induló hiperutat, amely vagy kizárólag az egyik, vagy kizárólag a másik játékos csupa győztes levélcsúcsába vezet.",
         "Nem lehet véges lépésben megválaszolni ezt a kérdést."
@@ -982,19 +982,19 @@
     {
       "category": "7. Kétszemélyes játékok",
       "type": "multiple",
-      "question": "Melyek az alábbiak közül a minimax algoritmusnak a lépései",
+      "question": "Melyek az alábbiak közül a minimax algoritmusnak a lépései?",
       "options": [
         "Megadjuk a legnagyobb értékű levélcsúcshoz vezető ágat",
         "A saját szintjeink csúcsaihoz a gyerekeik értékeinek maximumát írjuk",
         "Kiértékeljük a felépített fa leveleit",
-        "felépítjük a játékfát"
+        "Felépítjük a játékfát"
       ],
       "answer": [1, 2]
     },
     {
       "category": "7. Kétszemélyes játékok",
       "type": "multiple",
-      "question": "Az alábbi részleges játékfa kiértékelő módszerek közül melyik ad a minimax-szal azonos eredményt",
+      "question": "Az alábbi részleges játékfa kiértékelő módszerek közül melyik ad a minimax-szal azonos eredményt?",
       "options": [
         "negamax algoritmus",
         "szelektív algoritmus",
@@ -1071,7 +1071,7 @@
     },
     {
       "category": "8. Evolúciós algoritmusok",
-      "type": "multiple",
+      "type": "single",
       "question": "Hogyan szokták az egyedeket kódolni?",
       "options": [
         "Úgy, hogy a dekódolás gyors legyen, mert a fittnesz függvényt az egyedre lehet kiszámolni.",
@@ -1210,7 +1210,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "single",
-      "question": "Mi a globális munkaterülete a rezolúciónak",
+      "question": "Mi a globális munkaterülete a rezolúciónak?",
       "options": [
         "A formalizációban részt vevő predikátumok halmaza",
         "A kiinduló és az eddig előállított klózok halmaza",
@@ -1234,7 +1234,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "single",
-      "question": "Melyik az alábbiak közül a visszafelé haladó szabályalapú reprezentáció jellemzője",
+      "question": "Melyik az alábbiak közül a visszafelé haladó szabályalapú reprezentáció jellemzője?",
       "options": [
         "A célállítás egy L_{1} ||...|| L_{n} egzisztenciálisan kvantált formula, ahol L_{i} literál.",
         "A szabályok W->L alakúak, ahol W egy ÉS/VAGY formula, L egy literál és minden változó univerzálisan kvantált",
@@ -1246,7 +1246,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "single",
-      "question": "Melyik az alábbiak közül az előrefelé haladó szabályalapú reprezentáció jellemzője",
+      "question": "Melyik az alábbiak közül az előrefelé haladó szabályalapú reprezentáció jellemzője?",
       "options": [
         "A tényállítás egy L_{1} ||...|| L_{n} univerzálisan kvantált formula, ahol L_{i} literál.",
         "A szabályok L->W alakúak, ahol W egy ÉS/VAGY formula, L egy literál és minden változó univerzálisan kvantált",
@@ -1257,8 +1257,8 @@
     },
     {
       "category": "9. Automatikus következtetés",
-      "type": "multiple",
-      "question": "Hogyan kell a rezolúciót válaszadásra felhasználni",
+      "type": "single",
+      "question": "Hogyan kell a rezolúciót válaszadásra felhasználni?",
       "options": [
         "A rezolúció csak igen/nem jellegű választ képes adni",
         "A kérdésre adható választ egy külön predikátummal jelenítjük meg a célállításban",
@@ -1270,7 +1270,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "multiple",
-      "question": "Mi következik abból, hogy a rezolúció módszere helyes",
+      "question": "Mi következik abból, hogy a rezolúció módszere helyes?",
       "options": [
         "Ha elakad (nem tud újabb klózt előállítani), akkor a kiinduló klózhalmaz kielégíthető",
         "Ha üres klózzal terminál, akkor a kiinduló klózhalmaz kielégíthetetlen",
@@ -1282,7 +1282,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "multiple",
-      "question": "Mi következik abból, hogy a rezolúció módszere teljes",
+      "question": "Mi következik abból, hogy a rezolúció módszere teljes?",
       "options": [
         "Ha a kiinduló klózhalmaz kielégíthetetlen, akkor véges lépésen belül terminál",
         "Ha a kiinduló klózhalmaz kielégíthetetlen, akkor levezethető az üres klóz",
@@ -1294,7 +1294,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "multiple",
-      "question": "Melyek az alábbiak közül a rezolúció reprezentációs gráfjának különös tulajdonságai",
+      "question": "Melyek az alábbiak közül a rezolúció reprezentációs gráfjának különös tulajdonságai?",
       "options": [
         "Ha a startcsúcsból vezet út célcsúcsba, akkor mindegyik startcsúcsból elérhető csúcsból is vezet célcsúcsba út",
         "Nincs benne kör",
@@ -1306,7 +1306,7 @@
     {
       "category": "9. Automatikus következtetés",
       "type": "multiple",
-      "question": "Melyek lehetnek az alábbiak közül a rezolúció modellfüggő vágó stratégiái",
+      "question": "Melyek lehetnek az alábbiak közül a rezolúció modellfüggő vágó stratégiái?",
       "options": [
         "Mindig azt a klózpárt rezolváljuk előbb, amelyikben a literálok száma a legkevesebb.",
         "Minden rezolúciós lépésben az egyik szülőklóz egyetlen literálból álljon",
@@ -1378,7 +1378,7 @@
     {
       "category": "10. Bizonytalanság kezelése",
       "type": "single",
-      "question": "Milyen gráf a valószínűségi háló",
+      "question": "Milyen gráf a valószínűségi háló?",
       "options": [
         "δ-gráf",
         "Véges körmentes irányított gráf",
@@ -1390,7 +1390,7 @@
     {
       "category": "10. Bizonytalanság kezelése",
       "type": "single",
-      "question": "Mit mutat meg a valószínűségi háló feltételes valószínűségi táblája",
+      "question": "Mit mutat meg a valószínűségi háló feltételes valószínűségi táblája?",
       "options": [
         "Azt, hogy egy csúcs valószínűségi változója milyen valószínűséggel vesz fel egy adott értéket feltéve, hogy a gyerek csúcsok valószínűségi változói adott értékűek.",
         "Azt, hogy egy él valószínűségi változója milyen valószínűséggel vesz fel egy adott értéket feltéve, hogy az él végcsúcsából kifutó élek valószínűségi változói adott értékűek.",
@@ -1426,7 +1426,7 @@
     {
       "category": "10. Bizonytalanság kezelése",
       "type": "multiple",
-      "question": "Az alábbiak közül melyek igazak a valószínűségi hálókra",
+      "question": "Az alábbiak közül melyek igazak a valószínűségi hálókra?",
       "options": [
         "Egyetlen célcsúcsa van",
         "Irányított élei a valószínűségi változók közötti közvetlen ok-okozati összefüggéseket mutatják",
@@ -1614,7 +1614,7 @@
       "type": "match",
       "question": "Mely fogalmak kapcsolhatók össze az alábbiak közül a gépi tanulás témakörében?",
       "rows": [
-        "Felügyelt tanulás",
+        "felügyelt tanulás",
         "kereszt entrópia",
         "döntési fa",
         "k-közép módszer"
@@ -1773,7 +1773,7 @@
     },
     {
       "category": "13. Egyéb talált kérdések",
-      "type": "multiple",
+      "type": "single",
       "question": "Mit nevezünk egy kereső rendszer globális munkaterületének?",
       "options": [
         "A kereső rendszer által használt memóriaterületet.",
@@ -1797,7 +1797,7 @@
     },
     {
       "category": "13. Egyéb talált kérdések",
-      "type": "multiple",
+      "type": "single",
       "question": "Az alábbi algoritmusok közül melyek használnak módosítható stratégiát?",
       "options": [
         "szélességi gráfkeresés",
@@ -1857,7 +1857,7 @@
     },
     {
       "category": "13. Egyéb talált kérdések",
-      "type": "multiple",
+      "type": "single",
       "question": "Az alábbiak közül melyik NEM modellfüggő vezérlési stratégia?",
       "options": [
         "A legjobb csúcsot válasszuk a szomszédos csúcsok közül.",
