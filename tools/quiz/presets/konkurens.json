@@ -1,0 +1,656 @@
+{
+  "title": "Konkurens programozás",
+  "questions": [
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Az alábbiak közül melyik növeli leginkább a konkurens kód robusztusságát?",
+      "options": [
+        "Minél több szál indítása a terhelés szétosztására.",
+        "A megosztott, módosítható állapot minimalizálása.",
+        "A volatile kulcsszó használata minden mezőn."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Miért hasznosak az immutable objektumok konkurens programozásban?",
+      "options": [
+        "Gyorsabban hozhatók létre, mint a módosítható objektumok.",
+        "A JVM automatikusan zárolja őket minden hozzáféréskor.",
+        "Szinkronizáció nélkül is biztonságosan megoszthatók."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Melyik művelet NEM atomi jellegű szinkronizáció nélkül?",
+      "options": [
+        "counter++",
+        "Egy int típusú változó olvasása",
+        "Egy referencia értékadása"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Mi a legfontosabb különbség a wait() és a Thread.sleep() között?",
+      "options": [
+        "A sleep() elengedi a zárat, a wait() nem.",
+        "A wait() elengedi a zárat, a sleep() nem.",
+        "A wait() csak statikus metódusból hívható, a sleep() bárhonnan."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Mi egy előnye annak, ha a Runnable interfészt valósítjuk meg a Thread osztályból leszármaztatás helyett?",
+      "options": [
+        "A Runnable-t megvalósító osztály automatikusan szálbiztos lesz.",
+        "A Runnable run() metódusa mindig új szálon fut, a Thread-é nem.",
+        "Rugalmasságot ad az Executor-alapú konkurens kódszervezésre való áttéréshez."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Mit csinál a Future.get(), ha a számítás még nem fejeződött be?",
+      "options": [
+        "Blokkol, amíg az eredmény elérhető nem lesz.",
+        "Azonnal null-t ad vissza.",
+        "Kivételt dob, mert a számítás még nem fejeződött be."
+      ],
+      "answer": [0],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_5_18",
+      "type": "single",
+      "question": "Miért lehetnek előnyösebbek az explicit zárak a synchronized-dal szemben összetett esetekben?",
+      "options": [
+        "Kivétel esetén finally blokk nélkül is automatikusan feloldódnak.",
+        "Rugalmasabb vezérlést adnak a zárolás és a feloldás felett.",
+        "Kizárják a holtpont kialakulásának lehetőségét."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_5_18"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Melyik enged nagyobb mértékű egyidejű elérést az adatszerkezetben tárolt adatokhoz?",
+      "options": [
+        "Collections.synchronizedMap(new HashMap<>())",
+        "new Hashtable<>()",
+        "new ConcurrentHashMap<>()"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Egy változónak (effectively) final minősítőjűnek kell lennie, ha X eszközön kívül hozzuk létre, de benne használjuk. Mi az X?",
+      "options": [
+        "synchronized blokk",
+        "lambda-kifejezés",
+        "for ciklus"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Mi a kontextusváltás?",
+      "options": [
+        "Egy processzor(mag) másik szálat kezd el végrehajtani, és betölti a kapcsolódó adatokat.",
+        "Egy szál átkerül egy másik processzormagra, és ott az elejéről újraindul.",
+        "A JVM egy szálat külön folyamattá alakít, hogy saját memóriát kapjon."
+      ],
+      "answer": [0],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Hogyan tudjuk befolyásolni két szál egymáshoz képest való ütemezését Javában?",
+      "options": [
+        "A setPriority() hívással pontosan meghatározhatjuk a végrehajtás sorrendjét.",
+        "A start() hívások sorrendje határozza meg a futási sorrendet.",
+        "Nincsen rá érdemi befolyásunk."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Egy metódus egy lokális változójának a tartalma mindig egy szálra van-e korlátozva?",
+      "options": [
+        "Igen, mert minden szálnak saját stackje van.",
+        "Nem.",
+        "Csak akkor, ha a metódus synchronized."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Kiegészítendő: Folyamatok egy halmaza holtpontba kerül, ha a halmaz minden folyamata feltétel vagy [A] nélkül blokkolódik egy olyan erőforrásra várva, amelyet egy olyan folyamat tart lekötve, amely [B].",
+      "options": [
+        "[A] prioritás, [B] a halmazon kívül van",
+        "[A] zárolás, [B] már befejezte a futását",
+        "[A] időkorlát, [B] szintén ebben a halmazban van"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_9",
+      "type": "single",
+      "question": "Melyik állítás igaz a synchronized kulcsszó kétfajta használatával kapcsolatban?",
+      "options": [
+        "Csak a synchronized metódus biztosít kölcsönös kizárást, a synchronized blokk nem.",
+        "Az egyik esetben a kritikus szakasz hossza testreszabható, a másikban nem.",
+        "A synchronized blokk mindig a this objektumot használja zárként."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_1_9"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "Mi az \"étkező filozófusok\" legkisebb létszáma, ahol a holtpont jelensége jelentkezik?",
+      "options": [
+        "5",
+        "2",
+        "3"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_1_14"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "A rendszerünkben egyetlen szál van. Ha ez két, egymásba ágyazott synchronized blokkba lép be, amiknek különböző a kulcsa, akkor...",
+      "options": [
+        "holtpontba kerül, mert a második zárra vár.",
+        "IllegalMonitorStateException-t kap.",
+        "emiatt biztosan nem blokkolódik."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_1_14"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "Egy osztály minden metódusát elláttuk synchronized minősítővel. Az egyikről levesszük a minősítőt. Ez jellemzően milyen hatással nem jár?",
+      "options": [
+        "A programban kevesebb interferencia lesz.",
+        "A program gyorsabban futhat, mert kevesebb a zárolás.",
+        "Versenyhelyzet alakulhat ki az adott metódusban."
+      ],
+      "answer": [0],
+      "explanation": "Forrás: 26_1_14"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "Melyik nem közismert, konkurenciával kapcsolatos adattípus Javában?",
+      "options": [
+        "ConcurrentHashMap",
+        "CopyOnWriteArrayList",
+        "Dictionary"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: 26_1_14"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "Előfordulhat-e, hogy egy heapen tárolt adat egy szálra van korlátozva?",
+      "options": [
+        "Nem, a heapen tárolt adat mindig minden szál számára elérhető.",
+        "Igen.",
+        "Csak akkor, ha az adat final."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_1_14"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "Milyen hívás váltja ki a \"thundering herd\" problémát, és vázlatosan mi történik közben?",
+      "options": [
+        "A notifyAll() metódus (vagy POSIX szálaknál a pthread_cond_broadcast). Egy eseményre várakozó összes szál egyszerre ébred fel és rohanja meg a monitort/erőforrást. Azonban az erőforrást csak egyetlen szál kaphatja meg, a többi szál teljesen feleslegesen pazarolta a CPU-t a kontextusváltásra és a versengésre, majd azonnal vissza kényszerül alvó állapotba.",
+        "A notify() metódus. Csak egyetlen várakozó szál ébred fel, a többi örökre várakozó állapotban marad, így minden esetben holtpont alakul ki.",
+        "A Thread.yield() metódus. A szál átadja a processzort, és az összes többi szál egyszerre kezd futni, ami adatversenyhez vezet a közös memóriában."
+      ],
+      "answer": [0],
+      "explanation": "Forrás: 26_1_14"
+    },
+    {
+      "category": "26_1_14",
+      "type": "single",
+      "question": "Ha méretkorlát nélküli sort használunk, mi lehet a veszélyesebb: ha túl gyors a termelő, vagy ha túl gyors a fogyasztó?",
+      "options": [
+        "Ha a fogyasztó túl gyors.",
+        "Ha a termelő túl gyors.",
+        "Egyik sem, a méretkorlát nélküli sor mindkét esetet biztonságosan kezeli."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: 26_1_14. Ha a termelő túl gyors, a sor mérete a végtelenig növekedhet, mivel a fogyasztó nem bírja kiüríteni. Ez záros határidőn belül felemészti a rendszermemóriát, és OutOfMemoryError (OOM) hibához, illetve a program összeomlásához vezet."
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Egy Executor-t, ami egyszerre 5 szalat tud futtatni - hogyan erhetem el ezt?",
+      "options": [
+        "ExecutorService ex = Executors.newSingleThreadExecutor(5);",
+        "ExecutorService ex = Executors.newCachedThreadPool(5);",
+        "ExecutorService ex = Executors.newFixedThreadPool(5);"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Thread t = new Thread(() -> someClass.someMethod()); Melyik metodussal erem el, hogy uj szalon induljon el t?",
+      "options": [
+        "run()",
+        "start()",
+        "join()"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Hogy hivjuk azt, amit visszaad az ExecutorService submit() metodusa, es mire hasznaljuk?",
+      "options": [
+        "Future, es egy, majd a jovoben elerheto erteket tudunk lekerdezni a segitsegevel, egy blokkolo get() muvelettel",
+        "Callable, es a call() metodusaval a feladatot ujra el tudjuk inditani egy masik szalon",
+        "Thread, es a join() metodusaval meg tudjuk varni, amig a feladat befejezodik"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Van egy CountDownLatch latch. Hogyan kéne használni?",
+      "options": [
+        "A countDown() egy blokkolo metodusa, ami addig var, amig az await()-et minden szal meg nem hivta",
+        "Az await() noveli a szamlalot, es a szal csak akkor mehet tovabb, ha a szamlalo elerte a konstruktorban megadott erteket",
+        "Az await() egy blokkolo metodusa, ami addig var, amig annyiszor lett meghivva a countDown(), amekkora szamot megadtunk a CountDownLatch konstruktoraban"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Akarok csinalni egy Queue-t, ami konkurens kornyezetben is mukodhet. Miért nem jó a Queue<String> queue = new LinkedBlockingQueue<>() és miért ez BlockingQueue<String> queue = new LinkedBlockingQueue<>() kellene helyette?",
+      "options": [
+        "Azert, mert Queue<String> tipusu valtozon keresztul a LinkedBlockingQueue nem szalbiztos, csak BlockingQueue tipuson keresztul",
+        "Azert, mert ha Queue, es nem BlockingQueue az interface, amit implementalunk, akkor nem ferunk hozza nehany timeout-os metodushoz, de egyebkent jol mukodik igy is.",
+        "Azert, mert az elso sor forditasi hibat ad, ugyanis a LinkedBlockingQueue nem implementalja a Queue interface-t"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Van egy program, ami azt mondja, hogy: Exception in thread \"Thread-0\" java.lang.IllegalMonitorStateException: current thread is not owner. Mi a hiba?",
+      "options": [
+        "Nincsen synchronized a wait() es/vagy notify(), notifyAll() korul",
+        "Ket szal holtpontba kerult, mert egymas zarjaira varnak",
+        "A szalat ketszer inditottuk el a start() metodussal"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Melyik allitas igaz az alabbiak kozul a wait-notify mechanizmusra?",
+      "options": [
+        "Altalaban notify()-t erdemes hasznalni, es a wait()-et if feltetelbe tenni, mert a felebresztett szal biztosan teljesult feltetellel folytatja",
+        "A wait() es a notify() synchronized blokkon kivul is hivhato, ha a szalak ugyanazt az objektumot hasznaljak",
+        "Altalaban notifyAll()-t erdemes hasznalni, es a wait()-et while ciklusba tenni olyan feltetellel, ami garantalja, hogy ne akadjanak ossze a felebresztett szalak"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Van egy lista, amin egyszerre tobb szalon akarok iteralni, es nehany masik szalon pedig modositani tudom ezt a listat. Amikor iteralom ezt a listat, akkor kulonosebben nem erdekel, hogy a legfrissebb adatokat iteralom-e. A modositas es iteralas egyszerre kell, hogy lehessen. Milyen tipusu listat akarok akkor letrehozni az alabbiak kozul?",
+      "options": [
+        "ArrayList",
+        "CopyOnWriteArrayList",
+        "Collections.synchronizedList(new ArrayList<>())"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Hogyan hozok letre egy Executor-t, amiben egyszerre x szal futhat?",
+      "options": [
+        "Executors.newSingleThreadExecutor(x);",
+        "new Thread(x);",
+        "Executors.newFixedThreadPool(x);"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz",
+      "type": "single",
+      "question": "Ha van két függvényem, mindkettő ellátva a \"synchronized\" kulcsszóval, akkor melyik állítás lesz igaz erre a két függvényre?",
+      "options": [
+        "Csak akkor tud belépni egy szál a függvények bármelyikébe, ha más szál nincs bennük",
+        "A két függvénybe egyszerre két különböző szál is beléphet, mert mindkettőnek saját zárja van",
+        "Egy szál nem hívhatja meg az egyik függvényt a másikból, mert holtpont alakulna ki"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: kviz"
+    },
+    {
+      "category": "kviz_A",
+      "type": "single",
+      "question": "Melyik igaz az alábbiak közül?",
+      "options": [
+        "Minden szál rendelkezik saját heappel",
+        "Minden szál rendelkezik saját stackkel",
+        "A szálak nem férnek hozzá egymás objektumaihoz"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: kviz_A"
+    },
+    {
+      "category": "kviz_A",
+      "type": "single",
+      "question": "Hívhat-e interruptot saját magán egy szál?",
+      "options": [
+        "Nem, ez IllegalThreadStateException-t dob",
+        "Csak akkor, ha daemon szál",
+        "Igen"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: kviz_A"
+    },
+    {
+      "category": "kviz_A",
+      "type": "single",
+      "question": "Hány synchronized blokkot tartalmazhat egy metódus?",
+      "options": [
+        "Tartalmazhat többet, nincs korlátozva",
+        "Legfeljebb egyet",
+        "Legfeljebb kettőt, ha különböző a kulcsuk"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: kviz_A"
+    },
+    {
+      "category": "kviz_A",
+      "type": "single",
+      "question": "Mit ír ki a program?\n\nclass ARunnable implements Runnable {\n    public void run() {\n        System.out.println(\"Child thread\");\n    }\n}\n\npublic class Test {\n    public static void main(String[] args) {\n        ARunnable r = new ARunnable();\n        r.run();\n    }\n}",
+      "options": [
+        "Semmit, mert a szál nem indul el",
+        "Child thread",
+        "Fordítási hibát kapunk, mert a run() nem hívható közvetlenül"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: kviz_A"
+    },
+    {
+      "category": "kviz_A",
+      "type": "single",
+      "question": "Helyes-e az 1. sorral jelölt sorban a kód?\n\nStack s1 = new Stack();\nStack s2 = new Stack();\nsynchronized (s2) {\n    s1.wait(); // 1. sor\n}",
+      "options": [
+        "Helyes",
+        "Nem helyes",
+        "Helyes, mert az s2 zárja minden Stack objektumra érvényes"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: kviz_A"
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "A java.lang.Thread és a java.lang.Runnable közül melyik osztály és melyik interfész?",
+      "options": [
+        "A Thread egy interfész, a Runnable egy osztály",
+        "Mindkettő interfész",
+        "A Thread egy osztály, a Runnable egy interfész"
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Miért nem ideális az alábbi kód?\n\nThread thread = new Thread(() -> something());\nthread.run()",
+      "options": [
+        "Mert így nem külön szálon indítja el",
+        "Mert a run() metódust csak egyszer lehet meghívni egy Thread objektumon",
+        "Mert lambda-kifejezés nem adható át a Thread konstruktorának"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "A private és a synchronized közül melyik kulcsszó hagyható el ebből a kódrészletből anélkül, hogy az osztály szálbiztonsága sérülne?\n\npublic class Counter {\n    private int count = 0;\n    public synchronized int getAndIncrement() {\n        return count++;\n    }\n}",
+      "options": [
+        "A private",
+        "Egyik sem",
+        "A synchronized"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Mit nevezünk a konkurens programokban holtpontnak?",
+      "options": [
+        "Amikor egy szál végtelen ciklusba kerül, és sosem engedi el a processzort.",
+        "Amikor két szál egyszerre írja ugyanazt a változót, és az eredmény a futási sorrendtől függ.",
+        "Amikor 2 szál kölcsönösen egymásra várakozik, ezáltal megakadályozva, hogy tovább haladhassanak."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Hol tárolódnak azok a változók, amiket több szálból is el lehet érni?",
+      "options": [
+        "A stacken",
+        "A heapen",
+        "A processzor regisztereiben"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Mi az a daemon thread?",
+      "options": [
+        "Olyan Thread, aminek terminálására nem vár a JVM - a program le tud állni annak ellenére, hogy még fut.",
+        "Olyan Thread, ami a program leállása után is tovább fut a háttérben.",
+        "Olyan Thread, ami mindig magasabb prioritással fut, mint a többi szál."
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Tekintsük az alábbi mező deklarációt:\n\nfinal int[] data = {1, 2, 3, 4, 5};\n\nMelyik állítás igaz rá?",
+      "options": [
+        "A tömb elemei sem módosíthatók, ezért a tömb teljesen szálbiztos.",
+        "A data referencia módosítható, de a tömb elemei nem.",
+        "Egyrészt a data referencia módosíthatatlan, másrészt a tömb objektum előkeresése a segítségével nem igényel szinkronizációt konkurens programban."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Milyen problémába futhatunk, ha egy x változóra, ami egy Integer, az alábbi kódot futtatjuk több szálon?\n\npublic void run() {\n    if (x % 5 == 0) {\n        x = x + 1;\n    }\n}",
+      "options": [
+        "Holtpont alakulhat ki, mert az Integer objektumot több szál egyszerre zárolja.",
+        "Versenyhelyzet alakulhat ki - lehet, hogy a Thread1 már kiolvasta x értékét a csekkhez és tovább tud menni, Thread2 pedig ezután változtatja azt meg. Ilyenkor Thread1-nek nem kéne megváltoztatnia.",
+        "Fordítási hibát kapunk, mert Integer típusú változón nem használható a % operátor."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Melyik biztosít általában nagyobb hatékonyságot, nagyobb egyidejűséget, a java.util.Collections.synchronizedMap vagy a java.util.concurrent.ConcurrentHashMap?",
+      "options": [
+        "java.util.Collections.synchronizedMap",
+        "java.util.concurrent.ConcurrentHashMap",
+        "Egyforma a hatékonyságuk, mert mindkettő minden műveletnél a teljes map-et zárolja."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Mire való az Executor awaitTermination metódus?",
+      "options": [
+        "Azonnal leállítja az összes futó taszkot, és visszaadja a még el nem indultakat.",
+        "Nem fogad el több új taszkot, de nem várja meg a futók befejeződését.",
+        "Addig blokkol, amíg minden végrehajtandó thread befejezte valamilyen módon a futását VAGY lejár az időkorlát."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Milyen metódus hívása tudja blokkolni egy időre a hívó szálat?",
+      "options": [
+        "Future.get()",
+        "Thread.start()",
+        "Object.notify()"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "Egyéb",
+      "type": "multiple",
+      "question": "Melyik művelet potenciálisan blokkoló?",
+      "options": [
+        "Thread.join()",
+        "Thread.start()",
+        "BlockingQueue.take()",
+        "DataInputStream.readUTF()",
+        "AtomicInteger.incrementAndGet()",
+        "Future.get()"
+      ],
+      "answer": [0, 2, 3, 5]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Mi okoz problémát ebben a kódban?\n\nclass Main {\n    public static void main(String[] args) {\n        new Main().notify();\n    }\n}",
+      "options": [
+        "Fordítási hibát kapunk, mert a notify() nem hívható statikus metódusból.",
+        "Futási hibát kapunk, mert a notify() híváshoz meg kellett volna szerezni a Main osztályból létrehozott objektum kulcsát.",
+        "Nincs probléma, a notify() egyszerűen nem csinál semmit, mert nincs várakozó szál."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Mire szolgál a BlockingQueue?",
+      "options": [
+        "Egy szálkészlet, amely a beküldött taszkokat sorban, egyetlen szálon hajtja végre.",
+        "Olyan sor, amely egyszerre csak egyetlen szálat enged hozzáférni, a többi szálat leállítja.",
+        "Úgy működik, mint egy sima Queue, de szálbiztos megoldásokkal az elemek kivételére és betételére."
+      ],
+      "answer": [2]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "A ReadWriteLock többszálú környezetben nem használható.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Az ExecutorService képes Runnable és Callable taszkot is fogadni.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "A Future olyan interfész, amin a get metódus definíció szerint csak NULL-t tud visszaadni.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "A ScheduledExecutorService lehet többszálú és egyszálú is.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
+      "answer": [0]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Mi történik, ha meghívjuk a java.lang.Thread osztály interrupt() metódusát?",
+      "options": [
+        "A szál azonnal leáll, és a run() metódus hátralévő része nem fut le.",
+        "A híváshoz használt szálleíró objektum által reprezentált szálban az interrupt-státusz beállítódik.",
+        "Az interrupt()-ot meghívó szál kap InterruptedException-t."
+      ],
+      "answer": [1]
+    },
+    {
+      "category": "Egyéb",
+      "type": "single",
+      "question": "Sok szálon futtatjuk a for (int i = 0; i < ITER_COUNT; i++) { a.acquire(); b.acquire(); ++value; a.release(); b.release(); } kódot, ahol a és b 2 Semaphore példány, amelyek permitsA és permitsB számú engedéllyel rendelkeznek, value egy egyszerű int és a leírtakon kívül más tevékenységünk nincs. Milyen feltétel garantálja, hogy value a futás végére a (szálak száma * ITER_COUNT) értéket veszi fel?",
+      "options": [
+        "permitsA >= 1 && permitsB >= 1",
+        "permitsA == permitsB",
+        "permitsA == 1 || permitsB == 1"
+      ],
+      "answer": [2]
+    }
+  ]
+}

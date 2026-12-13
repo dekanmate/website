@@ -376,6 +376,7 @@ body.wide .quiz-card .progress { color: var(--fg); font-size: 1.05rem; font-weig
 body.wide .quiz-card .verdict { font-size: 0.95rem; }
 body.wide .quiz-body { padding: 1rem 1.25rem 1.1rem; }
 body.wide .question { font-weight: 400; font-size: 1rem; line-height: 1.5; margin-top: 0.35rem; }
+.question { white-space: pre-wrap; } /* keeps line breaks of code in questions */
 
 /* Answer rows separated by thin lines */
 body.wide .option {
