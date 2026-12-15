@@ -1,2373 +1,2778 @@
 {
-  "title": "Telekom szójegyzék",
+  "title": "Telekommunikációs hálózatok – beugró kvíz",
   "questions": [
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "link",
-      "answer": [
-        "hálózati él"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "host",
-      "answer": [
-        "hálózati állomás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "routing",
-      "answer": [
-        "forgalomirányítás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "switch",
-      "answer": [
-        "hálózati kapcsoló"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "wired",
-      "answer": [
-        "vezetékes"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "wireless",
-      "answer": [
-        "vezeték nélküli"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "channel",
-      "answer": [
-        "csatorna"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "coaxial cable",
-      "answer": [
-        "koax kábel"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "optical cable",
-      "answer": [
-        "optikai kábel"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "twisted pair copper",
-      "answer": [
-        "sodort réz érpár"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "full mesh topology",
-      "answer": [
-        "teljesen összekötött topológia"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "flow (data flow)",
-      "answer": [
-        "adatfolyam"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "resource",
-      "answer": [
-        "erőforrás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "reservation",
-      "answer": [
-        "előre foglalás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "on demand",
-      "answer": [
-        "igény szerinti"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "circuit switched network",
-      "answer": [
-        "áramkör kapcsolt hálózat"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "packet switched network",
-      "answer": [
-        "csomagkapcsolt hálózat"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "failure",
-      "answer": [
-        "meghibásodás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "Internet service provider (ISP)",
-      "answer": [
-        "Internet szolgáltató"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "network protocol",
-      "answer": [
-        "hálózati protokoll"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "application layer",
-      "answer": [
-        "alkalmazási réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "transport layer",
-      "answer": [
-        "szállítói réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "network layer",
-      "answer": [
-        "hálózati réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "data link layer",
-      "answer": [
-        "adatkapcsolati réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "physical layer",
-      "answer": [
-        "fizikai réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "session layer",
-      "answer": [
-        "munkamenet réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "representation layer",
-      "answer": [
-        "megjelenítési réteg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "service",
-      "answer": [
-        "szolgáltatás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "interface",
-      "answer": [
-        "interfész"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "per-hop",
-      "answer": [
-        "ugrásonkénti"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "reliability",
-      "answer": [
-        "megbízhatóság"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "flow control",
-      "answer": [
-        "folyamvezérlés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "addressing",
-      "answer": [
-        "címzés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "address",
-      "answer": [
-        "cím"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "frame",
-      "answer": [
-        "keret"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "packet",
-      "answer": [
-        "csomag"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "segment",
-      "answer": [
-        "szegmens"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "message",
-      "answer": [
-        "üzenet"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "speed",
-      "answer": [
-        "sebesség"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "flexibility",
-      "answer": [
-        "rugalmasság"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "delay",
-      "answer": [
-        "késleltetés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "loss",
-      "answer": [
-        "vesztés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "throughput",
-      "answer": [
-        "átvitel"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "signal propagation",
-      "answer": [
-        "jelterjedés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "processing",
-      "answer": [
-        "feldolgozás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "queueing",
-      "answer": [
-        "sorban állás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "bandwidth",
-      "answer": [
-        "sávszélesség"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "speed of light",
-      "answer": [
-        "fénysebesség"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "rate",
-      "answer": [
-        "ráta"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "burst",
-      "answer": [
-        "löket"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "frequency",
-      "answer": [
-        "frekvencia"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "noise",
-      "answer": [
-        "zaj"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "symbol",
-      "answer": [
-        "szimbólum"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "wavelength",
-      "answer": [
-        "hullámhossz"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "microwave",
-      "answer": [
-        "mikrohullám"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "encoding",
-      "answer": [
-        "kódolás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "baseband",
-      "answer": [
-        "alapsáv"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "broadband",
-      "answer": [
-        "szélessáv"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "modulation",
-      "answer": [
-        "moduláció"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "amplitude",
-      "answer": [
-        "amplitúdó"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "phase",
-      "answer": [
-        "fázis"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "frequency division",
-      "answer": [
-        "frekvencia osztás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "medium",
-      "answer": [
-        "közeg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "byte stuffing",
-      "answer": [
-        "bájt beszúrás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "bit stuffing",
-      "answer": [
-        "bit beszúrás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "bit error",
-      "answer": [
-        "bit hiba"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "parity bit",
-      "answer": [
-        "paritás bit"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "forward error correction (FEC)",
-      "answer": [
-        "előre hibajavítás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "checksum",
-      "answer": [
-        "ellenőrző összeg"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "stop and wait protocol",
-      "answer": [
-        "megáll és vár protokoll"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "alternating bit protocol",
-      "answer": [
-        "alternáló bit protokoll"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "utilization",
-      "answer": [
-        "kihasználtság"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "sequence number",
-      "answer": [
-        "sorszám"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "selective repeat",
-      "answer": [
-        "szelektív ismétlés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "collision",
-      "answer": [
-        "ütközés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "bitmap protocol",
-      "answer": [
-        "bit-térkép protokoll"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "binary countdown",
-      "answer": [
-        "bináris visszaszámlálás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "adaptive tree protocol",
-      "answer": [
-        "adaptív fa protokoll"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "load",
-      "answer": [
-        "terhelés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "fairness",
-      "answer": [
-        "fairség"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "probability",
-      "answer": [
-        "valószínűség"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "distribution",
-      "answer": [
-        "eloszlás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "loop",
-      "answer": [
-        "hurok"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "spanning tree",
-      "answer": [
-        "feszítőfa"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "bridge",
-      "answer": [
-        "híd"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "root",
-      "answer": [
-        "gyökér"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "node",
-      "answer": [
-        "csomópont"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "path",
-      "answer": [
-        "útvonal"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "scalability",
-      "answer": [
-        "skálázódás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "performance",
-      "answer": [
-        "teljesítmény"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "efficiency",
-      "answer": [
-        "hatékonyság"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "forwarding table",
-      "answer": [
-        "továbbító tábla"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "packet forwarding",
-      "answer": [
-        "csomagtovábbítás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "packet scheduling",
-      "answer": [
-        "csomag ütemezés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "sink tree",
-      "answer": [
-        "nyelőfa"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "shortest path",
-      "answer": [
-        "legrövidebb út"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "distance vector",
-      "answer": [
-        "távolság vektor"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "link state",
-      "answer": [
-        "kapcsolatállapot"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "iteration",
-      "answer": [
-        "iteráció"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "count to infinity",
-      "answer": [
-        "végtelenig számolás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "reverse path forwarding",
-      "answer": [
-        "visszairányú továbbítás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "multicasting",
-      "answer": [
-        "többes-küldés"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "header",
-      "answer": [
-        "fejléc"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "field",
-      "answer": [
-        "mező"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "source",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Adott két végpont, melyeket egy switch/router és a köztük lévő két fizikai link kapcsol össze. Mit nevezünk sorban-állási késleltetésnek (queueing delay) egy csomag átvitele esetén?",
+      "options": [
+        "Nincs ilyen…",
+        "Azt az időt, ami egy csomag első bitjének elküldése és a címzettől kapott válasz üzenet utolsó bitjének megérkezése között eltelik.",
+        "Azt az időt, ami egy csomag routeren való áthaladásához szükséges.",
+        "Azt az időt, amit a csomag a switch/router várakozási sorában várakozással tölt."
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Adott két végpont, melyeket egy switch/router és a köztük lévő két fizikai link kapcsol össze. Mit nevezünk feldolgozási késleltetésnek (processing delay) egy csomag átvitele esetén?",
+      "options": [
+        "Az az idő, amit a routeren a csomag fejléceinek feldolgozása és a továbbítási döntések meghozatala igényel.",
+        "Az az idő, amit a csomag a switch/router várakozási sorában várakozással tölt.",
+        "Az az idő, ami a jelnek szükséges ahhoz, hogy áthaladjon a küldőt és a célt összekötő fizikai közegen.",
+        "Az az idő, ami alatt a csomag összes bitje felkerül a linkre."
+      ],
       "answer": [
-        "forrás"
+        0
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "destination",
-      "answer": [
-        "cél (állomás)"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "offset",
-      "answer": [
-        "eltolás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "flat",
-      "answer": [
-        "sík"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "hierarchical",
-      "answer": [
-        "hierarchikus"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "aggregation",
-      "answer": [
-        "aggregálás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "network address translation (NAT)",
-      "answer": [
-        "hálózati címfordítás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "broadcasting",
-      "answer": [
-        "adatszórás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "packet fragmentation",
-      "answer": [
-        "csomag darabolás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "neighbor",
-      "answer": [
-        "szomszéd"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "next hop",
-      "answer": [
-        "következő ugrás"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "cost",
-      "answer": [
-        "költség"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "autonomous system",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "multiple",
+      "question": "Mik az áramkörkapcsolt hálózat jellemzői?",
+      "options": [
+        "Túlterhelés esetén az új résztvevőknek már nem jut erőforrás.",
+        "Garantált erőforrást kapnak a résztvevők.",
+        "Az erőforrások előre lefoglalásra kerülnek minden kapcsolathoz.",
+        "Túlterhelés esetén csomagok vesznek el.",
+        "Minden csomag egyedileg kerül továbbításra."
+      ],
       "answer": [
-        "autonóm rendszer"
-      ]
+        0,
+        1,
+        2
+      ],
+      "explanation": "A PDF csak a három helyes állítást sorolta fel; a hamis opciók a csomagkapcsolt hálózatra jellemzők."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "path vector",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "multiple",
+      "question": "Válassza ki az áramkörkapcsolt hálózat jellemzőit!",
+      "options": [
+        "Garantált erőforrást kapnak a résztvevők.",
+        "Túlterhelés esetén az új résztvevőknek már nem jut erőforrás.",
+        "Az információ csomagokban kerül leszállításra.",
+        "Túlterhelés esetén csomagok vesznek el.",
+        "Kapcsolat felépítési és bontási fázis felel az erőforrás lefoglalásáért és felszabadításáért.",
+        "Minden csomag egyedileg kerül továbbításra.",
+        "Dedikált erőforrás allokálódik minden kapcsolathoz."
+      ],
       "answer": [
-        "útvonal vektor"
+        0,
+        1,
+        4,
+        6
       ]
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "policy",
+      "question": "Adott egy hálózat: A —1 Gbps— B —10 Gbps— C, és adott 3 folyam: 1. folyam: A-ból B-be küld adatot; 2. folyam: B-ből C-be küld adatot; 3. folyam: A-ból C-be küld adatot. Milyen rátát kap a 2. folyam Mbps-ben kifejezve, ha max-min fair allocation-t alkalmazunk a sávszélességek kiosztására?",
       "answer": [
-        "házirend"
-      ]
+        "9500",
+        "9500.0",
+        "9500,0"
+      ],
+      "explanation": "Az A–B linken az 1. és 3. folyam 500–500 Mbps-t kap; a B–C linken a 3. folyam 500 Mbps-ot használ, így a 2. folyamnak 10000 − 500 = 9500 Mbps (9,5 Gbps) marad."
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "customer",
+      "question": "Mennyi az átviteli késleltetése egy 1500 bájtos csomagnak egy olyan hálózaton, ahol az elérhető adatráta 12 Gbps? A választ mikroszekundumban (µs) adjuk meg! (1 µs = 10^-6 s, 1 Gbps = 10^9 bps)",
       "answer": [
-        "ügyfél"
-      ]
+        "1",
+        "1.0",
+        "1,0"
+      ],
+      "explanation": "1500 · 8 bit / 12·10^9 bps = 10^-6 s = 1 µs."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "source routing",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "multiple",
+      "question": "Milyen hátrányai vannak az áramkör-kapcsolt hálózatoknak?",
+      "options": [
+        "Hiba esetén új áramkör szükséges.",
+        "Alacsony hatékonyság löketszerű forgalmak és rövid folyamok esetén.",
+        "Bonyolult áramkör felépítés/lebontás.",
+        "Nincs garantált erőforrás a résztvevők számára.",
+        "Túlterhelés esetén csomagok vesznek el."
+      ],
       "answer": [
-        "forrás forgalomirányítás"
-      ]
+        0,
+        1,
+        2
+      ],
+      "explanation": "A PDF csak a három helyes állítást sorolta fel; a két hamis opció a csomagkapcsolt hálózat hátránya."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "acknowledgement",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Az előadáson látott speciális topológiák közül melyik rendelkezik a legjobb hibatoleranciával?",
+      "options": [
+        "Teljesen összekötött (full-mesh)",
+        "Csillag",
+        "Gyűrű",
+        "Busz",
+        "Fa"
+      ],
       "answer": [
-        "nyugta"
+        0
       ]
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "advertised window",
+      "question": "Adott két végpont, melyek között egy 120 MB-os fájl letöltése 2 percet vesz igénybe. Mekkora az átviteli ráta (throughput) a két oldal között Mbps-ben?",
       "answer": [
-        "meghirdetett ablak"
-      ]
+        "8",
+        "8.0",
+        "8,0"
+      ],
+      "explanation": "120 · 8 Mbit / 120 s = 8 Mbps."
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "source spoofing",
+      "question": "Egy optikai gerinchálózaton 2 routert 200 km üvegszál köt össze. Az üvegszálban a jelterjedési sebesség 2·10^8 m/s. Mekkora propagációs késést tapasztalunk a fenti optikai linken ezredmásodpercben (ms)? (1 ms = 10^-3 s)",
       "answer": [
-        "forrás hamisítás"
-      ]
+        "1",
+        "1.0",
+        "1,0"
+      ],
+      "explanation": "2·10^5 m / 2·10^8 m/s = 10^-3 s = 1 ms."
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "maximum segment size",
+      "question": "Előrefoglalásos erőforrás kezelés esetén P = 1 Gbps erőforrást foglalunk le a és b állomások között. Az átlagos ráta A = 100 Mbps. Milyen kihasználtsági szintet látunk (százalékban)?",
       "answer": [
-        "maximális szegmens méret"
-      ]
+        "10",
+        "10%",
+        "10 %"
+      ],
+      "explanation": "A/P = 100 Mbps / 1000 Mbps = 10%."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "sliding window",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Adott egy fizikai link, ami két eszközt kapcsol össze, melyek kommunikálni szeretnének. Mit nevezünk propagációs késésnek (propagation delay) ebben az esetben?",
+      "options": [
+        "Az az idő, amit a routeren a csomag fejléceinek feldolgozása és a továbbítási döntések meghozatala igényel.",
+        "Az az idő, amit a csomag a switch/router várakozási sorában várakozással tölt.",
+        "Az az idő, ami a jelnek szükséges ahhoz, hogy áthaladjon a küldőt és a célt összekötő fizikai közegen.",
+        "Az az idő, ami alatt a csomag összes bitje felkerül a linkre."
+      ],
       "answer": [
-        "csúszóablak"
+        2
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "round-trip time",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Melyik állítás igaz általában a DSL Internet hozzáférésre?",
+      "options": [
+        "A feltöltési és letöltési csatornák kapacitása szimmetrikus.",
+        "A feltöltési csatorna kapacitása nagyobb, mint a letöltésié.",
+        "A letöltési csatorna kapacitása nagyobb, mint a feltöltési csatornáé.",
+        "A két-irányú telefon csatorna használatos adatkommunikációra."
+      ],
       "answer": [
-        "körülfordulási idő"
+        2
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "virtual private network (VPN)",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "multiple",
+      "question": "Milyen előnyei vannak a csomagkapcsolt hálózatoknak?",
+      "options": [
+        "Hatékony erőforrásgazdálkodás.",
+        "Jó hibatolerancia.",
+        "Egyszerű megvalósítás.",
+        "Garantált erőforrás minden kapcsolat számára.",
+        "Nincs csomagvesztés túlterhelés esetén sem."
+      ],
       "answer": [
-        "virtuális magánhálózat"
-      ]
+        0,
+        1,
+        2
+      ],
+      "explanation": "A PDF csak a három helyes állítást sorolta fel; a két hamis opció az áramkörkapcsolt hálózatra jellemző (vagy egyszerűen hamis)."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "tunnel",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Mikor van értelme áramkör-kapcsolt hálózatot használni?",
+      "options": [
+        "Amikor az átlagos kihasználtság nagy.",
+        "Amikor az átlagos kihasználtság kicsi."
+      ],
       "answer": [
-        "alagút"
+        0
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "congestion",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Adott egy fizikai link, ami két eszközt kapcsol össze, melyek kommunikálni szeretnének. Mit nevezünk átviteli késésnek (transmission delay) ebben az esetben?",
+      "options": [
+        "Az az idő, amit a routeren a csomag fejléceinek feldolgozása és a továbbítási döntések meghozatala igényel.",
+        "Az az idő, amit a csomag a switch/router várakozási sorában várakozással tölt.",
+        "Az az idő, ami a jelnek szükséges ahhoz, hogy áthaladjon a küldőt és a célt összekötő fizikai közegen.",
+        "Az az idő, ami alatt a csomag összes bitje felkerül a linkre."
+      ],
       "answer": [
-        "torlódás"
+        3
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "buffer",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "single",
+      "question": "Mit értünk csomópont-kapacitás alatt?",
+      "options": [
+        "A linkek száma kellően nagy ahhoz, hogy a csomópontokon áthaladó forgalmat minden állomás el tudja vezetni.",
+        "Egy csomópont által egy időben kiszolgálható kapcsolatok maximális száma.",
+        "Egy csomópont pufferének mérete bájtban.",
+        "A csomóponthoz csatlakozó linkek sávszélességének összege."
+      ],
       "answer": [
-        "puffer"
+        0
       ]
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "cliff",
+      "question": "Előrefoglalásos erőforrás kezelés esetén P = 1 Gbps erőforrást foglalunk le a és b állomások között. Az átlagos ráta A = 10 Mbps. Milyen kihasználtsági szintet látunk (százalékban)?",
       "answer": [
-        "szírt"
-      ]
+        "1",
+        "1%",
+        "1 %"
+      ],
+      "explanation": "A/P = 10 Mbps / 1000 Mbps = 1%."
     },
     {
-      "category": "Angol → magyar",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
       "type": "text",
-      "question": "knee",
+      "question": "Egy 20 MB (megabájtos) fájl letöltése 16 másodpercbe telik. A letöltési adatráta ez esetben hány Mbps (megabit per szekundum)?",
       "answer": [
-        "könyök"
-      ]
+        "10",
+        "10.0",
+        "10,0"
+      ],
+      "explanation": "20 · 8 Mbit / 16 s = 10 Mbps."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "congestion control",
+      "category": "1. Áttekintés: topológia, erőforrás-kezelés, késleltetés (1–2. ea.)",
+      "type": "match",
+      "question": "Rendezze sorba méret szerint az alábbi hálózatokat! A legkisebb kiterjedésű legyen legelöl!",
+      "rows": [
+        "Magánhálózat [PAN]",
+        "Helyi hálózat [LAN]",
+        "Városi hálózat [MAN]",
+        "Nagy kiterjedésű hálózat [WAN]",
+        "Internet"
+      ],
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5."
+      ],
       "answer": [
-        "torlódás vezérlés"
+        0,
+        1,
+        2,
+        3,
+        4
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "congestion avoidance",
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétegéhez sorolhatók a következő fogalmak: optikai kábel, Wifi jel, CAT6 UTP kábel?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
       "answer": [
-        "torlódás elkerülés"
+        0
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "slow start",
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege definiálja a közeghozzáférés vezérlését (MAC)?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
       "answer": [
-        "lassú indulás"
+        1
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "fast retransmit",
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétegéhez sorolhatók a következő fogalmak: BitTorrent, HTTP, BitCoin kliens?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
       "answer": [
-        "gyors újraküldés"
+        6
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "fast recovery",
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege felelhet a szinkronizációs pont menedzsmentjéért (checkpoint beszúrása stb.)?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
       "answer": [
-        "gyors helyreállítás"
+        4
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "cubic function",
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "multiple",
+      "question": "Mely szolgáltatásokért felel az adatkapcsolati réteg? (4 állítás helyes)",
+      "options": [
+        "Közeghozzáférés vezérlése (MAC)",
+        "Bitek átvitele a médiumon",
+        "Útvonal kiválasztás, routing",
+        "Alkalmazások közötti (végpont-végpont) hibakezelés",
+        "Alkalmazások közötti (végpont-végpont) megbízhatóság",
+        "Adatok keretekre tördelése",
+        "Alkalmazási tűzfal szolgáltatás",
+        "Per-hop hibakezelés",
+        "Per-hop megbízhatóság",
+        "Domain név feloldás"
+      ],
       "answer": [
-        "köbös függvény"
-      ]
-    },
-    {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "explicit congestion notification (ECN)",
+        0,
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege felel az adatkonverzióért különböző reprezentációk között?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        5
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétegéhez tartozik az UDP protokoll?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege felel az üzenetek adott állomáson belüli forgalmának multiplexálásáért/demultiplexálásáért?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege felel az útvonal választásáért (útválasztásért)?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "multiple",
+      "question": "Az ISO/OSI mely rétegeit nem használjuk az internet architektúrájának leírásához (azaz mely rétegek nem képezik részét a bevezetett hibrid modellnek)?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        4,
+        5
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Mely réteghez tartozik a TCP és az UDP protokoll?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétegéhez tartozik a TCP protokoll?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege biztosítja a csomagküldést (csomagtovábbítást) egy adott végpont felé?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az ISO/OSI modell mely rétege definiálja az átvitelre szánt adatok keretekre tördelését?",
+      "options": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "match",
+      "question": "Rendezze sorba az ISO/OSI modell 7 rétegét! Kisebb sorszám kerüljön az alsóbb rétegekhez!",
+      "rows": [
+        "Fizikai réteg/Physical",
+        "Adatkapcsolati réteg/Data Link",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Munkamenet (Ülés) réteg/Session",
+        "Megjelenítési réteg/Presentation",
+        "Alkalmazási réteg/Application"
+      ],
+      "options": [
+        "1.",
+        "2.",
+        "3.",
+        "4.",
+        "5.",
+        "6.",
+        "7."
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "category": "3. Keretezés (2. ea.)",
+      "type": "single",
+      "question": "Melyik keretezési technikára igaz? A küldő az adatban előforduló minden 11111 sorozat mögé 0 bitet szúr be.",
+      "options": [
+        "Karakterszámlálás",
+        "Bájt beszúrás",
+        "Bit beszúrás",
+        "Óra alapú keretezés"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "category": "3. Keretezés (2. ea.)",
+      "type": "single",
+      "question": "Melyik keretezési technikára igaz, hogy „egy speciális ESC (Escape) bájtot szúr be az »adat« flag bájtok elé”?",
+      "options": [
+        "Karakterszámlálás",
+        "Bájt beszúrás",
+        "Bit beszúrás",
+        "Óra alapú keretezés"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "category": "3. Keretezés (2. ea.)",
+      "type": "single",
+      "question": "Melyik keretezési technikára jellemző? A keretben lévő karakterek számának megadása a keret fejlécében lévő mezőben.",
+      "options": [
+        "Karakterszámlálás",
+        "Bájt beszúrás",
+        "Bit beszúrás",
+        "Óra alapú keretezés"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "category": "3. Keretezés (2. ea.)",
+      "type": "single",
+      "question": "Melyik keretezési technikára igaz? A keretek rögzített mérettel rendelkeznek, aminek (pl. STS-1 esetén) elküldése 125 µs ideig tart.",
+      "options": [
+        "Karakterszámlálás",
+        "Bájt beszúrás",
+        "Bit beszúrás",
+        "Óra alapú keretezés"
+      ],
       "answer": [
-        "explicit torlódás jelzés"
+        3
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "data center",
+      "category": "3. Keretezés (2. ea.)",
+      "type": "match",
+      "question": "Alkosson párokat a keretezési technikák jellemzőiből és neveiből!",
+      "rows": [
+        "Bájt beszúrás",
+        "Bit beszúrás",
+        "Óra alapú keretezés",
+        "Karakterszámlálás"
+      ],
+      "options": [
+        "Egy speciális ESC (escape) bájtot szúr be az „adat” ESC bájtok elé.",
+        "A fogadó az adatban előforduló minden 11111 részsorozat után ellenőrzi a következő bitet, majd ez alapján dönt.",
+        "SONET hálózatoknál alkalmazzák; a keretek rögzített mérettel rendelkeznek (STS-1 esetén 125 µs).",
+        "Nagyon érzékeny a bithibákra (pl. a fejléc meghibásodására)."
+      ],
       "answer": [
-        "adatközpont"
+        0,
+        1,
+        2,
+        3
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "query",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "multiple",
+      "question": "Az előadáson látott naiv hibadetektáló megoldás minden keretet kétszer küld el. Ezt követően a két kópia egyezését használja a hibamentes átvitel eldöntésére. Mely állítások igazak erre a módszerre?",
+      "options": [
+        "A hiba javítására is használható, hisz a másolat alapján a hibás bit felülírható.",
+        "Tökéletes megoldás, mellyel szinte minden hiba detektálható.",
+        "Gyenge hibavédelemmel rendelkezik.",
+        "Túl nagy a költsége.",
+        "Alacsony költsége van.",
+        "Ethernet is ezt használja."
+      ],
       "answer": [
-        "lekérdezés"
+        2,
+        3
       ]
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "domain name system (DNS)",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Az alábbi négy kódolás közül melyiket érdemes használni, ha tudjuk, hogy a csatorna nem megbízható? R(S) jelöli a kód rátáját, q(S) pedig a kód (relatív) távolságát!",
+      "options": [
+        "R(S) = 0.5 és q(S) = 0.2",
+        "R(S) = 0.5 és q(S) = 0.1",
+        "R(S) = 0.7 és q(S) = 0.7",
+        "R(S) = 0.9 és q(S) = 0.3"
+      ],
       "answer": [
-        "domén név rendszer"
-      ]
+        2
+      ],
+      "explanation": "Megbízhatatlan csatornán a nagy kódtávolság a fontos; itt ráadásul a ráta is jó."
     },
     {
-      "category": "Angol → magyar",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "zone file",
+      "question": "Egy kód Hamming-távolsága 15. Hány egyszerű bithibát tudunk detektálni ezzel a kóddal?",
       "answer": [
-        "zóna fájl"
-      ]
+        "14"
+      ],
+      "explanation": "d bit hiba felismeréséhez a megengedett (helyes) keretek halmazában legalább d+1 Hamming-távolság szükséges."
     },
     {
-      "category": "Angol → magyar",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "local",
+      "question": "Egy kód Hamming-távolsága 2. Hány egyszerű bithibát tudunk detektálni ezzel a kóddal?",
       "answer": [
-        "helyi"
-      ]
+        "1"
+      ],
+      "explanation": "d bit hiba felismeréséhez a megengedett (helyes) keretek halmazában legalább d+1 Hamming-távolság szükséges."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "server",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Legyen d(x,y) két kódszó Hamming-távolsága. Hogyan definiálja egy S kód Hamming-távolságát?",
+      "options": [
+        "Az S-beli kódszavak Hamming-távolságának maximuma.",
+        "Az S-beli kódszó párok Hamming-távolságainak a minimuma.",
+        "Nem definiáljuk.",
+        "Az S-beli kódszavak Hamming-távolságának átlaga."
+      ],
       "answer": [
-        "szerver"
+        1
       ]
     },
     {
-      "category": "Angol → magyar",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "client",
+      "question": "Egy kód Hamming-távolsága 8. Hány egyszerű bithibát tudunk detektálni ezzel a kóddal?",
       "answer": [
-        "kliens"
-      ]
+        "7"
+      ],
+      "explanation": "d bit hiba felismeréséhez a megengedett (helyes) keretek halmazában legalább d+1 Hamming-távolság szükséges."
     },
     {
-      "category": "Angol → magyar",
-      "type": "text",
-      "question": "cache",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak a Hamming-kódra?",
+      "options": [
+        "Paritást használó technika.",
+        "Mindegyik ellenőrző bit a bitek valamilyen csoportjának a paritását állítja be párosra (vagy páratlanra).",
+        "A 2 egész hatvány sorszámú pozíciói lesznek az ellenőrző bitek (1, 2, 4, 8, 16, …), a maradék helyeket az üzenet bitjeivel töltjük fel.",
+        "A generátor polinomot a protokoll definiálja.",
+        "A polinom aritmetika mod 2 felett történik.",
+        "Nem használ redundanciát, emiatt nagyon kompakt kódolás.",
+        "Polinom osztáson alapuló technika.",
+        "Minden bitet kétszer küldünk át."
+      ],
       "answer": [
-        "gyorsítótár"
+        0,
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "hálózati él",
+      "question": "Mekkora a következő két bitsorozat Hamming-távolsága? d(1001, 1011) = ?",
       "answer": [
-        "link"
-      ]
+        "1"
+      ],
+      "explanation": "Hamming-távolság: két azonos hosszúságú bitszóban a különböző bitek száma."
     },
     {
-      "category": "Magyar → angol",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "hálózati állomás",
+      "question": "Egy kód Hamming-távolsága 25. Hány egyszerű bithibát tudunk javítani ezzel a kóddal?",
       "answer": [
-        "host"
-      ]
+        "12"
+      ],
+      "explanation": "d bit hiba javításához a megengedett (helyes) keretek halmazában legalább 2d+1 Hamming-távolság szükséges."
     },
     {
-      "category": "Magyar → angol",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "forgalomirányítás",
+      "question": "Egy kód Hamming-távolsága 13. Hány egyszerű bithibát tudunk javítani ezzel a kóddal?",
       "answer": [
-        "routing"
-      ]
+        "6"
+      ],
+      "explanation": "d bit hiba javításához a megengedett (helyes) keretek halmazában legalább 2d+1 Hamming-távolság szükséges."
     },
     {
-      "category": "Magyar → angol",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "hálózati kapcsoló",
+      "question": "Mekkora a következő két bitsorozat Hamming-távolsága? d(11111, 01011) = ?",
       "answer": [
-        "switch"
-      ]
+        "2"
+      ],
+      "explanation": "Hamming-távolság: két azonos hosszúságú bitszóban a különböző bitek száma."
     },
     {
-      "category": "Magyar → angol",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "vezetékes",
+      "question": "Egy kód Hamming-távolsága 5. Hány egyszerű bithibát tudunk javítani ezzel a kóddal?",
       "answer": [
-        "wired"
-      ]
+        "2"
+      ],
+      "explanation": "d bit hiba javításához a megengedett (helyes) keretek halmazában legalább 2d+1 Hamming-távolság szükséges."
     },
     {
-      "category": "Magyar → angol",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
       "type": "text",
-      "question": "vezeték nélküli",
+      "question": "Mekkora a következő két bitsorozat Hamming-távolsága? d(11111, 11000) = ?",
       "answer": [
-        "wireless"
-      ]
+        "3"
+      ],
+      "explanation": "Hamming-távolság: két azonos hosszúságú bitszóban a különböző bitek száma."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csatorna",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Egy protokoll CRC-t használ hiba felismeréséhez. Az alkalmazott generátor polinom fokszáma 4. Hány biten ábrázolható a CRC kontrollösszeg (a maradék polinom)?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "Nincs összefüggés a fokszám és a CRC kontrollösszeg bitszélessége között."
+      ],
       "answer": [
-        "channel"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "koax kábel",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Egy protokoll CRC-t használ hiba felismeréséhez. Az alkalmazott generátor polinom fokszáma 32. Hány biten ábrázolható a CRC ellenőrzőösszeg (a maradék polinom)?",
+      "options": [
+        "32",
+        "30",
+        "31",
+        "Nincs összefüggés a fokszám és a CRC kontrollösszeg bitszélessége között."
+      ],
       "answer": [
-        "coaxial cable"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "optikai kábel",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Egy protokoll CRC-t használ hiba felismeréséhez. Az alkalmazott generátor polinom fokszáma 7. Hány biten ábrázolható a CRC kontrollösszeg (a maradék polinom)?",
+      "options": [
+        "8",
+        "7",
+        "6",
+        "Nincs összefüggés a fokszám és a CRC kontrollösszeg bitszélessége között."
+      ],
       "answer": [
-        "optical cable"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "sodort réz érpár",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Mely bithibát nem képes felismerni a CRC módszer, ha a generátor polinom x^11 + x^9 + x + 1? (x^4 jelöli az „x a negyediken” hatványt.)",
+      "options": [
+        "E(x) = x^9 + x + 1",
+        "E(x) = x^12 + x^10 + x^2 + x",
+        "Minden hibát felismer a módszer.",
+        "E(x) = x + 1"
+      ],
       "answer": [
-        "twisted pair copper"
-      ]
+        1
+      ],
+      "explanation": "A CRC pontosan azokat a hibákat nem ismeri fel, amelyek E(x) hibapolinomja osztható a generátor polinommal (E(x) = x^k · G(x) alakú)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "teljesen összekötött topológia",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Mely bithibát nem képes felismerni a CRC módszer, ha a generátor polinom x^4 + x + 1? (x^4 jelöli az „x a negyediken” hatványt.)",
+      "options": [
+        "E(x) = x^5 + x + 1",
+        "E(x) = x^5 + x^2 + x",
+        "Minden hibát felismer a módszer.",
+        "E(x) = x + 1"
+      ],
       "answer": [
-        "full mesh topology"
-      ]
+        1
+      ],
+      "explanation": "A CRC pontosan azokat a hibákat nem ismeri fel, amelyek E(x) hibapolinomja osztható a generátor polinommal (E(x) = x^k · G(x) alakú)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "adatfolyam",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Mely bithibát nem képes felismerni a CRC módszer, ha a generátor polinom x^9 + x^2 + x + 1? (x^4 jelöli az „x a negyediken” hatványt.)",
+      "options": [
+        "E(x) = x^11 + x^4 + x^3 + x^2",
+        "E(x) = x^9 + x + 1",
+        "E(x) = x + 1",
+        "Minden hibát felismer a módszer."
+      ],
       "answer": [
-        "flow (data flow)"
-      ]
+        0
+      ],
+      "explanation": "A CRC pontosan azokat a hibákat nem ismeri fel, amelyek E(x) hibapolinomja osztható a generátor polinommal (E(x) = x^k · G(x) alakú)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "erőforrás",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Mely bithibát nem képes felismerni a CRC módszer, ha a generátor polinom x^3 + x + 1? (x^4 jelöli az „x a negyediken” hatványt.)",
+      "options": [
+        "E(x) = x^2 + x + 1",
+        "E(x) = x^4 + x^2 + x",
+        "Minden hibát felismer a módszer.",
+        "E(x) = x + 1"
+      ],
       "answer": [
-        "resource"
-      ]
+        1
+      ],
+      "explanation": "A CRC pontosan azokat a hibákat nem ismeri fel, amelyek E(x) hibapolinomja osztható a generátor polinommal (E(x) = x^k · G(x) alakú)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "előre foglalás",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Egy protokoll CRC-t használ hiba felismeréséhez. Az alkalmazott generátor polinom fokszáma 10. Hány biten ábrázolható a CRC kontrollösszeg (a maradék polinom)?",
+      "options": [
+        "10",
+        "11",
+        "Nincs összefüggés a fokszám és a CRC kontrollösszeg bitszélessége között.",
+        "9"
+      ],
       "answer": [
-        "reservation"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "igény szerinti",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Egy protokoll CRC-t használ hiba felismeréséhez. Az alkalmazott generátor polinom fokszáma 12. Hány biten ábrázolható a CRC kontrollösszeg (a maradék polinom)?",
+      "options": [
+        "11",
+        "10",
+        "Nincs összefüggés a fokszám és a CRC kontrollösszeg bitszélessége között.",
+        "12"
+      ],
       "answer": [
-        "on demand"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "áramkör kapcsolt hálózat",
+      "category": "4. Hibafelismerés és -javítás: Hamming, CRC (2–3. ea.)",
+      "type": "single",
+      "question": "Mely bithibát nem képes felismerni a CRC módszer, ha a generátor polinom x^32 + x^31 + x + 1? (x^4 jelöli az „x a negyediken” hatványt.)",
+      "options": [
+        "E(x) = x^32 + x^31 + 1",
+        "E(x) = x^33 + x^32 + x^2 + x",
+        "Minden hibát felismer a módszer.",
+        "E(x) = x + 1"
+      ],
       "answer": [
-        "circuit switched network"
-      ]
+        1
+      ],
+      "explanation": "A CRC pontosan azokat a hibákat nem ismeri fel, amelyek E(x) hibapolinomja osztható a generátor polinommal (E(x) = x^k · G(x) alakú)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csomagkapcsolt hálózat",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? A csúszóablak protokoll csatorna kihasználása rosszabb, mint az Alternáló Bit Protokollé.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "packet switched network"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
       "type": "text",
-      "question": "meghibásodás",
+      "question": "Alternáló bit protokoll (ABP) esetén mekkora kihasználtság érhető el, ha feltesszük, hogy nincs propagációs késés, továbbá az adatcsomag és a nyugtacsomag azonos méretű? A csatorna szimmetrikus!",
       "answer": [
-        "failure"
+        "0.5",
+        "0,5"
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "Internet szolgáltató",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? A csatorna kihasználtság megadja egy csomag elküldésének idejét.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "Internet service provider (ISP)"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hálózati protokoll",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Egy csúszóablak (sliding window) protokoll esetén a sorszámok tere 0,1,2,3,4,5,6,7. A fogadó 2 csomagot tud pufferelni, a vételi ablakában 2,3 sorszámok szerepelnek. Mit tesz a fogadó egy 1-es sorszámú csomag beérkezése esetén?",
+      "options": [
+        "Beteszi a vételi ablakba az 1-es sorszámot.",
+        "Eldobja a csomagot és nyugtát küld.",
+        "Odaadja a felsőbb rétegének.",
+        "Eldobja.",
+        "Visszaküldi a feladónak."
+      ],
       "answer": [
-        "network protocol"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "alkalmazási réteg",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? A pipelining technika nem segít a csatornakihasználtság javításában.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "application layer"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "szállítói réteg",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak az alternáló bit protokollra (ABP)?",
+      "options": [
+        "Vevő oldalon, ha nincs hiba, az adatrészt továbbküldi a hálózati rétegnek, végül nyugtázza a keretet és lépteti a sorszámot mod 2.",
+        "Csak duplex csatorna esetén alkalmazható.",
+        "Küldő egyesével küldi a sorszámmal ellátott kereteket (kezdetben 0-s sorszámmal) és addig nem küld újat, amíg meg nem kap nyugtát a vevőtől egy megadott határidőn belül.",
+        "Nyugta elvesztése esetén duplikátumok adódhatnak át a felsőbb rétegnek a fogadó oldalon."
+      ],
       "answer": [
-        "transport layer"
+        0,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hálózati réteg",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? Az Alternáló Bit Protokoll csatorna kihasználtsága azonos a szimplex megáll és vár protokoll esetén látottal.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "network layer"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "adatkapcsolati réteg",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Egy csúszóablak (sliding window) protokoll esetén a sorszámok tere 0,1,2,3,4,5,6,7, a négy hosszú küldési ablakban az 1,2,3,4 sorszámok várnak. Az 1-es sorszámú nyugta beérkezése után milyen sorszámmal lehetnek elküldött, de nem nyugtázott csomagok?",
+      "options": [
+        "1,2,3,4",
+        "2,3,4",
+        "5,6,7,8",
+        "2,3,4,5",
+        "5"
+      ],
       "answer": [
-        "data link layer"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "fizikai réteg",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak a szimplex megáll és vár protokollra (zajos csatorna)?",
+      "options": [
+        "Nyugta elvesztése esetén duplikátumok adódhatnak át a felsőbb rétegeknek a fogadó oldalon.",
+        "Pipeline technikával küldi a kereteket.",
+        "Csak duplex csatorna esetén alkalmazható.",
+        "Csomagvesztés esetén az időzítő lejárta után (timeout) újraküldi a keretet."
+      ],
       "answer": [
-        "physical layer"
+        0,
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
       "type": "text",
-      "question": "munkamenet réteg",
+      "question": "Az előadáson látott kihasználtság definíció mellett mi az elérhető legnagyobb kihasználtság?",
       "answer": [
-        "session layer"
+        "1",
+        "1.0",
+        "1,0"
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "megjelenítési réteg",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak a csúszóablak protokollra?",
+      "options": [
+        "Nyugta elvesztése esetén duplikátumok adódhatnak át a felsőbb rétegnek a fogadó oldalon.",
+        "A keret nyugtázója tartalmazza a következőnek várt keret sorszámát.",
+        "A nem megengedett sorozatszámmal érkező kereteket el kell dobni.",
+        "Csak duplex csatorna esetén alkalmazható. Adat és nyugta csomagok egyszerre utazhatnak."
+      ],
       "answer": [
-        "representation layer"
+        1,
+        2,
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "szolgáltatás",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "multiple",
+      "question": "Mi történik a visszalépés n-nel (go-back-n) stratégia esetén hibás átvitel után?",
+      "options": [
+        "Mikor az adónak lejár az időzítője, akkor újraküldi az összes nyugtázatlan keretet, kezdve a sérült vagy elveszett kerettel.",
+        "A vevő az összes hibás keret utáni keretet eldobja és nyugtát sem küld róluk.",
+        "Negatív nyugtát küld vissza.",
+        "A hibás keret előtti n keretet újraküldi."
+      ],
       "answer": [
-        "service"
+        0,
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "interfész",
+      "category": "5. Forgalomszabályozás: megáll-és-vár, ABP, csúszóablak (3–4. ea.)",
+      "type": "single",
+      "question": "Melyik állítás igaz?",
+      "options": [
+        "A csúszóablak protokoll csatorna kihasználása rosszabb, mint az Alternáló Bit Protokollé.",
+        "A csatorna kihasználtság megadja egy csomag elküldésének idejét.",
+        "A pipelining technika nem segít a csatornakihasználtság javításában.",
+        "Az Alternáló Bit Protokoll csatorna kihasználtsága azonos a szimplex megáll és vár protokoll esetén látottal."
+      ],
       "answer": [
-        "interface"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "ugrásonkénti",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Mi igaz az 1-perzisztens CSMA protokollra?",
+      "options": [
+        "Az állomás belehallgat a csatornába. Ha az szabad, akkor küld, különben várakozik, hogy a csatorna szabaddá váljon. Ha felszabadul, azonnal küld.",
+        "Az állomás belehallgat a csatornába. Ha az szabad, akkor p valószínűséggel küld, és 1-p valószínűséggel vár még egy időegységet (nem küld) és kezdi elölről. Ha foglalt a csatorna, akkor vár 1 időegységet és kezdi elölről. Diszkrét időmodell.",
+        "Az állomás belehallgat a csatornába. Ha az szabad, akkor küld, ha foglalt, akkor nem figyeli folyamatosan, hanem véletlen ideig vár, majd kezdi elölről.",
+        "Az állomás nem figyeli a csatornát: ha van elküldendő adata, azonnal elküldi."
+      ],
       "answer": [
-        "per-hop"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "megbízhatóság",
+      "question": "Adott 2^N (kettő az N-ediken) állomás, melyek adaptív fabejárás protokollt használnak a közeghozzáféréshez. 2 állomás áll készen keret küldésére, melyek ütközést okoznak. Egy adatkeret küldése egységesen 1 időegységig tart. Legrosszabb esetben hány időegység szükséges az ütközés feloldásához? [Az első ütközést okozó időt ne vegyük figyelembe. Továbbá tegyük fel, hogy nem érkeznek újabb kérések a rendszerbe!]",
       "answer": [
-        "reliability"
+        "2N"
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "folyamvezérlés",
+      "question": "Legyen az átvitel (throughput) a terhelés (G) függvényében: S(G). Dinamikus csatorna kiosztást tekintve ideális esetben milyen értéket vesz fel S(G), ha G = 0.5?",
       "answer": [
-        "flow control"
-      ]
+        "0.5",
+        "0,5"
+      ],
+      "explanation": "Ideális esetben S(G) = G, ha G ≤ 1, különben S(G) = 1."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "címzés",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Mi igaz a p-perzisztens CSMA protokollra?",
+      "options": [
+        "Az állomás belehallgat a csatornába. Ha az szabad, akkor küld, különben várakozik, hogy a csatorna szabaddá váljon. Ha felszabadul, azonnal küld.",
+        "Az állomás belehallgat a csatornába. Ha az szabad, akkor p valószínűséggel küld, és 1-p valószínűséggel vár még egy időegységet (nem küld) és kezdi elölről. Ha foglalt a csatorna, akkor vár 1 időegységet és kezdi elölről. Diszkrét időmodell.",
+        "Az állomás belehallgat a csatornába. Ha az szabad, akkor küld, ha foglalt, akkor nem figyeli folyamatosan, hanem véletlen ideig vár, majd kezdi elölről.",
+        "Az állomás nem figyeli a csatornát: ha van elküldendő adata, azonnal elküldi."
+      ],
       "answer": [
-        "addressing"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "cím",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Egy végtelen populációjú (réselt) ALOHA-rendszer mérései azt mutatják, hogy a rések 10%-a tétlen. Mekkora a csatorna terhelés?",
+      "options": [
+        "G = −ln(0.1) ≈ 2.3",
+        "G = 0.1",
+        "G = 0.9",
+        "G = e^(−0.1) ≈ 0.9"
+      ],
       "answer": [
-        "address"
-      ]
+        0
+      ],
+      "explanation": "Egy rés tétlen valószínűsége P0 = e^(−G) = 0.1, így G = −ln(0.1)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "keret",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítások igazak az ALOHA protokollokra (egyszerű és réselt ALOHA)?",
+      "options": [
+        "Ha van elküldendő adat, akkor elküldi.",
+        "Az adat azonnal kiküldésre kerül (egyszerű ALOHA).",
+        "Réselt ALOHA esetén, amikor egy keret küldésre kész, az a (következő) időrés határon kerül küldésre.",
+        "Küldés előtt belehallgat a csatornába, és csak szabad csatorna esetén küld.",
+        "Ütközés esetén a keret azonnal, várakozás nélkül újraküldésre kerül."
+      ],
       "answer": [
-        "frame"
-      ]
+        0,
+        1,
+        2
+      ],
+      "explanation": "A PDF csak a helyes állításokat sorolta fel (egyszerű és réselt ALOHA vegyesen); a két hamis opciót kiegészítésként adtam hozzá."
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "csomag",
+      "question": "Legyen az átvitel (throughput) a terhelés (G) függvényében: S(G). Dinamikus csatornakiosztást tekintve ideális esetben milyen értéket vesz fel S(G), ha G = 3?",
       "answer": [
-        "packet"
-      ]
+        "1",
+        "1.0",
+        "1,0"
+      ],
+      "explanation": "Ideális esetben S(G) = G, ha G ≤ 1, különben S(G) = 1."
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "szegmens",
+      "question": "A terhelés (G) a protokoll által közölni kívánt csomagok száma egy csomag kiszolgálásának ideje alatt. Optimális esetben G > 1 esetén az átvitel S(G) = ?",
       "answer": [
-        "segment"
+        "1",
+        "1.0",
+        "1,0"
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "üzenet",
+      "question": "Adott N állomás, melyek bináris visszaszámlálás protokollt (Mok és Ward féle javítás nélkül) használnak a közeghozzáféréshez. A versengési időrés 1 időegység. Egy adatkeret küldése szintén egységesen 1 időegységig tart. Legjobb esetben hány időegységet kell egy állomásnak várnia a saját kerete átvitelének megkezdése előtt? [Azt az időt már ne számoljuk, amiben a saját keret is átvitelre kerül. Tegyük fel, hogy közvetlenül a versengési időrés előtt állunk.]",
       "answer": [
-        "message"
+        "1"
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "sebesség",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Adott N állomás, melyek bináris visszaszámlálás protokollt (Mok és Ward féle javítás nélkül) használnak a közeghozzáféréshez. A versengési időrés 1 időegység. Egy adatkeret küldése szintén egységesen 1 időegységig tart. Legrosszabb esetben hány időegységet kell egy állomásnak várnia a saját kerete átvitelének megkezdése előtt? [Azt az időt már ne számoljuk, amiben a saját keret is átvitelre kerül. Tegyük fel, hogy közvetlenül a versengési időrés előtt állunk!]",
+      "options": [
+        "Soha nem kerül átvitelre az állomás kerete, mivel mindig lesz nála nagyobb prioritású (sorszámú) állomás, aki küld.",
+        "N",
+        "N − 1",
+        "2N",
+        "log₂ N"
+      ],
       "answer": [
-        "speed"
-      ]
+        0
+      ],
+      "explanation": "Mok és Ward javítása nélkül a legkisebb sorszámú állomás kiéheztethető."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "rugalmasság",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Mi igaz az ütközés detektálásra (collision detection)?",
+      "options": [
+        "Minden állomás küldés közben megfigyeli a csatornát. Ha ütközést tapasztal, akkor megszakítja az adást, és véletlen ideig várakozik, majd újra elkezdi leadni a keretet.",
+        "Az állomások csak a küldés befejezése után, a nyugta hiányából veszik észre az ütközést.",
+        "Ütközés esetén az állomás befejezi a keret leadását, majd azonnal újraküldi.",
+        "A vevő jelzi negatív nyugtával a küldőnek, hogy ütközés történt."
+      ],
       "answer": [
-        "flexibility"
-      ]
+        0
+      ],
+      "explanation": "A PDF-ben „végtelen ideig” szerepelt, ami elírás: helyesen véletlen ideig várakozik."
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "késleltetés",
+      "question": "Adott N állomás, melyek alapvető bittérkép protokollt használnak a közeghozzáféréshez. A versengési időrés 1 időegység. Egy adatkeret küldése szintén egységesen 1 időegységig tart. Legrosszabb esetben hány időegységet kell egy állomásnak várnia a saját kerete átvitelének megkezdése előtt? [Azt az időrést már ne számoljuk, amiben a saját keret is átvitelre kerül. Tegyük fel, hogy közvetlenül a versengési időrés előtt állunk!]",
       "answer": [
-        "delay"
-      ]
+        "N"
+      ],
+      "explanation": "A PDF megoldása N. (Ha az időrésen belül minden más állomás is küldene, a várakozás 2N − 1 lenne; a kvíz az N-et fogadta el.)"
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "vesztés",
+      "question": "Adott N állomás, melyek alapvető bittérkép protokollt használnak a közeghozzáféréshez. A versengési időrés 1 időegység. Egy adatkeret küldése szintén egységesen 1 időegységig tart. Legjobb esetben hány időegységet kell egy állomásnak várnia a saját kerete átvitelének megkezdése előtt? [Azt az időrést már ne számoljuk, amiben a saját keret is átvitelre kerül. Tegyük fel, hogy közvetlenül a versengési időrés előtt állunk!]",
       "answer": [
-        "loss"
+        "1"
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "átvitel",
+      "question": "Adott 2^N (kettő az N-ediken) állomás, melyek adaptív fabejárás protokollt használnak a közeghozzáféréshez. 2 állomás áll készen keret küldésére, melyek ütközést okoznak. Egy adatkeret küldése egységesen 1 időegységig tart. Legjobb esetben hány időegység szükséges az ütközés feloldásához? [Az első ütközést okozó időt ne vegyük figyelembe. Tegyük fel, hogy nem érkeznek újabb kérések a rendszerbe!]",
       "answer": [
-        "throughput"
+        "2"
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "jelterjedés",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Adott 8 állomás, melyek adaptív fabejárás protokollt használnak a közeghozzáféréshez. Az állomások sorszámai 1–8, melyek a fa levél szintjén helyezkednek el balról jobbra. A 3. és 4. állomások akarnak keretet átvinni a csatornán. A lent látható időrés sorozatok közül melyik tartozik a fenti ütközés feloldásához? [Az első ütközést okozó időrést ne vegyük figyelembe. Tegyük fel, hogy nem érkeznek újabb kérések a rendszerbe!]",
+      "options": [
+        "ütközés (3 és 4 küld) | üres | ütközés (3 és 4 küld) | 3 küld | 4 küld | üres",
+        "ütközés (3 és 4 küld) | 3 küld | 4 küld | üres",
+        "üres | ütközés (3 és 4 küld) | 3 küld | 4 küld",
+        "ütközés (3 és 4 küld) | ütközés (3 és 4 küld) | 3 küld | 4 küld | üres | üres"
+      ],
       "answer": [
-        "signal propagation"
-      ]
+        0
+      ],
+      "explanation": "Gyökér után: bal részfa (1–4) ütközés, a 1–2 csomópont üres, 3–4 csomópont ütközés, majd 3, majd 4, végül a jobb részfa (5–8) üres. A PDF csak a helyes sorozatot adta meg, a többi opció kiegészítés."
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "feldolgozás",
+      "question": "Adott N állomás, melyek bináris visszaszámlálás protokollt és Mok és Ward féle javítást használnak a közeghozzáféréshez. 4 állomás áll készen keret küldésére. A versengési időrés 1 időegység. Egy adatkeret küldése szintén egységesen 1 időegységig tart. Legrosszabb esetben hány időegységet kell egy állomásnak várnia a saját kerete átvitelének megkezdése előtt? [Azt az időrést már ne számoljuk, amiben a saját keret is átvitelre kerül. Tegyük fel, hogy közvetlenül a versengési időrés előtt állunk! Nem érkeznek újabb kérések a rendszerbe!]",
       "answer": [
-        "processing"
-      ]
+        "7"
+      ],
+      "explanation": "4 állomás esetén a legrosszabb esetben 3 másik keret és 4 versengési időrés előzi meg a saját keretet: 3 + 4 = 7."
     },
     {
-      "category": "Magyar → angol",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
       "type": "text",
-      "question": "sorban állás",
+      "question": "Adott N állomás, melyek bináris visszaszámlálás protokollt és Mok és Ward féle javítást használnak a közeghozzáféréshez. 4 állomás áll készen keret küldésére. A versengési időrés 1 időegység. Egy adatkeret küldése szintén egységesen 1 időegységig tart. Legjobb esetben hány időegységet kell egy állomásnak várnia a saját kerete átvitelének megkezdése előtt? [Azt az időrést már ne számoljuk, amiben a saját keret is átvitelre kerül. Tegyük fel, hogy közvetlenül a versengési időrés előtt állunk! Nem érkeznek újabb kérések a rendszerbe!]",
       "answer": [
-        "queueing"
+        "1"
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "sávszélesség",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Mit jelent a vivőjel érzékelési képesség?",
+      "options": [
+        "Az állomások küldés előtt meg tudják vizsgálni a közös csatorna állapotát (foglalt vagy szabad); foglalt csatornát nem próbálnak használni, amíg fel nem szabadul. Ha nincs ilyen képesség, egyszerűen elkezdenek küldeni.",
+        "Az állomások küldés közben észlelik az ütközést, és azonnal megszakítják az adást.",
+        "A vevő a vivőhullám frekvenciájából állapítja meg, melyik állomás küldött.",
+        "Az állomások egy központi vezérlőtől kapnak engedélyt a küldésre."
+      ],
       "answer": [
-        "bandwidth"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "fénysebesség",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Hogyan befolyásolja a minimális keretméretet egy CSMA/CD alapú Ethernet hálózatban, ha a sávszélesség 25%-kal lecsökken?",
+      "options": [
+        "A minimális keretméret nő.",
+        "A minimális keretméret csökken.",
+        "A minimális keretméret nem változik."
+      ],
       "answer": [
-        "speed of light"
-      ]
+        1
+      ],
+      "explanation": "Minimális keretméret = 2 · propagációs késés · sávszélesség, így a sávszélességgel arányosan (25%-kal) csökken. A PDF eredetileg „nő”-t jelölt, de ez át volt húzva."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "ráta",
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Hogyan befolyásolja a minimális keretméretet egy CSMA/CD alapú Ethernet hálózatban, ha a két legtávolabbi hoszt távolsága 25%-kal megnő?",
+      "options": [
+        "A minimális keretméret nő.",
+        "A minimális keretméret csökken.",
+        "A minimális keretméret nem változik."
+      ],
       "answer": [
-        "rate"
-      ]
+        0
+      ],
+      "explanation": "Nagyobb távolság → nagyobb propagációs késés → nagyobb minimális keret."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "löket",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Mi igaz a bridge-eknél (hidaknál) látott MAC címek tanulása módszerre?",
+      "options": [
+        "Új cím csak akkor rakható be, ha egy régit kitörlünk.",
+        "A beérkező keretben szereplő forrásállomás MAC címét és a beérkezési portot betesszük a továbbítási táblába.",
+        "A beérkező keretben szereplő célállomás MAC címét és a beérkezési portot betesszük a továbbítási táblába.",
+        "Ismeretlen cél esetén szétküldjük minden szomszédnak a keretet, majd figyeljük a választ és az alapján készítünk táblabejegyzést."
+      ],
       "answer": [
-        "burst"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "frekvencia",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? Minden bridge egyben switch is.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "frequency"
-      ]
+        1
+      ],
+      "explanation": "Fordítva igaz: minden switch egyben bridge is."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "zaj",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? Egy bridge a szomszéd bridge-eknek küldi el a konfigurációs üzenetét, mely alapján azok frissítik a gyökér csomópontot és a hozzá vezető úthoz kapcsolódó információkat.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "noise"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "szimbólum",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? Bridge-ek egy porton csak egy állomást tudnak kezelni.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "symbol"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hullámhossz",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítás igaz?",
+      "options": [
+        "Bridge-ek egy porton csak egy állomást tudnak kezelni.",
+        "Switchek esetén nincs szükség CSMA/CD-re.",
+        "Switchek esetén full duplex linkek kötik be az állomásokat.",
+        "Minden bridge egyben switch is."
+      ],
       "answer": [
-        "wavelength"
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "mikrohullám",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Melyik állítás igaz a bridge-eknél (hidaknál) látott feszítőfa protokollra (STP)?",
+      "options": [
+        "A fa gyökere a legnagyobb kapacitású állomás, melyet a bridge-ek választanak meg.",
+        "Az állomások az összes bridge-nek elküldik a konfigurációs üzenetüket, mely alapján azok frissítik a gyökér csomópont és a hozzá vezető úthoz kapcsolódó információkat.",
+        "Egy bridge a szomszéd bridge-eknek küldi el a konfigurációs üzenetét, mely alapján azok frissítik a gyökér csomópont és a hozzá vezető úthoz kapcsolódó információkat.",
+        "A kialakított fa optimális továbbítást tesz lehetővé."
+      ],
       "answer": [
-        "microwave"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "kódolás",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Melyik állítás igaz a bridge-eknél (hidaknál) látott feszítőfa protokollra (STP)?",
+      "options": [
+        "Ismeretlen cél esetén szétküldjük minden szomszédnak a keretet, majd figyeljük a választ és az alapján készítünk táblabejegyzést.",
+        "A fa gyökere a legkisebb ID-val rendelkező bridge, melyet a szomszédoktól kapott üzenetek alapján frissít egy bridge.",
+        "Centralizált algoritmus kiszámítja a gyökérelemhez vezető legrövidebb utakat, majd ezeket alkalmazza a bridge-ekben.",
+        "Hurok csak akkor megengedett, ha azzal javítható a teljesítmény."
+      ],
       "answer": [
-        "encoding"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "alapsáv",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Mikor használ egy switch elárasztást egy csomag továbbítása során?",
+      "options": [
+        "Ha a csomag forrásállomása nem szerepel a továbbítási táblában.",
+        "Mindig.",
+        "Ha a csomag célállomása nem szerepel a továbbítási táblában.",
+        "Soha."
+      ],
       "answer": [
-        "baseband"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "szélessáv",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Hogyan tanulják meg a switch-ek a forrás állomás címét?",
+      "options": [
+        "Ha egy A porton érkezik egy csomag B állomástól, és B nem szerepel a továbbítási táblában, akkor megtanulja, hogy B állomás az A port irányában érhető el.",
+        "A switchek nem tanulják a címeket, a csomagokat elárasztásos technikával továbbítják.",
+        "Ha egy A porton érkezik egy csomag, melyet B állomásnak küldtek, és B nem szerepel a továbbítási táblában, akkor megtanulja, hogy B állomás az A port irányában érhető el."
+      ],
       "answer": [
-        "broadband"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "moduláció",
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Melyik állítás igaz?",
+      "options": [
+        "Switchek esetén csak fél-duplex linkek megengedettek.",
+        "Minden bridge egyben switch is.",
+        "Bridge minden portja csak egyetlen egy hoszthoz kapcsolható, ami lehet egy másik bridge is.",
+        "Minden switch egyben bridge is."
+      ],
       "answer": [
-        "modulation"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "amplitúdó",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? Az adat sík (data plane) a router agya, ami pl. a konfigurálásért, az útvonal meghatározásért és statisztikák vezetéséért felel.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "amplitude"
-      ]
+        1
+      ],
+      "explanation": "Ez a vezérlési sík (control plane) feladata."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "fázis",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? A vezérlési sík (control plane) a router agya, ami pl. a konfigurálásáért, az útvonal-meghatározásért és statisztikák vezetéséért felel.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "phase"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "frekvencia osztás",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Igaz vagy hamis? Az adat sík (data plane) a csomagok feldolgozásáért és továbbításáért felel.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "frequency division"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "közeg",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítások igazak az útvonal-meghatározásra (routing)?",
+      "options": [
+        "Helyi folyamat.",
+        "Vezérlési rétegben (control plane) valósítják meg.",
+        "A csomagot egy kimenő vonal felé irányítja.",
+        "A csomagok által követendő útvonalak kiszámítása.",
+        "Időskála: nanoszekundum",
+        "Globális folyamat.",
+        "Adat síkban (data plane) valósul meg.",
+        "Időskála: kb. 10 ezredmásodperc"
+      ],
       "answer": [
-        "medium"
+        1,
+        3,
+        5,
+        7
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "bájt beszúrás",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Mi igaz egy hálózat C végpontjához készített feszítőfára? (A hálózat routerekből és végpontokból áll. Tegyük fel, hogy a cél, amihez a feszítőfát elkészítjük, csak végpont lehet.)",
+      "options": [
+        "Minden routert tartalmaz.",
+        "C minden routerből elérhető a feszítőfa élei mentén.",
+        "Minden router egy kimenő éllel rendelkezik.",
+        "Minden router egy bejövő éllel rendelkezik.",
+        "Egy router többször is szerepelhet a fában."
+      ],
       "answer": [
-        "byte stuffing"
+        0,
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "bit beszúrás",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Egy globális továbbítási állapot (global forwarding state) akkor és csak akkor érvényes, ha…",
+      "options": [
+        "Nincsenek zsákutcák (dead ends) a hálózatban.",
+        "Nincsenek hurkok/körök a hálózatban.",
+        "Negatív költségű körök vannak a hálózatban.",
+        "Pozitív költségű körök vannak a hálózatban.",
+        "Legalább két alternatív útvonal is van minden célállomáshoz."
+      ],
       "answer": [
-        "bit stuffing"
+        0,
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "bit hiba",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítások igazak a csomagtovábbításra (forwarding)?",
+      "options": [
+        "Helyi folyamat.",
+        "Vezérlési rétegben (control plane) valósítják meg.",
+        "A csomagot egy kimenő vonal felé irányítja.",
+        "A csomagok által követendő útvonalak kiszámítása.",
+        "Időskála: nanoszekundum",
+        "Globális folyamat.",
+        "Adat síkban (data plane) valósul meg.",
+        "Időskála: kb. 10 ezredmásodperc"
+      ],
       "answer": [
-        "bit error"
+        0,
+        2,
+        4,
+        6
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "paritás bit",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Mi a fő probléma a forrás-cél alapú csomagtovábbítással (source- and destination-based forwarding)?",
+      "options": [
+        "A táblákban sokkal több (~n²) bejegyzést kell nyilvántartani, mint célalapú megoldásnál.",
+        "Egyik sem igaz a megadott válaszok közül.",
+        "A forrás cím használatának semmi értelme.",
+        "Gyakorlatban nem megvalósítható."
+      ],
       "answer": [
-        "parity bit"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "előre hibajavítás",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Mit jelent az optimalitási elv útvonalkiválasztás esetén?",
+      "options": [
+        "Legyen P az I-ből K állomásba vezető optimális útvonal. Ekkor bármely J állomást véve a P útvonal mentén, a J-ből K-ba vezető optimális útvonal P-re esik (annak része).",
+        "Legyen P az I-ből K állomásba vezető optimális útvonal. Ekkor bármely J állomást véve a P útvonal mentén, a J-ből I-be vezető optimális útvonal P-re esik (annak része).",
+        "Egyik állítás sem igaz. Másnak kell teljesülnie.",
+        "Legyen P az I-ből K állomásba vezető optimális útvonal. Ekkor bármely J állomást véve a P útvonal mentén, a J-ből I-be vezető optimális útvonal P-re esik (annak része), továbbá fordítva a J-ből K-ba vezető optimális útvonal is P-re esik."
+      ],
       "answer": [
-        "forward error correction (FEC)"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "ellenőrző összeg",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Mikor érvényes egy globális továbbítási állapot (global forwarding state)?",
+      "options": [
+        "Ha a csomagokat mindig leszállítja a célállomásnak.",
+        "Ha minden csomópont közvetlen éllel rendelkezik a célállomáshoz.",
+        "Ha zsákutcák vannak a hálózatban.",
+        "Ha a csomagokat bármely forrástól tudja továbbítani egy szomszédnak."
+      ],
       "answer": [
-        "checksum"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "megáll és vár protokoll",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítások igazak a távolságvektor (distance vector) alapú routing protokollra?",
+      "options": [
+        "Minden router csak a szomszédjával kommunikál.",
+        "Lényegében elosztott Bellman-Ford algoritmus.",
+        "Aszinkron működés.",
+        "Minden router minden másikkal kommunikál.",
+        "Lényegében elosztott Dijkstra algoritmus."
+      ],
       "answer": [
-        "stop and wait protocol"
+        0,
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
       "type": "text",
-      "question": "alternáló bit protokoll",
+      "question": "Egy távolságvektor routing protokollt használó hálózatban az A állomás routing táblája (host | költség | next hop): B | 7 | B; C | 10 | C; D | 1 | D; E | 14 | E. B szomszédtól a következő távolságvektort kapja: C | 2; D | 3; E | 3. Mi lesz C költsége A állomás routing táblájában?",
       "answer": [
-        "alternating bit protocol"
-      ]
+        "9"
+      ],
+      "explanation": "7 + 2 = 9 < 10. új költség = B-ig vezető költség (A → B) + B-től a célállomásig vezető költség (B → cél); a kisebbik marad."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "kihasználtság",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Melyik protokollhoz kapcsolódik a végtelenig számlálás problémája?",
+      "options": [
+        "Távolságvektor (distance vector) protokoll",
+        "Kapcsolatállapot (link state) protokoll",
+        "Feszítőfa protokoll (STP)",
+        "BGP (útvonalvektor protokoll)"
+      ],
       "answer": [
-        "utilization"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
       "type": "text",
-      "question": "sorszám",
+      "question": "Adott egy Distance Vector protokollt használó hálózat. Az u állomás szomszédjai A, B és C. Élköltségek: c(u,A) = 3, c(u,B) = 1, c(u,C) = 7. Az u állomás egy adott pillanatban megkapja mindhárom szomszéd távolságvektorát: dA(B) = 12, dA(C) = 3, dA(D) = 4; dB(A) = 3, dB(C) = 8, dB(D) = 2; dC(A) = 1, dC(B) = 2, dC(D) = 1. u vektorainak frissítése után adjuk meg du(A) távolságot!",
       "answer": [
-        "sequence number"
-      ]
+        "3",
+        "3.0",
+        "3,0"
+      ],
+      "explanation": "min(c(u,A)=3, c(u,B)+dB(A)=4, c(u,C)+dC(A)=8) = 3."
     },
     {
-      "category": "Magyar → angol",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
       "type": "text",
-      "question": "szelektív ismétlés",
+      "question": "Egy távolságvektor routing protokollt használó hálózatban az A állomás routing táblája (host | költség | next hop): B | 7 | B; C | 10 | C; D | 1 | D; E | 14 | E. B szomszédtól a következő távolságvektort kapja: C | 2; D | 3; E | 3. Mi lesz D költsége A állomás routing táblájában?",
       "answer": [
-        "selective repeat"
-      ]
+        "1"
+      ],
+      "explanation": "7 + 3 = 10 > 1, így marad 1. új költség = B-ig vezető költség (A → B) + B-től a célállomásig vezető költség (B → cél); a kisebbik marad."
     },
     {
-      "category": "Magyar → angol",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
       "type": "text",
-      "question": "ütközés",
+      "question": "Adott egy Distance Vector protokollt használó hálózat. Az u állomás szomszédjai A, B és C. Élköltségek: c(u,A) = 3, c(u,B) = 1, c(u,C) = 7. Az u állomás egy adott pillanatban megkapja mindhárom szomszéd távolságvektorát: dA(B) = 12, dA(C) = 3, dA(D) = 4; dB(A) = 3, dB(C) = 8, dB(D) = 2; dC(A) = 1, dC(B) = 2, dC(D) = 1. u vektorainak frissítése után adjuk meg du(C) távolságot!",
       "answer": [
-        "collision"
-      ]
+        "6",
+        "6.0",
+        "6,0"
+      ],
+      "explanation": "min(c(u,C)=7, c(u,A)+dA(C)=6, c(u,B)+dB(C)=9) = 6."
     },
     {
-      "category": "Magyar → angol",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
       "type": "text",
-      "question": "bit-térkép protokoll",
+      "question": "Egy távolságvektor routing protokollt használó hálózatban az A állomás routing táblája (host | költség | next hop): B | 7 | B; C | 10 | C; D | 1 | D; E | 14 | E. B szomszédtól a következő távolságvektort kapja: C | 2; D | 3; E | 3. Mi lesz E költsége A állomás routing táblájában?",
       "answer": [
-        "bitmap protocol"
-      ]
+        "10"
+      ],
+      "explanation": "7 + 3 = 10 < 14. új költség = B-ig vezető költség (A → B) + B-től a célállomásig vezető költség (B → cél); a kisebbik marad."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "bináris visszaszámlálás",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "single",
+      "question": "Mit nevezünk végtelenig számlálás problémájának?",
+      "options": [
+        "Kapcsolatállapot (link state) routing protokoll esetén ha egy él törlődik a hálózatból, akkor az új információ csak lassan propagál szét a routerekhez. A routing táblák hibás bejegyzéseket tartalmaznak.",
+        "Távolságvektor protokoll esetén, ha egy él költsége megnő (vagy az él megszűnik), akkor azt csak nagyon lassan tanulja meg a többi router: egyesével kezd nőni az állomáshoz tartozó érték.",
+        "Egyik sem helyes válasz.",
+        "A feszítőfa protokoll oldja meg ezt a problémát, amit bridge-elt hálózatokban a hurkok okoznak."
+      ],
       "answer": [
-        "binary countdown"
-      ]
+        1
+      ],
+      "explanation": "A PDF-ben „ha egy él költsége csökken … egyesével kezd csökkenni” szerepelt, de a végtelenig számlálás a rossz hír (költségnövekedés, élvesztés) lassú terjedése; a jó hír gyorsan terjed."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "adaptív fa protokoll",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítások igazak a kapcsolatállapot (link state) alapú routing protokollra?",
+      "options": [
+        "Megméri a szomszédokhoz vezető költséget, majd ezt elküldi minden routernek.",
+        "Dijkstra algoritmust alkalmaz.",
+        "Megméri a szomszédokhoz vezető költséget, majd ezt elküldi a szomszédos routereknek (csak nekik).",
+        "A routing táblát egy központi vezérlő tölti fel.",
+        "Bellman-Ford algoritmust alkalmaz."
+      ],
       "answer": [
-        "adaptive tree protocol"
-      ]
+        0,
+        1
+      ],
+      "explanation": "A lokális információt minden routernek elküldi, ahol Dijkstra segítségével kiszámolják a routing táblát."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "terhelés",
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak a Link-State Routing-ra?",
+      "options": [
+        "A hálózat globális szerkezetét (topológiáját) igényli.",
+        "Nem igényli a globális hálózat szerkezet ismeretét.",
+        "Lokális információt csak a szomszédoknak küldik szét a routerek.",
+        "Lokálisan minden router egy Dijkstra algoritmust futtat.",
+        "Elárasztással minden routernek eljuttatja a lokális információkat."
+      ],
       "answer": [
-        "load"
+        0,
+        3,
+        4
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "fairség",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Az alábbiak közül melyik állítás igaz az IPv4 csomagok fragmentációjára?",
+      "options": [
+        "Memória kezelési problémák a cél állomásnál",
+        "Memória kezelési problémák a forrás állomásnál",
+        "A csomagok helyreállítása a cél állomás előtti routereken memória kezelés problémát okoz.",
+        "Nem okoz problémát a forrás és a cél állomásoknál"
+      ],
       "answer": [
-        "fairness"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "valószínűség",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Melyik címosztály esetén lehet a legkevesebb hosztot definiálni egy címosztályon (hálózaton) belül?",
+      "options": [
+        "A osztály",
+        "B osztály",
+        "C osztály",
+        "D osztály"
+      ],
       "answer": [
-        "probability"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "eloszlás",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Az alábbiak közül melyik protokollt használjuk az ún. váratlan események jelzésére?",
+      "options": [
+        "UDP",
+        "RARP",
+        "ARP",
+        "ICMP"
+      ],
       "answer": [
-        "distribution"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hurok",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Mely réteghez tartozik a VPN alapját adó IPSec?",
+      "options": [
+        "Alkalmazási réteg/Application",
+        "Hálózati réteg/Network",
+        "Szállítói réteg/Transport",
+        "Adatkapcsolati réteg/Data Link",
+        "Megjelenítési réteg/Presentation",
+        "Munkamenet (Ülés) réteg/Session",
+        "Fizikai réteg/Physical"
+      ],
       "answer": [
-        "loop"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "feszítőfa",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "multiple",
+      "question": "Az alábbiak közül mi az, ami biztosan NEM szerepel egy L3 router routing táblájában?",
+      "options": [
+        "TCP port",
+        "UDP port",
+        "Cél MAC cím",
+        "Forrás MAC cím",
+        "Interface/kimenő port",
+        "Netmask",
+        "Network destination (IP cím)",
+        "Gateway (next hop)"
+      ],
       "answer": [
-        "spanning tree"
+        0,
+        1,
+        2,
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "híd",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Melyik címosztály esetén osztható ki a legkevesebb ilyen IP tartomány (hálózat)?",
+      "options": [
+        "A osztály",
+        "B osztály",
+        "C osztály"
+      ],
       "answer": [
-        "bridge"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "gyökér",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Mit használ az ún. NAT doboz bejövő csomagok esetén a cél IP címek fordításához?",
+      "options": [
+        "Az IP fejléc proto mezőjét",
+        "Az UDP/TCP fejléc cél port mezőjét",
+        "Az IP fejléc forrás IP cím mezőjét",
+        "Az UDP/TCP fejléc checksum mezőjét"
+      ],
       "answer": [
-        "root"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csomópont",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Az alábbiak közül melyik protokollt használjuk az IP címhez tartozó MAC cím feloldására?",
+      "options": [
+        "UDP",
+        "RARP",
+        "ARP",
+        "ICMP"
+      ],
       "answer": [
-        "node"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "útvonal",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Mit jelent a CIDR?",
+      "options": [
+        "Osztályok nélküli környezetek közötti forgalomirányítás (Classless Inter-Domain Routing)",
+        "Címosztály alapú tartományok közötti forgalomirányítás",
+        "Dinamikus IP-cím kiosztás (DHCP) kiterjesztése",
+        "Privát címek nyilvános címekre fordítása"
+      ],
       "answer": [
-        "path"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
       "type": "text",
-      "question": "skálázódás",
+      "question": "Hány biten ábrázolják az IPv4 címeket?",
       "answer": [
-        "scalability"
+        "32"
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "teljesítmény",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Mit jelent az IPv4 TTL mezője?",
+      "options": [
+        "Time to live mező, a csomag élettartamára ad korlátot (minden routeren csökken).",
+        "A csomag maximális méretét adja meg bájtban.",
+        "A fragmentum eltolását (offset) adja meg.",
+        "A csomag prioritását (szolgáltatási osztályát) adja meg."
+      ],
       "answer": [
-        "performance"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hatékonyság",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Melyik címosztály esetén osztható ki IP cím a legtöbb hosztnak egy adott hálózatban (aki rendelkezik címtartománnyal)?",
+      "options": [
+        "A osztály",
+        "B osztály",
+        "C osztály"
+      ],
       "answer": [
-        "efficiency"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "továbbító tábla",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Mi az ún. loopback interfész címe (localhost) IPv4 hálózatokban?",
+      "options": [
+        "127.0.0.1",
+        "192.168.0.1",
+        "0.0.0.0",
+        "255.255.255.255",
+        "10.0.0.1"
+      ],
       "answer": [
-        "forwarding table"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csomagtovábbítás",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "single",
+      "question": "Mit nevezünk többes-küldéses (multicast) forgalomirányításnak IP hálózatokban?",
+      "options": [
+        "Egy csomag meghatározott csoporthoz történő egyidejű küldése.",
+        "Egy csomag a hálózat összes állomásához történő küldése (broadcast).",
+        "Egy csomag egyetlen címzetthez történő küldése (unicast).",
+        "Egy csomag a csoport legközelebbi tagjához történő küldése (anycast)."
+      ],
       "answer": [
-        "packet forwarding"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csomag ütemezés",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "multiple",
+      "question": "Az alábbi IPv4 címek közül melyek NEM használhatók globális forgalomirányításra az interneten, azaz melyek ún. privát IP címek?",
+      "options": [
+        "192.168.0.3",
+        "192.168.0.16",
+        "10.0.234.254",
+        "88.55.45.34",
+        "157.181.33.2"
+      ],
       "answer": [
-        "packet scheduling"
+        0,
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "nyelőfa",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "multiple",
+      "question": "Mely IPv4 mezőknek nincs megfelelő párja az IPv6 fejlécében?",
+      "options": [
+        "Checksum (fejléc ellenőrzőösszeg)",
+        "Identifier (azonosító)",
+        "Fejléc hossza (IHL)",
+        "Forrás IP cím",
+        "TTL (az IPv6-ban Hop Limit)",
+        "Protokoll (az IPv6-ban Next Header)"
+      ],
       "answer": [
-        "sink tree"
-      ]
+        0,
+        1,
+        2
+      ],
+      "explanation": "A PDF csak a három helyes mezőt sorolta fel; a hamis opcióknak van IPv6-os megfelelője."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "legrövidebb út",
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "multiple",
+      "question": "Az alábbiak közül melyek helyes IPv6 címek?",
+      "options": [
+        "2001:0db8:ff00:ff00:ff00:ff00:0042:8329",
+        "2001:0db8::ff00:0042:8329",
+        "2001:0db8:ff00:ff00:ff00:ff00:1234",
+        "2001:0db8:ff00:ff00:ff00:ff00:5463"
+      ],
       "answer": [
-        "shortest path"
-      ]
+        0,
+        1
+      ],
+      "explanation": "Egy IPv6 cím 8 db 16 bites csoportból áll; a „::” egyszer használható a nullás csoportok rövidítésére."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "távolság vektor",
+      "category": "10. AS-ek közötti forgalomirányítás, BGP (7–9. ea.)",
+      "type": "single",
+      "question": "Milyen viszony van az ISP-k között, amikor kölcsönösen fizetség nélkül forgalmazhatnak egymás hálózatában?",
+      "options": [
+        "Peer",
+        "Customer–provider (előfizető–szolgáltató)",
+        "Transit",
+        "Backup"
+      ],
       "answer": [
-        "distance vector"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "kapcsolatállapot",
+      "category": "10. AS-ek közötti forgalomirányítás, BGP (7–9. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak az AS-ek közötti ún. inter-domain routingra?",
+      "options": [
+        "BGP-t használ.",
+        "Útvonalvektor protokollt használ.",
+        "Link state routing protokollt használ.",
+        "A hálózat operátora dönti el, hogy a többi válasz közül melyik legyen alkalmazva.",
+        "Távolságvektor protokollt használ."
+      ],
       "answer": [
-        "link state"
+        0,
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "iteráció",
+      "category": "10. AS-ek közötti forgalomirányítás, BGP (7–9. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak a BGP protokollra?",
+      "options": [
+        "A politikai jellegű szabályokat kézzel konfigurálják a BGP-routeren.",
+        "A BGP routerek páronként UDP-összeköttetést létrehozva kommunikálnak egymással.",
+        "A BGP alapvetően link state protokoll, viszont a router követi a használt útvonalakat, és az útvonalat mondja meg a szomszédjainak.",
+        "A BGP routerek páronként TCP-összeköttetést létrehozva kommunikálnak egymással.",
+        "Megadható olyan szabály, hogy ne legyen átmenő forgalom bizonyos AS-eken keresztül."
+      ],
       "answer": [
-        "iteration"
+        0,
+        3,
+        4
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "végtelenig számolás",
+      "category": "10. AS-ek közötti forgalomirányítás, BGP (7–9. ea.)",
+      "type": "multiple",
+      "question": "Adott az alábbi AS gráf részlet: AS1 és AS2, továbbá AS2 és AS3 peerek, míg AS4 előfizetője (customer) AS1-nek, AS5 előfizetője AS2-nek és AS6 előfizetője AS3-nak. Az alábbiak közül mely útvonalak mentén történhet forgalmazás a fenti hálózatban?",
+      "options": [
+        "AS1 → AS2 → AS3",
+        "AS5 → AS2 → AS1 → AS4",
+        "AS4 → AS1 → AS2 → AS3 → AS6",
+        "AS3 → AS2 → AS1 → AS4",
+        "AS1 → AS2 → AS5"
+      ],
       "answer": [
-        "count to infinity"
-      ]
+        1,
+        4
+      ],
+      "explanation": "Peer linken csak a saját és az előfizetők forgalma megy át; egy AS nem visz tranzitforgalmat két peer között (valley-free szabály)."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "visszairányú továbbítás",
+      "category": "10. AS-ek közötti forgalomirányítás, BGP (7–9. ea.)",
+      "type": "multiple",
+      "question": "Milyen lehetőségekkel rendelkezik egy BGP router az útvonal politikák alkalmazására?",
+      "options": [
+        "Megváltoztathatja a használt intradomain routing protokollt.",
+        "Dönthet, hogy mely útvonalat használja a rendelkezésre állók közül.",
+        "Eldöntheti, hogy melyik útvonalakat exportálja a szomszédainak.",
+        "Meghamisítja az útvonalakat, így okozva piaci kárt a szomszédainak."
+      ],
       "answer": [
-        "reverse path forwarding"
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "többes-küldés",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Melyik nyugtázási módszerre igaz az alábbi állítás? Teljes információt ad a forrásnak és jól kezeli a nyugták elvesztését is, azonban a nagy hálózati overheadje miatt csökkenti a teljesítményt.",
+      "options": [
+        "Egyedi nyugta – individual ACK",
+        "Teljes információ visszacsatolás – Full Information Feedback",
+        "Kumulatív nyugta – cumulative ACK"
+      ],
       "answer": [
-        "multicasting"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "fejléc",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Melyik nyugtázási módszerre igaz az alábbi állítás? A nyugta a legnagyobb sorszámot tartalmazza, amelyre igaz, hogy az összes kisebb (vagy egyenlő) sorszámú csomag már sikeresen megérkezett a vevőhöz.",
+      "options": [
+        "Egyedi nyugta – individual ACK",
+        "Teljes információ visszacsatolás – Full Information Feedback",
+        "Kumulatív nyugta – cumulative ACK"
+      ],
       "answer": [
-        "header"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "mező",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Kumulatív nyugta (cumulative ACK) esetén miként tudjuk detektálni a csomagvesztést?",
+      "options": [
+        "A nyugta csomagokban kerülnek jelzésre a fogadott sorszámok, ami alapján a hiányzó csomagok újraküldhetők.",
+        "A nyugta csomagokban kerülnek jelzésre a hiányzó sorszámok, ami alapján a hiányzó csomagok újraküldhetők.",
+        "Az egyedi nyugták alapján a forrás nyilvántartást vezet a nyugtázott sorszámokról. Ez alapján a hiányzó csomagok szelektíven újraküldhetők.",
+        "Az izolált csomagvesztéseket nyugta duplikátumok jelzik. Emellett timerekkel is dolgozik a módszer."
+      ],
       "answer": [
-        "field"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "forrás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak a végpont-végpont megbízhatóságra?",
+      "options": [
+        "Az alkalmazásoknak nem kell a hálózati problémákkal foglalkozniuk, így a megbízhatóság biztosításával sem.",
+        "A megbízhatóságot minden alkalmazásban egyedileg kell leprogramozni.",
+        "A hálózat biztosítsa a megbízhatóságot a végpontok között.",
+        "A hálózat legyen a lehető legegyszerűbb, azaz nem biztosít végpont-végpont megbízhatóságot.",
+        "A végpont-végpont megbízhatóságot az L3 (Network – Hálózati) réteg biztosítja.",
+        "A végpont-végpont megbízhatóságot az L4 (Transport – Szállítói) réteg biztosítja."
+      ],
       "answer": [
-        "source"
+        0,
+        3,
+        5
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "cél (állomás)",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "A megbízható adatátvitel 4 fő célja közül melyik szól arról, hogy „az adat leszállítása biztosított, sorrendhelyes és átvitel során nem módosul”?",
+      "options": [
+        "Hatékonyság/Efficiency",
+        "Helyesség/Correctness",
+        "Fairség/Fairness",
+        "Időbeliség/Timeliness"
+      ],
       "answer": [
-        "destination"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "eltolás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Hogyan definiáltuk a helyességet? Egy szállítási mechanizmus helyes, akkor és csak akkor, ha…",
+      "options": [
+        "Minden elveszett vagy hibás csomagot újraküld.",
+        "Leszállítja a csomagokat a vevőnek.",
+        "Leszállítja a csomagokat a vevőnek, ha az lehetséges."
+      ],
       "answer": [
-        "offset"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "sík",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Mi a folyamvezérlés (flow control) célja a megbízható adatátvitel során?",
+      "options": [
+        "A lassú vevő túlterhelésének a megakadályozása.",
+        "A lassú hálózat túlterhelésének a megakadályozása.",
+        "A hálózat terheléséhez való alkalmazkodás.",
+        "Csomagvesztés esetén agresszívabb küldési stratégia választása."
+      ],
       "answer": [
-        "flat"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hierarchikus",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "A megbízható adatátvitel 4 fő célja közül melyik szól az adat leszállítási idejének minimalizálásáról?",
+      "options": [
+        "Hatékonyság/Efficiency",
+        "Helyesség/Correctness",
+        "Fairség/Fairness",
+        "Időbeliség/Timeliness"
+      ],
       "answer": [
-        "hierarchical"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "aggregálás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "multiple",
+      "question": "Mik történhetnek egy csomaggal átvitel során, melyet egy megbízható végpont-végpont adattranszport protokollnak kezelnie kell?",
+      "options": [
+        "duplikátumok – duplicates",
+        "ütközés a közös médiumhoz való hozzáférés során – collision when accessing a shared media",
+        "interferencia – interference",
+        "csomag darabolódás – fragmentation",
+        "csomagvesztés – loss",
+        "várakoztatás – being delayed",
+        "csomagok sorrendjének megváltoztatása – reordering",
+        "meghibásodás – being corrupted"
+      ],
       "answer": [
-        "aggregation"
+        0,
+        4,
+        5,
+        6,
+        7
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "hálózati címfordítás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Mivel egészíti ki az UDP a hálózati réteg(ek)től kapott szolgáltatást?",
+      "options": [
+        "Lehetővé teszi a demultiplexálást és hibaellenőrzést a célállomáson.",
+        "Megbízható, sorrendhelyes kézbesítést biztosít.",
+        "Torlódásvezérlést és folyamvezérlést biztosít.",
+        "Kapcsolatot épít fel a végpontok között a küldés előtt."
+      ],
       "answer": [
-        "network address translation (NAT)"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "adatszórás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "multiple",
+      "question": "Az alábbiak közül mi az, ami a TCP fejlécben szerepel, de az UDP fejlécben nem?",
+      "options": [
+        "Nyugta szám (Acknowledgement number)",
+        "Sorszám (sequence number)",
+        "Forrás port",
+        "Checksum"
+      ],
       "answer": [
-        "broadcasting"
+        0,
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csomag darabolás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Hány bájtos egy UDP fejléc?",
+      "options": [
+        "12",
+        "8",
+        "16",
+        "20"
+      ],
       "answer": [
-        "packet fragmentation"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "szomszéd",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Miért van szükség kapcsolat felépítésére TCP esetén?",
+      "options": [
+        "Állapot kialakítása mindkét végponton (sorszámok)",
+        "Garantált erőforrások allokálása a végpontok közötti útvonal routereiben.",
+        "A végpontok authentikálása történik ekkor.",
+        "Dedikált vonal kiépítése a végpontok között."
+      ],
       "answer": [
-        "neighbor"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "következő ugrás",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Igaz-e az állítás: a TCP SYN flood támadás azt használja ki, hogy egy szerver minden beérkező SYN csomaghoz erőforrást foglal a kapcsolat állapotának nyilvántartásához, mely akár 2 percig is lefoglalva maradhat. Amikor rövid időn belül sok ilyen csomag érkezik, a rendelkezésre álló erőforrások elfogynak és a normális kapcsolatok visszautasításra kerülnek / extrém esetben a szerver összeomlik.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "next hop"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "költség",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "match",
+      "question": "Adjuk meg helyes sorrendben a három-utas kézfogás üzenetváltásait!",
+      "rows": [
+        "SYN a klienstől a szerverhez",
+        "SYN/ACK a szervertől a klienshez",
+        "ACK a klienstől a szerverhez"
+      ],
+      "options": [
+        "1.",
+        "2.",
+        "3."
+      ],
       "answer": [
-        "cost"
+        0,
+        1,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "autonóm rendszer",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Hogyan állítjuk be az újraküldéshez használt időkorlátot (RTO) a TCP esetén (az eredeti TCP-ben)?",
+      "options": [
+        "2 · RTT",
+        "2",
+        "alfa · RTO_old + (1 − alfa) · RTT",
+        "RTT"
+      ],
       "answer": [
-        "autonomous system"
-      ]
+        0
+      ],
+      "explanation": "Az RTT-t mozgó átlaggal becsüljük (alfa · RTT_old + (1 − alfa) · új minta), az RTO ennek kétszerese."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "útvonal vektor",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Mire szolgál a meghirdetett ablak (advertised window) TCP esetén?",
+      "options": [
+        "A fogadó pufferének (szabad) méretét mutatja.",
+        "A hálózat torlódási állapotát jelzi.",
+        "A küldő által még nem nyugtázott szegmensek számát adja meg.",
+        "Az RTT becslésére szolgál."
+      ],
       "answer": [
-        "path vector"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "házirend",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Mit csinál Nagle algoritmusa a TCP esetén, ha van nem nyugtázott adat és az elérhető adat < MSS?",
+      "options": [
+        "Elküldi az adatot.",
+        "Várakoztatja az adatot egy pufferben, amíg nyugtát nem kap.",
+        "Eldobja az adatot.",
+        "Vár egy időegységet és elküldi az adatot."
+      ],
       "answer": [
-        "policy"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "ügyfél",
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Mit old meg a Karn algoritmus a TCP RTO beállítása esetén?",
+      "options": [
+        "Ha van nyugtázatlan csomag, akkor várakoztatja az adatot.",
+        "Az újraküldésből keletkező hibás RTT mintákat kiszűri.",
+        "Megakadályozza, hogy kis csomagokat küldjünk.",
+        "Nincs ilyen algoritmus a TCP esetén."
+      ],
       "answer": [
-        "customer"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "forrás forgalomirányítás",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Mit jelent a 3 nyugta duplikátum fogadása a TCP Reno esetén?",
+      "options": [
+        "Az ablakot 3 szegmenssel csúsztatja a küldő.",
+        "Olyan, mintha egy nyugta érkezett volna.",
+        "Csomagvesztést jelez.",
+        "Helyes átvitelt jelez."
+      ],
       "answer": [
-        "source routing"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "nyugta",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Mivel arányos az átvitel TCP esetén?",
+      "options": [
+        "Küldési ablakméret / Meghirdetett ablakméret",
+        "Meghirdetett ablakméret / RTT",
+        "Küldési ablakméret / RTT",
+        "(Küldési ablakméret + Meghirdetett ablakméret) / RTT"
+      ],
       "answer": [
-        "acknowledgement"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "meghirdetett ablak",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "multiple",
+      "question": "Mi igaz a Compound TCP-re?",
+      "options": [
+        "Reno alapú.",
+        "Késleltetés alapú torlódási ablakot is fenntart.",
+        "Csomagvesztés alapú torlódási ablakot is fenntart.",
+        "Kizárólag a késleltetés alapján szabályoz, csomagvesztésre nem reagál.",
+        "A torlódási ablakot köbös függvény szerint növeli."
+      ],
       "answer": [
-        "advertised window"
-      ]
+        0,
+        1,
+        2
+      ],
+      "explanation": "A PDF csak a három helyes állítást sorolta fel; a két hamis opciót kiegészítésként adtam hozzá."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "forrás hamisítás",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Megoldja-e a torlódás problémáját a TCP esetén a meghirdetett ablak (advertised window) használata?",
+      "options": [
+        "Nem, mert ez az ablak csak a fogadót védi a túlterheléstől.",
+        "Igen, mert a fogadó a hálózat állapotát is figyelembe veszi a meghirdetéskor.",
+        "Igen, mert a routerek is módosítják a meghirdetett ablakot.",
+        "Nem, mert a meghirdetett ablakot a TCP nem használja."
+      ],
       "answer": [
-        "source spoofing"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "maximális szegmens méret",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Igaz-e az állítás: tipikus webes forgalom esetén a TCP hatékony, képes kihasználni a rendelkezésre álló szabad hálózati kapacitást (sávszélességet).",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "maximum segment size"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "csúszóablak",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Igaz-e az állítás: csomagvesztés utáni kis időben a CUBIC TCP küldési rátájának a felfutása gyorsabb, mint amit a slow start mechanizmus esetén láttunk.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "sliding window"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "körülfordulási idő",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Mit nevezünk torlódásnak?",
+      "options": [
+        "A vevő kapacitása nagyobb, mint amennyivel a küldő adni képes.",
+        "A gyors küldő túlterheli a lassú vevőt.",
+        "A fogadó terhelése nagyobb, mint a kapacitása.",
+        "A hálózat terhelése nagyobb, mint a kapacitása."
+      ],
       "answer": [
-        "round-trip time"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "virtuális magánhálózat",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Mi igaz a TCP lassú indulás (slow start) mechanizmusára?",
+      "options": [
+        "Minden nyugta fogadása esetén a küldő egy szegmenssel növeli a torlódási ablakot. Időben ez gyors, exponenciális növekedést jelent a küldési rátában.",
+        "Minden nyugta fogadása esetén a küldő 1/torlódási ablak mérettel növeli a torlódási ablakot, ami lineáris növekedést jelent.",
+        "A küldő a meghirdetett ablak méretével indít, és csomagvesztésig nem változtat.",
+        "Minden RTT után megfelezi a torlódási ablakot, amíg nem érkezik nyugta."
+      ],
       "answer": [
-        "virtual private network (VPN)"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "alagút",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "multiple",
+      "question": "Mi igaz a TCP AIMD mechanizmusára?",
+      "options": [
+        "Gyors újraküldés esetén csomagvesztés során (dupack) felére csökkentjük a torlódási ablakot.",
+        "Minden nyugta fogadása esetén „1/torlódási ablak méret”-tel növeljük a torlódási ablakot.",
+        "Minden nyugta fogadása esetén egy szegmenssel növeljük a torlódási ablakot.",
+        "Csomagvesztés esetén a torlódási ablakot mindig 1 szegmensre állítjuk vissza, majd lineárisan növeljük."
+      ],
       "answer": [
-        "tunnel"
-      ]
+        0,
+        1
+      ],
+      "explanation": "A PDF csak a két helyes állítást sorolta fel; a hamis opciókat kiegészítésként adtam hozzá."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "torlódás",
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "Igaz-e az állítás: a csomagvesztés minden esetben a hálózati torlódás jele/következménye.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
       "answer": [
-        "congestion"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "puffer",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "multiple",
+      "question": "Melyik állítások igazak a szélessávú átvitelre?",
+      "options": [
+        "A jelet modulációval ülteti egy vivőhullámra.",
+        "Egy széles frekvenciatartományban történik az átvitel, nem minden frekvencián kerül átvitelre a jel.",
+        "A jel minden frekvencián átvitelre kerül.",
+        "A digitális jel direkt árammá vagy feszültséggé alakul."
+      ],
       "answer": [
-        "buffer"
+        0,
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
       "type": "text",
-      "question": "szírt",
+      "question": "Két szimbólum használata esetén a szimbólum ráta 4 Baud. Négy szimbólum használata mellett mekkora lesz a szimbólum ráta, ha semmi mást nem változtatunk?",
       "answer": [
-        "cliff"
-      ]
+        "4",
+        "4 Baud",
+        "4 baud"
+      ],
+      "explanation": "A szimbólumráta nem függ a szimbólumok számától, csak a bitráta nő."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "könyök",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Mit nevezünk elnyelődésnek?",
+      "options": [
+        "A vételi és a küldési energiák különbségét.",
+        "A küldési és vételi energiák hányadosát.",
+        "A vételi és a küldési energiák különbségének logaritmusát.",
+        "A vételi és a küldési energiák különbségének négyzetgyökét."
+      ],
       "answer": [
-        "knee"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
       "type": "text",
-      "question": "torlódás vezérlés",
+      "question": "A 100 Mbps Ethernetnél alkalmazott 4B/5B kódolással hány %-ot veszítünk a hatékonyságból?",
       "answer": [
-        "congestion control"
-      ]
+        "20",
+        "20%",
+        "20 %"
+      ],
+      "explanation": "5 bitből csak 4 hasznos, a veszteség 1/5 = 20%."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "torlódás elkerülés",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Mely állítások igazak a fizikai rétegre?",
+      "options": [
+        "Üzenetet visz át két alkalmazás között.",
+        "Minden információ rádióhullámok segítségével kerül átvitelre.",
+        "Szolgáltatása, hogy információt (biteket) visz át két fizikailag összekötött eszköz között.",
+        "Hibajavítást alkalmaz a hálózat különböző rétegeiben előálló zaj kezelésére."
+      ],
       "answer": [
-        "congestion avoidance"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "lassú indulás",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Melyik csatornára igaz az állítás? Mindkét irányba folyhat kommunikáció, de egyszerre csak egy irány lehet aktív.",
+      "options": [
+        "Mi az a csatorna?",
+        "Szimplex csatorna",
+        "Duplex csatorna",
+        "Fél-duplex csatorna"
+      ],
       "answer": [
-        "slow start"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "gyors újraküldés",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Melyik csatornára igaz az állítás? Mindkét irányba folyhat kommunikáció szimultán módon.",
+      "options": [
+        "Mi az a csatorna?",
+        "Szimplex csatorna",
+        "Duplex csatorna",
+        "Fél-duplex csatorna"
+      ],
       "answer": [
-        "fast retransmit"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "gyors helyreállítás",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Egy s(t) függvényt a sin(t) vivőhullámra a következőképp kódolunk: sin(t · s(t)). Melyik modulációs technikát alkalmaztuk?",
+      "options": [
+        "Amplitúdó moduláció",
+        "QAM-16 technika",
+        "Fázis moduláció",
+        "Frekvencia moduláció"
+      ],
       "answer": [
-        "fast recovery"
-      ]
+        3
+      ],
+      "explanation": "A QAM egyszerre modulálja az amplitúdót és a fázist, itt viszont csak a frekvencia változik."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "köbös függvény",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Egy s(t) függvényt a sin(t) vivőhullámra a következőképp kódolunk: sin(t + s(t)). Melyik modulációs technikát alkalmaztuk?",
+      "options": [
+        "Amplitúdó moduláció",
+        "QAM-16 technika",
+        "Fázis moduláció",
+        "Frekvencia moduláció"
+      ],
       "answer": [
-        "cubic function"
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "explicit torlódás jelzés",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Mely modulációs technika használja a vivőhullám több jellemzőjét is a szimbólumok kifejezésére?",
+      "options": [
+        "Amplitúdó moduláció",
+        "QAM-16 technika",
+        "Fázis moduláció",
+        "Frekvencia moduláció"
+      ],
       "answer": [
-        "explicit congestion notification (ECN)"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "adatközpont",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Egy s(t) függvényt a sin(t) vivőhullámra a következőképp kódolunk: s(t) · sin(t). Melyik modulációs technikát alkalmaztuk?",
+      "options": [
+        "Amplitúdó moduláció",
+        "QAM-16 technika",
+        "Fázis moduláció",
+        "Frekvencia moduláció"
+      ],
       "answer": [
-        "data center"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "lekérdezés",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Mi az összefüggés a frekvencia (f), a hullámhossz (λ) és a fénysebesség (c) között?",
+      "options": [
+        "f · λ = c",
+        "f / λ = c",
+        "f + λ = c",
+        "λ / f = c"
+      ],
       "answer": [
-        "query"
+        0
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "domén név rendszer",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "multiple",
+      "question": "Mely állítások igazak az alapsávú átvitelre?",
+      "options": [
+        "A jelet modulációval ülteti egy vivőhullámra.",
+        "Egy széles frekvenciatartományban történik az átvitel, nem minden frekvencián kerül átvitelre a jel.",
+        "A jel minden frekvencián átvitelre kerül.",
+        "A digitális jel direkt árammá vagy feszültséggé alakul."
+      ],
       "answer": [
-        "domain name system (DNS)"
+        2,
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
       "type": "text",
-      "question": "zóna fájl",
+      "question": "Négy szimbólum használata esetén hány bitet tudunk egy szimbólumba kódolni?",
       "answer": [
-        "zone file"
-      ]
+        "2"
+      ],
+      "explanation": "log₂ 4 = 2."
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "helyi",
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Melyik csatornára igaz az alábbi állítás? A kommunikáció pusztán az egyik irányba lehetséges.",
+      "options": [
+        "Mi az a csatorna?",
+        "Szimplex csatorna",
+        "Duplex csatorna",
+        "Fél-duplex csatorna"
+      ],
       "answer": [
-        "local"
+        1
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "szerver",
+      "category": "14. Multiplexálás, CDMA (12–13. ea.)",
+      "type": "match",
+      "question": "Jelölje be, hogy az állítások mely multiplexálási technikákra igazak!",
+      "rows": [
+        "A teljes frekvencia tartományt szűkebb sávokra bontja",
+        "Vezetékes kommunikáció esetén minden egyes csatornához külön pont-pont fizikai kapcsolat tartozik",
+        "Vezeték nélküli kommunikáció esetén minden egyes csatornához külön antenna rendelődik",
+        "Minden állomás saját frekvencia tartományt kap",
+        "Diszkrét időszeletek használata",
+        "Minden állomás saját időszeletet kap"
+      ],
+      "options": [
+        "Frekvencia multiplexálás",
+        "Térbeli multiplexálás",
+        "Idő osztásos multiplexálás (TDM)"
+      ],
       "answer": [
-        "server"
+        0,
+        1,
+        1,
+        0,
+        2,
+        2
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "kliens",
+      "category": "14. Multiplexálás, CDMA (12–13. ea.)",
+      "type": "single",
+      "question": "Minek kell teljesülnie a chip vektorokra a CDMA módszer esetén?",
+      "options": [
+        "Dimenziószámuk maximum kettő lehet a bitek kódolása miatt.",
+        "Elégséges a lineáris függetlenség megkövetelése.",
+        "Egységvektoroknak kell lenniük.",
+        "Páronként ortogonális vektoroknak kell lenniük (skaláris szorzatuk 0)."
+      ],
       "answer": [
-        "client"
+        3
       ]
     },
     {
-      "category": "Magyar → angol",
-      "type": "text",
-      "question": "gyorsítótár",
+      "category": "14. Multiplexálás, CDMA (12–13. ea.)",
+      "type": "multiple",
+      "question": "Adott három állomás (A, B, C), melyek CDMA módszert használnak. Jelölje be, hogy mely chip vektorok lennének helyesek!",
+      "options": [
+        "A: (1,1,0); B: (1,−1,0); C: (0,0,−1)",
+        "A: (0,1,0); B: (1,0,0); C: (1,1,0)",
+        "A: (1,0,0); B: (0,1,0); C: (0,0,1)",
+        "A: (1,1,1); B: (−1,−1,0); C: (0,0,−1)"
+      ],
       "answer": [
-        "cache"
-      ]
+        0,
+        2
+      ],
+      "explanation": "A chip vektoroknak páronként ortogonálisnak kell lenniük (skaláris szorzatuk 0)."
     }
   ]
 }
