@@ -2782,6 +2782,327 @@
         "14"
       ],
       "explanation": "B-n keresztül 7 + 13 = 20 > 14, így marad a régi 14 (D-n keresztül). új költség = B-ig vezető költség (A → B) + B-től a célállomásig vezető költség (B → cél); a kisebbik marad."
+    },
+    {
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "multiple",
+      "question": "Melyek a link-state (OSPF-szerű) routing protokoll jellemzői? (Válassza ki az összes helyeset!)",
+      "options": [
+        "Csak a szomszédos routerekkel cserélnek távolságvektorokat.",
+        "A routerek minden közvetlen link állapotát lekérdezik (megmérik).",
+        "A routerek topológiai „adatbázist” építenek és Dijkstra-algoritmust futtatnak.",
+        "Dinamikusan módosítják az IP fejléceket."
+      ],
+      "answer": [
+        1,
+        2
+      ],
+      "explanation": "A kapcsolatállapot alapú routing megméri a szomszédokhoz vezető linkek költségét, elárasztással mindenkinek elküldi, és a teljes topológián Dijkstrát futtat. Távolságvektorokat a DV protokoll cserél."
+    },
+    {
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "single",
+      "question": "Melyik fizikai rétegű kódolás alkalmaz Manchester kódot?",
+      "options": [
+        "Ethernet 10Base-T",
+        "Wi-Fi 802.11g",
+        "Ethernet 100Base-TX",
+        "Bluetooth"
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "A diák szerint a 10 Mbps-os Ethernet Manchester kódolást, a 100 Mbps-os 4B/5B + NRZI kódolást használ."
+    },
+    {
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "A TCP Slow Start során hogyan változik a küldési ablak (cwnd) időben, ha minden visszaigazolás sikeres?",
+      "options": [
+        "Állandó értéken marad.",
+        "RTT-nként megduplázódik (exponenciális növekedés).",
+        "RTT-nként egy MSS-sel nő (lineáris növekedés).",
+        "Felére csökken."
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "Minden nyugtára +1 szegmens, ami RTT-nként duplázódást jelent. A lineáris növekedés a torlódás elkerülési fázis (AIMD)."
+    },
+    {
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "multiple",
+      "question": "Mely lépések történnek a routing tábla alapú csomagtovábbításkor? (Válassza ki az összes helyeset!)",
+      "options": [
+        "Ha nincs egyezés, a default útvonal (default gateway) használata történik.",
+        "A csomagot eldobják, ha nincs útvonal (és default útvonal sem).",
+        "A csomag cél IP-címét a routing táblában kikeresik.",
+        "Minden csomagra frissítik a routing protokollt."
+      ],
+      "answer": [
+        0,
+        1,
+        2
+      ],
+      "explanation": "A kérdéssor nem jelölte a helyes választ; a „visszadobják” opciót eldobásként értelmeztem."
+    },
+    {
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "CSMA/CD esetén mi történik, ha ütközést érzékelnek?",
+      "options": [
+        "Jam jelet küldenek, majd várakozás után újraküldik a keretet.",
+        "A keretet azonnal újraküldik.",
+        "Az állomás időtúllépésig várakozik.",
+        "Értesítés nélkül felszabadítják a médiumot."
+      ],
+      "answer": [
+        0
+      ],
+      "explanation": "Ütközéskor az adást megszakítják, jam jelet küldenek, majd bináris exponenciális hátralék szerinti véletlen várakozás után újrapróbálkoznak."
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "text",
+      "question": "Hány rétege van az ISO/OSI modellnek?",
+      "answer": [
+        "7",
+        "hét"
+      ]
+    },
+    {
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Melyik protokoll használ portszámokat a multiplexáláshoz az alábbiak közül?",
+      "options": [
+        "IP",
+        "Ethernet",
+        "ARP",
+        "TCP"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "11. Szállítói réteg: megbízhatóság, UDP, TCP (9–10. ea.)",
+      "type": "single",
+      "question": "Melyik mező szerepel az UDP fejlécében a hibák ellenőrzésére?",
+      "options": [
+        "Nyugtaszám",
+        "Sorszám",
+        "Ellenőrzőösszeg",
+        "Ablak mérete"
+      ],
+      "answer": [
+        2
+      ],
+      "explanation": "Az UDP fejléc 4 mezője: forrás port, cél port, hossz, ellenőrzőösszeg (checksum)."
+    },
+    {
+      "category": "6. Közeghozzáférés: ALOHA, CSMA/CD, ütközésmentes protokollok (3–5. ea.)",
+      "type": "single",
+      "question": "Melyik közeghozzáférést biztosító protokoll használ rögzített időréseket a továbbítási kísérletekhez?",
+      "options": [
+        "Slotted (réselt) ALOHA",
+        "Pure (tiszta) ALOHA",
+        "Non-persistent CSMA",
+        "1-persistent CSMA"
+      ],
+      "answer": [
+        0
+      ]
+    },
+    {
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "multiple",
+      "question": "Melyek a DCTCP (Data Center TCP) fő jellemzői? (Válassza ki az összes helyeset!)",
+      "options": [
+        "A torlódás mértékével arányos torlódási ablak (CWND) csökkentés.",
+        "A CWND szabad kapacitással arányos növekedése minden ACK-ra.",
+        "ECN bit figyelése finom torlódási visszajelzéshez.",
+        "A CWND a felére csökken minden csomagvesztésnél.",
+        "Dinamikus MSS módosítás a kapacitásnak megfelelően."
+      ],
+      "answer": [
+        0,
+        2
+      ],
+      "explanation": "A dián: „React in proportion to the extent of congestion, not its presence”, a switch ECN-nel jelöl, ha a sor hossza > K. A felezés a hagyományos TCP viselkedése."
+    },
+    {
+      "category": "13. Fizikai réteg: jelátvitel, moduláció, csatornák (12. ea.)",
+      "type": "text",
+      "question": "Adott egy 400 bites keret, amelyet 4B/5B kódolás segítségével viszünk át a fizikai közegen. Hány bit kerül ténylegesen átvitelre ezzel a kódolással (hány órajelciklus szükséges)?",
+      "answer": [
+        "500"
+      ],
+      "explanation": "Minden 4 adatbitből 5 bit lesz: 400 · 5/4 = 500."
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Melyik OSI-réteg feladata a fizikai réteg hibáinak detektálása és javítása?",
+      "options": [
+        "Fizikai réteg",
+        "Adatkapcsolati réteg",
+        "Hálózati réteg",
+        "Szállítói réteg"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "A per-hop hibakezelés az adatkapcsolati réteg feladata."
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Melyik réteg nyújt végpont-végpont kommunikációt socketekkel?",
+      "options": [
+        "Adatkapcsolati réteg",
+        "Alkalmazási réteg",
+        "Hálózati réteg",
+        "Szállítói réteg"
+      ],
+      "answer": [
+        3
+      ]
+    },
+    {
+      "category": "7. Bridge-ek, switchek, feszítőfa (5–6. ea.)",
+      "type": "single",
+      "question": "Melyik eszköz fő feladata a keretek továbbítása MAC-cím alapján?",
+      "options": [
+        "Útválasztó/Router",
+        "Kapcsoló/Switch",
+        "Hub",
+        "Átjáró/Gateway"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "text",
+      "question": "A TCP torlódásvezérlés első fázisát így nevezzük (kis betűvel írva angolul, két szó):",
+      "answer": [
+        "slow start"
+      ]
+    },
+    {
+      "category": "14. Multiplexálás, CDMA (12–13. ea.)",
+      "type": "single",
+      "question": "Melyik multiplexálási technika osztja frekvencia alapján a sávot?",
+      "options": [
+        "TDMA",
+        "SDMA",
+        "FDMA",
+        "CDMA"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "multiple",
+      "question": "Mely algoritmusok kapcsolódnak a TCP torlódásvezérléséhez? (Válassza ki az összes helyeset!)",
+      "options": [
+        "Dijkstra",
+        "Cubic",
+        "Fast Retransmit",
+        "Slow Start",
+        "RED"
+      ],
+      "answer": [
+        1,
+        2,
+        3
+      ],
+      "explanation": "A kérdéssor nem jelölte a helyes választ. A RED a routerek aktív sorkezelése (AQM), nem a TCP része, ezért nem jelöltem helyesnek; ha a vizsga elfogadja, az is lehet jó válasz."
+    },
+    {
+      "category": "10. AS-ek közötti forgalomirányítás, BGP (7–9. ea.)",
+      "type": "single",
+      "question": "Melyik protokollra jellemző a path vector (útvonalvektor) routing?",
+      "options": [
+        "IS-IS",
+        "OSPF",
+        "BGP",
+        "RIP"
+      ],
+      "answer": [
+        2
+      ]
+    },
+    {
+      "category": "2. Rétegmodellek: ISO/OSI, TCP/IP (2. ea.)",
+      "type": "single",
+      "question": "Az alábbiak közül melyik a szállítói réteghez kapcsolódó PDU (Protocol Data Unit, protokoll adategység)?",
+      "options": [
+        "Keret",
+        "Szegmens",
+        "Csomag",
+        "Datagram"
+      ],
+      "answer": [
+        1
+      ],
+      "explanation": "A diák szerint: L4 Transport – szegmens, L3 – csomag, L2 – keret."
+    },
+    {
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "text",
+      "question": "Mi az IPv4 C osztályú hálózat alapértelmezett alhálózati maszkja (x.y.z.s formátumban)?",
+      "answer": [
+        "255.255.255.0"
+      ],
+      "explanation": "C osztály: 24 bites hálózati rész (/24)."
+    },
+    {
+      "category": "9. IP: címzés, CIDR, NAT, fragmentáció, IPv6, ICMP/ARP (7. és 9. ea.)",
+      "type": "multiple",
+      "question": "Adott egy állomás a 192.168.0.11/24 címen, amely csomagot szeretne küldeni a 157.181.6.3 címre. Mi történhet ilyenkor? (Több válasz is helyes lehet.)",
+      "options": [
+        "Megnézi a lokális routing táblában, hogy milyen routeren keresztül érhető el a 157.181.6.3.",
+        "A helyi ARP táblát használja, vagy ARP kérést küld a hálózatra a MAC cím meghatározásához.",
+        "ARP segítségével meghatározza a 157.181.6.3 MAC címét és Ethernet keretet küld neki.",
+        "ARP segítségével meghatározza a következő router MAC címét és Ethernet keretet küld neki. Az IP fejlécben a cél címet átírja a következő router címére.",
+        "ICMP segítségével meghatározza a következő router MAC címét és Ethernet keretet küld neki. Az IP fejlécben a cél cím a 157.181.6.3 marad.",
+        "ARP segítségével meghatározza a következő router MAC címét és Ethernet keretet küld neki. Az IP fejlécben a cél cím a 157.181.6.3 marad."
+      ],
+      "answer": [
+        0,
+        1,
+        5
+      ],
+      "explanation": "A cél másik alhálózatban van, ezért a csomag az átjáróhoz (routerhez) megy: a router MAC címét ARP-vel kéri le, az IP cél cím változatlan marad."
+    },
+    {
+      "category": "12. TCP torlódásvezérlés (10–11. ea.)",
+      "type": "single",
+      "question": "TCP Reno Fast Retransmit mikor küldi újra a csomagot?",
+      "options": [
+        "Időtúllépéskor",
+        "Három duplikált nyugta után",
+        "A CWND felére csökkentése után",
+        "Az SSTHRESH elérésekor"
+      ],
+      "answer": [
+        1
+      ]
+    },
+    {
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "text",
+      "question": "Adott egy Distance Vector protokollt használó hálózat. Az u állomás szomszédjai A, B és C. Élköltségek: c(u,A) = 3, c(u,B) = 1, c(u,C) = 7. Az u állomás egy adott pillanatban megkapja mindhárom szomszéd távolságvektorát: dA(B) = 12, dA(C) = 3, dA(D) = 4; dB(A) = 3, dB(C) = 8, dB(D) = 2; dC(A) = 1, dC(B) = 2, dC(D) = 1. u vektorainak frissítése után adjuk meg du(D) távolságot!",
+      "answer": [
+        "3",
+        "3.0",
+        "3,0"
+      ],
+      "explanation": "min(c(u,A)+dA(D)=7, c(u,B)+dB(D)=3, c(u,C)+dC(D)=8) = 3."
     }
   ]
 }
