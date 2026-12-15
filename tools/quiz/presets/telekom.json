@@ -1722,14 +1722,14 @@
       "question": "Mit nevezünk végtelenig számlálás problémájának?",
       "options": [
         "Kapcsolatállapot (link state) routing protokoll esetén ha egy él törlődik a hálózatból, akkor az új információ csak lassan propagál szét a routerekhez. A routing táblák hibás bejegyzéseket tartalmaznak.",
-        "Távolságvektor protokoll esetén, ha egy él költsége megnő (vagy az él megszűnik), akkor azt csak nagyon lassan tanulja meg a többi router: egyesével kezd nőni az állomáshoz tartozó érték.",
+        "Távolságvektor protokoll esetén, ha egy él költsége csökken, akkor azt csak nagyon lassan tanulja meg a többi router. Egyesével kezd csökkenni az állomáshoz tartozó érték.",
         "Egyik sem helyes válasz.",
         "A feszítőfa protokoll oldja meg ezt a problémát, amit bridge-elt hálózatokban a hurkok okoznak."
       ],
       "answer": [
         1
       ],
-      "explanation": "A PDF-ben „ha egy él költsége csökken … egyesével kezd csökkenni” szerepelt, de a végtelenig számlálás a rossz hír (költségnövekedés, élvesztés) lassú terjedése; a jó hír gyorsan terjed."
+      "explanation": "A kérdésbank ezt a változatot fogadja el helyesnek. Szakmailag viszont a végtelenig számlálás akkor lép fel, ha egy él költsége megnő vagy az él megszűnik: a „jó hír” (költségcsökkenés) gyorsan terjed, a „rossz hír” lassan, ezért a routerek egyesével számolnak felfelé."
     },
     {
       "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
@@ -2773,6 +2773,15 @@
         2
       ],
       "explanation": "A chip vektoroknak páronként ortogonálisnak kell lenniük (skaláris szorzatuk 0)."
+    },
+    {
+      "category": "8. Forgalomirányítás: távolságvektor, kapcsolatállapot (6–7. ea.)",
+      "type": "text",
+      "question": "Egy távolságvektor routing protokollt használó hálózatban az A állomás routing táblája (host | költség | next hop): B | 7 | B; C | 10 | C; D | 1 | D; E | 14 | D. B szomszédtól a következő távolságvektort kapja: C | 2; D | 13; E | 13. Mi lesz E költsége A állomás routing táblájában?",
+      "answer": [
+        "14"
+      ],
+      "explanation": "B-n keresztül 7 + 13 = 20 > 14, így marad a régi 14 (D-n keresztül). új költség = B-ig vezető költség (A → B) + B-től a célállomásig vezető költség (B → cél); a kisebbik marad."
     }
   ]
 }
