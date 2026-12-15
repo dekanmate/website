@@ -1,7 +1,7 @@
 {
   "presets": [
     { "id": "mi", "title": "Mesterséges intelligencia" },
-    { "id": "telekom", "title": "Telekom beugró kvíz" },
+    { "id": "telekom", "title": "Telekom" },
     { "id": "telekom_szo", "title": "Telekom szójegyzék" },
     { "id": "konkurens", "title": "Konkurens programozás" }
   ]
