@@ -434,6 +434,412 @@
       "explanation": "Forrás: kviz_A"
     },
     {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Mit csinál az alábbi kódrészlet?\n\npublic class Main {\n    public static void main(String[] args) {\n        MyThread thread = new MyThread();\n        thread.run();\n    }\n}\n\npublic class MyThread extends Thread {\n    @Override\n    public void run() {\n        System.out.println(\"Bye\");\n    }\n}",
+      "options": [
+        "Új szál indul, és az írja ki, hogy \"Bye\".",
+        "Nem indul új szál, a run() a main-en hajtódik végre.",
+        "Semmit nem ír ki, mert a szálat nem indítottuk el start()-tal."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #1 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Hogyan indítunk el egy végrehajtási szálat (Threadet)?",
+      "options": [
+        "run() metódussal",
+        "execute() metódussal",
+        "start() metódussal"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: #1 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Mire használjuk a synchronized kulcsszót?",
+      "options": [
+        "A synchronized úgy teszi szálbiztossá az adott kódrészletet vagy metódust, hogy a végrehajtását egy szálon engedi egyszerre. A viselkedése tulajdonképpen egy egy szálat engedélyező POSIX szemafornak felel meg.",
+        "A synchronized úgy teszi szálbiztossá az adott kódrészletet vagy metódust, hogy minden hívásnál új szálat indít a végrehajtásához, így a szálak nem zavarják egymást.",
+        "A synchronized azt biztosítja, hogy a változó értékét minden szál közvetlenül a főmemóriából olvassa, de egyszerre több szál is végrehajthatja az adott kódrészletet."
+      ],
+      "answer": [0],
+      "explanation": "Forrás: #2 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "A synchronized csak olyan osztályban lehet, amely a Thread osztályból származik, vagy a Runnable funkcionális interfészt implementálja.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #2 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Melyik nem lehet a synchronized blokk kulcsa?",
+      "options": [
+        "this",
+        "int",
+        "String"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #3 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Mi a szuperereje a volatile változónak?",
+      "options": [
+        "Az összetett műveletek (pl. x++) is atomivá válnak rajta szinkronizáció nélkül.",
+        "Minden szál saját másolatot tart belőle, így a szálak nem zavarják egymást.",
+        "Ha két szál egyszerre írja, akkor a változtatás után azonnal a megfelelő értéket mutatja."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: #3 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Miben különbözik az ExecutorService.shutdown() és a shutdownNow() metódus egymástól?",
+      "options": [
+        "A shutdownNow() nem fogad el új feladatokat, de a már meglévő és a várakozási sorban lévő feladatokat hagyja lefutni, míg a shutdown() azonnal megpróbálja megszakítani a futó szálakat, és nem indítja el a sorban várakozó feladatokat.",
+        "A shutdown() nem fogad el új feladatokat, de a már meglévő és a várakozási sorban lévő feladatokat hagyja lefutni, míg a shutdownNow() azonnal megpróbálja megszakítani a futó szálakat, és nem indítja el a sorban várakozó feladatokat.",
+        "Mindkettő megvárja a futó és a sorban várakozó feladatokat, de a shutdownNow() a hívó szálat is blokkolja, amíg minden feladat be nem fejeződik."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #4 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Melyik a helyes Executors osztálybeli factory metódus?",
+      "options": [
+        "Executors.newFixedThreadPool(int n)",
+        "Executors.newThreadPool(int n)",
+        "Executors.newFixedExecutor(int n)"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: #4 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Melyik nem atomic típus?",
+      "options": [
+        "AtomicBoolean",
+        "AtomicString",
+        "AtomicReference"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #5 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Melyik állítás igaz?",
+      "options": [
+        "Az AtomicInteger csak synchronized blokkon belül használható biztonságosan.",
+        "Az AtomicInteger értéke a létrehozása után már nem módosítható.",
+        "Az AtomicInteger atomi műveleteket biztosít az egész szám értékének módosításához."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: #5 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Hogy működik a wait-notify?",
+      "options": [
+        "A wait() várakoztatja a szálat és elengedi a monitorzárat, a notify() pedig értesít egy várakozó szálat.",
+        "A wait() várakoztatja a szálat, de megtartja a monitorzárat, a notify() pedig értesít egy várakozó szálat.",
+        "A wait() várakoztatja a szálat és elengedi a monitorzárat, a notify() pedig az összes várakozó szálat felébreszti."
+      ],
+      "answer": [0],
+      "explanation": "Forrás: #6 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Mi a termelő-fogyasztó probléma?",
+      "options": [
+        "Egy olyan probléma, ahol két szál kölcsönösen egymás zárjára vár, így egyik sem tud továbbhaladni.",
+        "Egy olyan probléma, ahol az egyik szál adatokat állít elő, a másik pedig ezeket feldolgozza. Arra kell figyelni, hogy megfelelően összehangolják a közös puffer használatát.",
+        "Egy olyan probléma, ahol több szál egyszerre olvassa ugyanazt az adatot, ezért mindig hibás eredményt kapnak."
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #6 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "A ReentrantReadWriteLock használatakor több szál egyszerre is végezhet olvasási műveletet, miközben egy másik szál párhuzamosan írási műveletet hajt végre ugyanazon az adaton, feltéve, hogy az író szál megszerezte az írási zárat.",
+      "options": [
+        "Igaz",
+        "Hamis"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: #7 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz",
+      "type": "single",
+      "question": "Melyik állítás igaz a CountDownLatch működésére?",
+      "options": [
+        "Ha a számláló eléri a nullát, automatikusan visszaáll a kezdeti értékére, így újra felhasználható.",
+        "Az await() hívás csökkenti a számlálót, és a szál csak akkor folytatódik, ha a számláló elérte a nullát.",
+        "Ha a számláló eléri a nullát, az await() metódussal várakozó szálak folytathatják a végrehajtást, és a számláló értéke később nem állítható vissza."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: #7 órai kvíz"
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi történik, ha egy szál objektumon a run() metódust hívjuk meg a start() helyett?",
+      "options": [
+        "Ugyanúgy új szál indul, a run() és a start() között nincs különbség",
+        "Nem kap új végrehajtási vermet az új szál, ezért a jelenlegi call stackben folytatja a futását",
+        "IllegalThreadStateException kivételt kapunk, mert a szálat még nem indítottuk el"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák #01 órai kvíz, félév végi kvíz."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Mit ír ki a program?\n\npublic class BadThreads {\n    static String message;\n    private static class CorrectorThread extends Thread {\n        public void run() {\n            try {\n                sleep(1000);\n            } catch (InterruptedException e) {}\n            message = \"Mares do eat oats.\";\n        }\n    }\n    public static void main(String args[]) throws InterruptedException {\n        (new CorrectorThread()).start();\n        message = \"Mares do not eat oats.\";\n        Thread.sleep(2000);\n        System.out.println(message);\n    }\n}",
+      "options": [
+        "Mares do not eat oats.",
+        "null",
+        "Mares do eat oats."
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák #03 órai kvíz."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Tegyük fel, hogy a SyncMe osztály több példányát éri el több szál. Mely állítás igaz az alábbiak közül?\n\npublic class SyncMe {\n    protected static synchronized void hi() {\n        System.out.print(\"hi \");\n        System.out.print(\"there! \");\n    }\n    public synchronized void bye() {\n        System.out.print(\"bye \");\n        System.out.print(\"there! \");\n    }\n    public synchronized void meet() {\n        hi();\n        bye();\n    }\n}",
+      "options": [
+        "A meet() metódus konkurens hívásai kiírhatják: hi hi",
+        "A meet() metódus konkurens hívásai kiírhatják: bye bye",
+        "A meet() metódus konkurens hívásai holtpontba kerülhetnek"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák #04 órai kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Mit ír ki a program?\n\nimport java.util.concurrent.*;\n\nclass Printer implements Callable {\n    public String call() {\n        System.out.println(\"DONE\");\n        return null;\n    }\n}\n\npublic class Test {\n    public static void main(String[] args) {\n        ExecutorService es = Executors.newFixedThreadPool(1);\n        es.submit(new Printer());\n        System.out.println(\"HELLO\");\n        es.shutdown();\n    }\n}",
+      "options": [
+        "Csak a HELLO szöveget, mert a shutdown() megszakítja a taszkot",
+        "A HELLO és DONE szövegeket valamilyen sorrendben",
+        "Fordítási hibát kapunk, mert a Callable nem adható át a submit()-nek"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák #05 órai kvíz."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Van-e holtpont az alábbi programban?\n\npublic class Deadlock {\n    static class Friend {\n        private final String name;\n        public Friend(String name) {\n            this.name = name;\n        }\n        public String getName() {\n            return this.name;\n        }\n        public synchronized void bow(Friend bower) {\n            System.out.format(\"%s: %s\" + \" has bowed to me!%n\", this.name, bower.getName());\n            bower.bowBack(this);\n        }\n        public synchronized void bowBack(Friend bower) {\n            System.out.format(\"%s: %s\" + \" has bowed back to me!%n\", this.name, bower.getName());\n        }\n    }\n\n    public static void main(String[] args) {\n        final Friend alphonse = new Friend(\"Alphonse\");\n        final Friend gaston = new Friend(\"Gaston\");\n        new Thread(new Runnable() {\n            public void run() { alphonse.bow(gaston); }\n        }).start();\n        new Thread(new Runnable() {\n            public void run() { gaston.bow(alphonse); }\n        }).start();\n    }\n}",
+      "options": [
+        "Igen",
+        "Nem, mert a synchronized metódusok kizárják egymást",
+        "Nem, mert a két szál különböző Friend objektumon hívja a bow() metódust"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: Lizák #06 órai kvíz."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Melyik a HELYTELEN blokkoló sor létrehozás az alábbiak közül?",
+      "options": [
+        "BlockingQueue<String> queue = new LinkedBlockingQueue<>();",
+        "BlockingQueue<String> queue = new ArrayBlockingQueue<>();",
+        "BlockingQueue<String> queue = new ArrayBlockingQueue<>(10);"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák #08."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi történik egy szál futása során, ha egy le nem kezelt kivétel lép fel?",
+      "options": [
+        "Az egész program, minden szálával együtt, azonnal leáll",
+        "A kivétel továbbadódik a szálat elindító szálnak, ahol el lehet kapni",
+        "A Java virtuális gép leállítja a szálat és kiírja a stack trace tartalmát a standard outputra"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák #09 órai kvíz (2026.11.23.)."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi történik az alábbi kód futtatásakor?\n\nclass Foo {\n    void foo() {\n        try {\n            wait();\n        } catch (InterruptedException e) {\n            e.printStackTrace();\n        }\n    }\n}\npublic class Quiz {\n    public static void main(String[] args) {\n        Foo foo = new Foo();\n        new Thread() {\n            @Override\n            public void run() {\n                foo.foo();\n            }\n        }.start();\n    }\n}",
+      "options": [
+        "A szál örökké várakozik, a program nem áll le",
+        "Kivétel lép fel",
+        "Fordítási hibát kapunk"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák #09 órai kvíz (2026.11.30.)."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi az alábbi kód kimenete?\n\nCallable c = new Callable() {\n    public Object run() {\n        System.out.print(\"X\");\n        return 10;\n    }\n};\nvar s = Executors.newScheduledThreadPool(1);\nfor(int i=0; i<10; i++) {\n    Future f = s.submit(c);\n    f.get();\n}\ns.shutdown();\nSystem.out.print(\"Done!\");",
+      "options": [
+        "XXXXXXXXXXDone!",
+        "Nem fordul le",
+        "Done!XXXXXXXXXX"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Az alábbi program egy páros számú érmefeldobást szimulál. Feltéve, hogy 5 másodperc alatt lefut a program, mi a kimenet?\n\nimport java.util.concurrent.*;\nimport java.util.concurrent.atomic.*;\npublic class Luck {\n    private AtomicBoolean coin = new AtomicBoolean(false);\n    void flip() {\n        coin.getAndSet(!coin.get());\n    }\n\n    public static void main(String[] gamble) throws Exception {\n        var luck = new Luck();\n        ExecutorService s = Executors.newCachedThreadPool();\n        for(int i=0; i<1000; i++) {\n            s.execute(() -> luck.flip());\n        }\n        s.shutdown();\n        Thread.sleep(5000);\n        System.out.println(luck.coin.get());\n    }\n}",
+      "options": [
+        "false",
+        "true",
+        "Nem meghatározható, true és false is lehet"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Feltéve, hogy a program számára elegendő 100 ms minden taszk lefuttatására, hányszor írja ki várhatóan a Locked! szöveget?\n\nimport java.util.concurrent.locks.*;\npublic class Padlock {\n    private Lock lock = new ReentrantLock();\n    public void lockUp() {\n        if (lock.tryLock()) {\n            lock.lock();\n            System.out.println(\"Locked!\");\n            lock.unlock();\n        }\n    }\n    public static void main(String... unused) throws Exception {\n        var gate = new Padlock();\n        for(int i=0; i<5; i++) {\n            new Thread(() -> gate.lockUp()).start();\n            Thread.sleep(100);\n        }\n    }\n}",
+      "options": [
+        "Egyszer",
+        "Ötször",
+        "Egyszer sem"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi a következő kód kimenete?\n\n3: public class TpsReport {\n    4: public void submitReports() {\n        5: var s = Executors.newCachedThreadPool();\n        6: Future bosses = s.submit(() -> System.out.print(\"1\"));\n        7: s.shutdown();\n        8: System.out.print(bosses.get());\n        9: }\n    10: public static void main(String[] memo) {\n        11: new TpsReport().submitReports();\n        12: }\n    13: }",
+      "options": [
+        "1null",
+        "1",
+        "Nem fordul le"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi a következő kód kimenete?\n\nimport java.util.concurrent.*;\npublic class Accountant {\n    public static void completePaperwork() {\n        System.out.print(\"[Filing]\");\n    }\n    public static double getPi() {\n        return 3.14159;\n    }\n    public static void main(String[] args) throws Exception {\n        ExecutorService x = Executors.newSingleThreadExecutor();\n        Future<?> f1 = x.submit(() -> completePaperwork());\n        Future<Object> f2 = x.submit(() -> getPi());\n        System.out.print(f1.get()+\" \"+f2.get());\n        x.shutdown();\n    }\n}",
+      "options": [
+        "[Filing]null 3.14159",
+        "[Filing] 3.14159",
+        "Nem fordul le"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi a legvalószínűbb eredménye a következő programnak?\n\nimport java.util.concurrent.*;\npublic class Riddle {\n    public void sleep() {\n        try { Thread.sleep(5000); } catch (Exception e) {}\n    }\n    public String getQuestion(Riddle r) {\n        synchronized {\n            sleep();\n            if(r != null) r.getAnswer(null);\n            return \"How many programmers does it take \" + \"to change a light bulb?\";\n        }\n    }\n    public synchronized String getAnswer(Riddle r) {\n        sleep();\n        if(r != null) r.getAnswer(null);\n        return \"None, that's a hardware problem\";\n    }\n    public static void main(String... ununused) {\n        var r1 = new Riddle();\n        var r2 = new Riddle();\n        var s = Executors.newFixedThreadPool(2);\n        s.submit(() -> r1.getQuestion(r2));\n        s.execute(() -> r2.getAnswer(r1));\n        s.shutdown();\n    }\n}",
+      "options": [
+        "Holtpont alakul ki",
+        "Nem fordul le",
+        "Kb. 10 másodperc után hiba nélkül leáll"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák nehéz kvíz."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi a következő kód kimenete?\n\nimport java.util.concurrent.*;\npublic class Athlete {\n    int stroke = 0;\n    public synchronized void swimming() {\n        stroke++;\n    }\n    private int getStroke() {\n        synchronized(this) { return stroke; }\n    }\n    public static void main(String... laps) {\n        ExecutorService s = Executors.newFixedThreadPool(10);\n        Athlete a = new Athlete();\n        for(int i=0; i<1000; i++) {\n            s.execute(() -> a.swimming());\n        }\n        s.shutdown();\n        System.out.print(a.getStroke());\n    }\n}",
+      "options": [
+        "1000",
+        "Nem fordul le",
+        "Nem meghatározható, 0 és 1000 közötti szám"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Feltéve, hogy 10 másodperc elegendő minden taszk befejezéséhez, mi a következő kód outputja?\n\nimport java.util.concurrent.*;\npublic class Bank {\n    static int cookies = 0;\n    public synchronized void deposit(int amount) {\n        cookies += amount;\n    }\n    public static synchronized void withdrawal(int amount) {\n        cookies -= amount;\n    }\n    public static void main(String[] amount) throws Exception {\n        var teller = Executors.newScheduledThreadPool(50);\n        Bank bank = new Bank();\n        for(int i=0; i<25; i++) {\n            teller.submit(() -> bank.deposit(5));\n            teller.submit(() -> bank.withdrawal(5));\n        }\n        teller.shutdown();\n        teller.awaitTermination(10, TimeUnit.SECONDS);\n        System.out.print(bank.cookies);\n    }\n}",
+      "options": [
+        "Nem meghatározható, mert a két metódus különböző zárat használ",
+        "0",
+        "Nem fordul le"
+      ],
+      "answer": [0],
+      "explanation": "Forrás: Lizák nehéz kvíz. A TMS-ben nem látszott a helyes válasz, ez saját levezetés, érdemes ellenőrizni."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mi a következő program kimenete?\n\nimport java.util.*;\npublic class SearchList<T> {\n    private List<T> data;\n    private boolean foundMatch = false;\n    public SearchList(List<T> list) {\n        this.data = list;\n    }\n    public void exists(T v, int start, int end) {\n        if(end-start==0) {}\n        else if(end-start==1) {\n            foundMatch = foundMatch || v.equals(data.get(start));\n        } else {\n            final int middle = start + (end-start)/2;\n            new Thread(() -> exists(v,start,middle)).run();\n            new Thread(() -> exists(v,middle,end)).run();\n        }\n    }\n    public static void main(String[] a) throws Exception {\n        List<Integer> data = List.of(1,2,3,4,5,6);\n        SearchList<Integer> t = new SearchList<Integer>(data);\n        t.exists(5, 0, data.size());\n        System.out.print(t.foundMatch);\n    }\n}",
+      "options": [
+        "false",
+        "Nem meghatározható",
+        "true"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák nehéz kvíz."
+    },
+    {
+      "category": "Nehéz kvíz (Lizák)",
+      "type": "single",
+      "question": "Mely állítás igaz az alábbi metódus esetén?\n\n5: public static void main(String... unused) {\n    6: System.out.print(\"a\");\n    7: try (StringBuilder reader = new StringBuilder()) {\n        8: System.out.print(\"b\");\n        9: throw new IllegalArgumentException();\n        10: } catch (Exception e || RuntimeException e) {\n        11: System.out.print(\"c\");\n        12: throw new FileNotFoundException();\n        13: } finally {\n        14: System.out.print(\"d\");\n        15: } }",
+      "options": [
+        "Egy sorban van fordítási hiba",
+        "A kimenet: abcd, majd kivétel",
+        "Három sorban van fordítási hiba"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák nehéz kvíz."
+    },
+    {
+      "category": "Órai kvíz (Lizák)",
+      "type": "single",
+      "question": "Adott a következő két szál:\n\nclass Writer extends Thread {\n    @Override public void run() {\n        ...\n        lock.writeLock().lock();\n        ... // Kritikus szakasz\n        lock.writeLock().unlock();\n        ...\n    }\n}\n\nclass Reader extends Thread {\n    @Override public void run() {\n        ...\n        lock.readLock().lock();\n        ... // Kritikus szakasz\n        lock.readLock().unlock();\n        ...\n    }\n}\n\nMindegyikből indítunk 10-10 példányt. Összesen legfeljebb mennyi futhat közülük egyszerre a kritikus szakaszában?",
+      "options": [
+        "1",
+        "20",
+        "10"
+      ],
+      "answer": [2],
+      "explanation": "Forrás: Lizák #10 órai kvíz."
+    },
+    {
+      "category": "Félév végi kvíz (Lizák)",
+      "type": "single",
+      "question": "Futhat-e az alábbi stepA és stepB konkurensen?\n\nclass HelloRun implements Runnable {\n    @Override\n    public void run() {\n        System.out.println(\">>>\" + Thread.currentThread().getName() + \": started\");\n        if (Thread.currentThread().getName().equals(\"one\")) {\n            stepA();\n        } else {\n            stepB();\n        }\n    }\n\n    private synchronized void stepB() {\n        System.out.println(\"started B\");\n        System.out.println(\"Do something\");\n        System.out.println(\"end B\");\n    }\n\n    private synchronized void stepA() {\n        System.out.println(\"started A\");\n        System.out.println(\"Do something\");\n        System.out.println(\"end A\");\n    }\n\n    public static void main(String[] args) {\n        HelloRun helloRun = new HelloRun();\n        Thread t1 = new Thread(helloRun, \"one\");\n        Thread t2 = new Thread(helloRun, \"two\");\n        t1.start();\n        t2.start();\n    }\n}",
+      "options": [
+        "Igen, mert két különböző synchronized metódusról van szó",
+        "Nem",
+        "Csak a stepA fut le, a stepB sosem hívódik meg"
+      ],
+      "answer": [1],
+      "explanation": "Forrás: Lizák félév végi kvíz."
+    },
+    {
       "category": "Egyéb",
       "type": "single",
       "question": "A java.lang.Thread és a java.lang.Runnable közül melyik osztály és melyik interfész?",
