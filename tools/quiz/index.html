@@ -86,6 +86,17 @@
           <span class="range-dash" aria-hidden="true">–</span>
           <label class="range-field"><span data-i18n="quiz.range.to">to</span> <select id="range-to"></select></label>
         </div>
+        <div id="topic-box" class="topic-box" hidden>
+          <label class="toggle">
+            <input id="group-on" type="checkbox">
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-text" data-i18n="quiz.group.toggle">Questions topic by topic</span>
+          </label>
+          <details class="topic-details">
+            <summary id="topic-summary" class="topic-summary">Topics</summary>
+            <div id="topic-list" class="topic-list" role="group" data-i18n-aria-label="quiz.topics.label" aria-label="Topics"></div>
+          </details>
+        </div>
       </div>
       <div class="launch-options">
         <button id="resume-continue" class="launch-option" type="button">
@@ -168,6 +179,17 @@
             <span class="range-dash" aria-hidden="true">–</span>
             <select id="live-range-to" data-i18n-aria-label="quiz.range.to" aria-label="to"></select>
           </div>
+        </div>
+        <div id="live-topic-box" class="nav-topics" hidden>
+          <label class="toggle nav-toggle">
+            <input id="live-group-on" type="checkbox">
+            <span class="toggle-track" aria-hidden="true"></span>
+            <span class="toggle-text" data-i18n="quiz.group.toggle">Questions topic by topic</span>
+          </label>
+          <details class="topic-details">
+            <summary id="live-topic-summary" class="topic-summary">Topics</summary>
+            <div id="live-topic-list" class="topic-list" role="group" data-i18n-aria-label="quiz.topics.label" aria-label="Topics"></div>
+          </details>
         </div>
         <input id="nav-search" class="nav-search" type="search" autocomplete="off" spellcheck="false" data-i18n-placeholder="quiz.search" placeholder="Search questions" data-i18n-aria-label="quiz.search" aria-label="Search questions">
         <div id="nav-filter" class="nav-filter" role="group" data-i18n-aria-label="quiz.filter.label" aria-label="Show">

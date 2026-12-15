@@ -113,6 +113,14 @@ const el = {
   liveRangeFrom: $("live-range-from"),
   liveRangeTo: $("live-range-to"),
   timer: $("quiz-timer"),
+  topicBox: $("topic-box"),
+  groupOn: $("group-on"),
+  topicSummary: $("topic-summary"),
+  topicList: $("topic-list"),
+  liveTopicBox: $("live-topic-box"),
+  liveGroupOn: $("live-group-on"),
+  liveTopicSummary: $("live-topic-summary"),
+  liveTopicList: $("live-topic-list"),
 };
 
 let setTitle = "";
@@ -129,6 +137,10 @@ let contentKey = ""; // hash of the question set; transfer links carry it to fin
 let finished = false;
 let shuffled = true; // current question-order mode of the running quiz
 let rangeNow = null; // [first, last] original index the running quiz is limited to, or null
+let topicNames = []; // the set's topics in order of first appearance ("" = no category)
+let topicOf = []; // topicOf[orig] = index of the question's topic in topicNames
+let topicsNow = null; // topic indices the running quiz is limited to, or null for all
+let grouped = false; // questions come topic by topic (in topic order), shuffled only inside a topic
 let presetId = ""; // id of the loaded ready-made set, "" for an own file
 let pendingImport = null; // decoded transfer link waiting for its question set
 let navFilter = "all"; // which squares the navigator shows: all | correct | wrong | skipped | starred
@@ -242,8 +254,19 @@ function isValid(q) {
 const activeItems = () => items.filter((it) => !it.out);
 // Is the item inside the range (null = no range)?
 const inRange = (it, range) => !range || (it.orig >= range[0] && it.orig <= range[1]);
+// Is the item in one of the chosen topics (null = all)?
+const inTopics = (it, topics) => !topics || topics.includes(topicOf[it.orig]);
+// Is the item inside both the range and the chosen topics?
+const inScope = (it, range = rangeNow, topics = topicsNow) => inRange(it, range) && inTopics(it, topics);
 // A "wrong answers again" round also leaves out questions inside the range.
-const inRound = () => items.some((it) => it.out && inRange(it, rangeNow));
+const inRound = () => items.some((it) => it.out && inScope(it));
+
+// Puts items in quiz order: shuffled or original, and topic by topic when grouped
+// (the sort is stable, so the order inside a topic stays).
+function arrange(list) {
+  const a = shuffled ? shuffle(list) : [...list].sort((x, y) => x.orig - y.orig);
+  return grouped ? a.sort((x, y) => topicOf[x.orig] - topicOf[y.orig]) : a;
+}
 
 // Next (dir 1) or previous (dir -1) position that is in the round, or -1.
 function stepFrom(pos, dir) {
@@ -490,10 +513,13 @@ function useData(data) {
   if (!valid.length) throw new Error(t("quiz.start.noValid"));
   questions = valid.map((v) => v.q);
   numbers = valid.map((v) => v.n);
+  topicNames = [...new Set(questions.map((q) => q.category || ""))];
+  topicOf = questions.map((q) => topicNames.indexOf(q.category || ""));
   setTitle = typeof data.title === "string" ? data.title.slice(0, 200) : "";
   contentKey = keyFor(setTitle, questions);
   saveKey = saveKeyFor(presetId, setTitle, questions);
   loadStars();
+  fillTopics();
   if (pendingImport) {
     const data = pendingImport;
     pendingImport = null;
@@ -518,8 +544,8 @@ function startQuiz() {
   setElapsed(0);
   const order = questions.map((q, orig) => ({ q, orig }));
   setShuffleBoxes(el.shuffleBox.checked);
-  const ordered = shuffled ? shuffle(order) : order;
-  items = ordered.map(({ q, orig }) => {
+  setGroupBoxes(el.groupOn.checked);
+  items = arrange(order).map(({ q, orig }) => {
     const answers = answersOf(q);
     const text = typeOf(q) === "text";
     const match = typeOf(q) === "match";
@@ -541,7 +567,10 @@ function startQuiz() {
   });
   // Questions outside the chosen range sit out until the range changes.
   rangeNow = currentRange();
-  for (const it of items) it.out = !inRange(it, rangeNow);
+  topicsNow = currentTopics();
+  // Range and topics with nothing in common: the topics give way.
+  if (!items.some((it) => inScope(it))) topicsNow = null;
+  for (const it of items) it.out = !inScope(it);
   index = Math.max(0, stepFrom(-1, 1));
   beginItems();
   showQuiz();
@@ -616,14 +645,27 @@ function syncRange(range) {
 }
 
 // Applies the setting to the running quiz: answers, stars and order stay, only what is in play changes.
+// The chosen topics work the same way.
 function applyRange() {
   const next = currentRange();
+  let nextTopics = currentTopics();
+  if (!items.some((it) => inScope(it, next, nextTopics))) nextTopics = null;
   // Questions left out by a "wrong answers again" round stay out if they were in the old range.
-  const roundOut = (it) => it.out && inRange(it, rangeNow);
-  let out = items.map((it) => !inRange(it, next) || roundOut(it));
-  if (out.every(Boolean)) out = items.map((it) => !inRange(it, next));
+  const roundOut = (it) => it.out && inScope(it);
+  let out = items.map((it) => !inScope(it, next, nextTopics) || roundOut(it));
+  if (out.every(Boolean)) out = items.map((it) => !inScope(it, next, nextTopics));
+  // Questions coming back into play behind the current one would be skipped: in shuffled
+  // or topic-by-topic order they move ahead, among the questions still to come.
+  const back = new Set(items.filter((it, k) => k < index && it.out && !out[k]));
   items.forEach((it, k) => (it.out = out[k]));
   rangeNow = next;
+  topicsNow = nextTopics;
+  if (back.size && (shuffled || grouped)) {
+    const head = items.slice(0, index + 1).filter((it) => !back.has(it));
+    items = [...head, ...arrange([...back, ...items.slice(index + 1)])];
+    index = head.length - 1;
+    beginItems();
+  }
   if (items[index].out) {
     const after = stepFrom(index, 1);
     index = after >= 0 ? after : stepFrom(index, -1);
@@ -657,6 +699,153 @@ for (const c of rangeControls) {
   c.from.addEventListener("change", () => changed(() => (rangePref.from = Number(c.from.value))));
   c.to.addEventListener("change", () => changed(pickTo));
 }
+
+/* ---------- topics: topic by topic, and which topics are in play ---------- */
+// Only shown when the set has at least two topics. The chosen topics are kept per
+// question set like the range; the launch screen and the navigator show the same setting.
+
+const topicsKey = () => saveKey.replace("quiz-progress:", "quiz-topics:");
+const topicControls = [
+  { box: el.topicBox, group: el.groupOn, summary: el.topicSummary, list: el.topicList, live: false },
+  { box: el.liveTopicBox, group: el.liveGroupOn, summary: el.liveTopicSummary, list: el.liveTopicList, live: true },
+];
+let topicPref = []; // chosen topic indices; all of them = no limit
+let topicsDirty = false; // changed on the launch screen since it opened
+
+const validTopics = (list) =>
+  Array.isArray(list) && list.length > 0 && list.every((k) => isIndex(k, topicNames.length)) && new Set(list).size === list.length;
+const allTopics = () => topicNames.map((_, k) => k);
+
+function loadTopics() {
+  try {
+    const list = JSON.parse(localStorage.getItem(topicsKey()) || "null");
+    if (validTopics(list)) return list;
+  } catch {
+    // broken or blocked storage: every topic
+  }
+  return allTopics();
+}
+
+function saveTopics() {
+  try {
+    if (topicPref.length === topicNames.length) localStorage.removeItem(topicsKey());
+    else localStorage.setItem(topicsKey(), JSON.stringify(topicPref));
+  } catch {
+    // storage blocked: the choice lasts for this visit only
+  }
+}
+
+// Chosen topic indices when only some are chosen, else null.
+const currentTopics = () =>
+  topicNames.length > 1 && validTopics(topicPref) && topicPref.length < topicNames.length ? [...topicPref].sort((a, b) => a - b) : null;
+
+function topicLabel(k) {
+  return topicNames[k] || t("quiz.topics.none");
+}
+
+// Builds the checkbox lists; `topics` is the choice of a save (array or null), else the stored choice is used.
+function fillTopics(topics) {
+  const counts = topicNames.map((_, k) => topicOf.filter((x) => x === k).length);
+  for (const c of topicControls) {
+    c.box.hidden = topicNames.length < 2;
+    const all = document.createElement("button");
+    all.type = "button";
+    all.className = "link-button topic-all";
+    all.dataset.i18n = "quiz.topics.all";
+    all.textContent = t("quiz.topics.all");
+    all.addEventListener("click", () => topicsChanged(c, allTopics()));
+    const boxes = topicNames.map((_, k) => {
+      const label = document.createElement("label");
+      label.className = "topic-check";
+      const input = document.createElement("input");
+      input.type = "checkbox";
+      input.value = String(k);
+      input.addEventListener("change", () => {
+        const picked = [...c.list.querySelectorAll("input")].filter((i) => i.checked).map((i) => Number(i.value));
+        topicsChanged(c, picked);
+      });
+      const name = document.createElement("span");
+      name.className = "topic-name";
+      name.textContent = topicLabel(k);
+      if (!topicNames[k]) name.dataset.i18n = "quiz.topics.none";
+      const count = document.createElement("span");
+      count.className = "topic-count";
+      count.textContent = String(counts[k]);
+      label.append(input, name, count);
+      return label;
+    });
+    c.list.replaceChildren(all, ...boxes);
+  }
+  topicPref = topics !== undefined && validTopics(topics) ? [...topics] : topics === null ? allTopics() : loadTopics();
+  topicsDirty = false;
+  paintTopics();
+}
+
+function paintTopics() {
+  const n = topicPref.length;
+  for (const c of topicControls) {
+    const inputs = [...c.list.querySelectorAll("input")];
+    for (const input of inputs) {
+      input.checked = topicPref.includes(Number(input.value));
+      input.disabled = input.checked && n === 1; // at least one topic stays
+    }
+    c.summary.textContent =
+      n === topicNames.length
+        ? t("quiz.topics.summaryAll", { total: topicNames.length })
+        : t("quiz.topics.summary", { n, total: topicNames.length });
+  }
+}
+
+// Keeps the controls on the topics a restored save was made with.
+function syncTopics(topics) {
+  topicPref = validTopics(topics) ? [...topics] : allTopics();
+  paintTopics();
+  saveTopics();
+}
+
+function topicsChanged(c, picked) {
+  if (!picked.length) return paintTopics();
+  topicPref = picked;
+  paintTopics();
+  saveTopics();
+  if (!c.live) {
+    topicsDirty = true;
+    return;
+  }
+  if (!items.length) return;
+  applyRange();
+  showQuiz();
+  save();
+}
+
+// All topic-by-topic switches show the same mode.
+function setGroupBoxes(on) {
+  grouped = on;
+  el.groupOn.checked = el.liveGroupOn.checked = on;
+}
+
+// Puts the running quiz in the new order. Shuffled without topics keeps what was
+// already shown (like the shuffle switch); otherwise it continues at the first open question.
+function reorder() {
+  if (shuffled && !grouped) {
+    items = [...items.slice(0, index + 1), ...arrange(items.slice(index + 1))];
+  } else {
+    items = arrange(items);
+    const firstOpen = items.findIndex((it) => !it.answered && !it.out);
+    index = firstOpen >= 0 ? firstOpen : Math.max(0, items.findLastIndex((it) => !it.out));
+    lastShown = null;
+  }
+  beginItems();
+}
+
+el.liveGroupOn.addEventListener("change", () => {
+  setGroupBoxes(el.liveGroupOn.checked);
+  el.liveGroupOn.blur(); // give the keyboard back to the quiz
+  if (!items.length) return;
+  reorder();
+  showQuiz();
+  save();
+});
 
 function beginItems() {
   byOrig = [];
@@ -1112,7 +1301,7 @@ function startWrongRound() {
     if (it.match) it.picks = it.q.rows.map(() => -1);
     it.options = shuffle(it.options);
   }
-  const round = shuffled ? shuffle(wrong) : [...wrong].sort((a, b) => a.orig - b.orig);
+  const round = arrange(wrong);
   items = [...round, ...items.filter((it) => it.out)];
   index = 0;
   finished = false;
@@ -1240,6 +1429,8 @@ function save() {
     finished,
     shuffled,
     r: rangeNow,
+    g: grouped,
+    tp: topicsNow || undefined,
     elapsed: Math.floor(elapsed() / 1000), // seconds; older saves have none
     items: items.map((it) =>
       it.text
@@ -1404,6 +1595,10 @@ function restore(data) {
   // Saves made before the range existed only leave questions out for a "wrong answers again" round.
   rangeNow = validRange(data.r) ? [...data.r] : null;
   syncRange(rangeNow);
+  // Transfer links and older saves carry no topic settings: all topics, grouping as it was.
+  if (typeof data.g === "boolean") setGroupBoxes(data.g);
+  topicsNow = validTopics(data.tp) ? [...data.tp].sort((a, b) => a - b) : null;
+  syncTopics(topicsNow);
   beginItems();
   return true;
 }
@@ -1417,6 +1612,8 @@ function savedStats(saved, list) {
 // Launch screen of a quiz: continue (only with a local save), start new or import.
 function askResume(saved) {
   fillRange(saved && "r" in saved ? saved.r : undefined);
+  fillTopics(saved ? saved.tp || null : undefined);
+  el.groupOn.checked = saved && typeof saved.g === "boolean" ? saved.g : grouped;
   el.resumeShuffle.checked = saved ? saved.shuffled !== false : el.shuffleBox.checked;
   el.resumeContinue.hidden = !saved;
   el.resumeTitle.textContent = t(saved ? "quiz.resume.title" : "quiz.resume.titleNew");
@@ -1582,17 +1779,29 @@ el.back.addEventListener("click", backToQuiz);
 el.resumeContinue.addEventListener("click", () => {
   const saved = loadSave();
   const wantRange = rangeDirty ? { ...rangePref } : null;
+  const wantTopics = topicsDirty ? [...topicPref] : null;
   const wantShuffle = el.resumeShuffle.checked;
+  const wantGroup = el.groupOn.checked;
   if (saved && restore(saved)) {
     // Settings changed on the launch screen apply to the continued attempt too.
     if (wantRange) {
       rangePref = wantRange;
       paintRange();
       saveRange();
-      applyRange();
     }
-    if (wantShuffle !== shuffled) setShuffle(wantShuffle);
-    if (wantRange || wantShuffle !== saved.shuffled) save();
+    if (wantTopics) {
+      topicPref = wantTopics;
+      paintTopics();
+      saveTopics();
+    }
+    if (wantRange || wantTopics) applyRange();
+    const newOrder = wantShuffle !== shuffled || wantGroup !== grouped;
+    if (newOrder) {
+      setShuffleBoxes(wantShuffle);
+      setGroupBoxes(wantGroup);
+      reorder();
+    }
+    if (wantRange || wantTopics || newOrder) save();
     if (finished) showResult();
     else showQuiz();
   } else startQuiz();
@@ -1642,16 +1851,7 @@ function setShuffleBoxes(on) {
 // Switches the running quiz between shuffled and original order.
 function setShuffle(on) {
   setShuffleBoxes(on);
-  if (shuffled) {
-    // Keep what was already shown; shuffle only the questions after the current one.
-    items = [...items.slice(0, index + 1), ...shuffle(items.slice(index + 1))];
-  } else {
-    // Back to the original order, continuing at the first unanswered question.
-    items = [...items].sort((a, b) => a.orig - b.orig);
-    const firstOpen = items.findIndex((it) => !it.answered && !it.out);
-    index = firstOpen >= 0 ? firstOpen : Math.max(0, items.findLastIndex((it) => !it.out));
-  }
-  beginItems();
+  reorder();
 }
 
 el.liveShuffle.addEventListener("change", () => {
@@ -1772,6 +1972,7 @@ document.addEventListener("langchange", () => {
     showReview(keep);
   }
   renderPrompt();
+  if (topicNames.length) paintTopics();
   if (view === "start") loadPresetList();
   if (view === "resume") {
     const open = !el.importBox.hidden;
